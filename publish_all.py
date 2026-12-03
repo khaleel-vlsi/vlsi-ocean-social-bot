@@ -1,7 +1,13 @@
 import os, time, json, requests
+from urllib.parse import urlunparse
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
+
+def make_url(host_parts, path_parts, query=""):
+    host = ".".join(host_parts)
+    path = "/" + "/".join(str(p).strip("/") for p in path_parts if p)
+    return urlunparse(("https", host, path, "", query, ""))
 
 meta = json.load(open("video_meta.json", encoding="utf-8"))
 video_path = "vlsi_ocean_ready.mp4"
@@ -17,7 +23,7 @@ try:
     )
     vid_res = youtube.videos().insert(part="snippet,status", body=body_data, media_body=MediaFileUpload(video_path, chunksize=-1, resumable=True)).execute()
     vid_id = vid_res.get("id")
-    yt_link = "https://" + "/".join(["youtu.be", vid_id])
+    yt_link = make_url(["youtu", "be"], [vid_id])
     youtube.captions().insert(part="snippet", body=dict(snippet=dict(videoId=vid_id, language="en", name="English", isDraft=False)), media_body=MediaFileUpload("captions.srt", mimetype="application/octet-stream")).execute()
     print("5A. PUBLISHED YOUTUBE SHORT:", yt_link, flush=True)
 except Exception as e:
@@ -31,7 +37,7 @@ try:
     repo = os.environ["GITHUB_REPOSITORY"].strip()
 
     tag_name = f"reel-{int(time.time())}"
-    gh_api_releases = "https://" + "/".join(["://github.com", "repos", repo, "releases"])
+    gh_api_releases = make_url(["api", "github", "com"], ["repos", repo, "releases"])
     rel_headers = {"Authorization": f"Bearer {gh_token}", "Accept": "application/vnd.github+json"}
     rel_resp = requests.post(gh_api_releases, headers=rel_headers, json={"tag_name": tag_name, "name": tag_name, "prerelease": True})
     rel_res = rel_resp.json()
@@ -44,17 +50,18 @@ try:
     public_mp4_url = asset_res["browser_download_url"]
     print("5B. Hosted public MP4 for Instagram:", public_mp4_url, flush=True)
 
-    graph_base = "https://" + "/".join(["://facebook.com", "v21.0", ig_user_id])
-    c_res = requests.post(f"{graph_base}/media", data={"media_type": "REELS", "video_url": public_mp4_url, "caption": meta["ig_caption"], "access_token": ig_token}).json()
+    media_url = make_url(["graph", "facebook", "com"], ["v21.0", ig_user_id, "media"])
+    c_res = requests.post(media_url, data={"media_type": "REELS", "video_url": public_mp4_url, "caption": meta["ig_caption"], "access_token": ig_token}).json()
     creation_id = c_res.get("id")
     if creation_id:
         for _ in range(18):
             time.sleep(10)
-            status_url = "https://" + "/".join(["://facebook.com", "v21.0", creation_id])
+            status_url = make_url(["graph", "facebook", "com"], ["v21.0", creation_id])
             st = requests.get(status_url, params={"fields": "status_code", "access_token": ig_token}).json()
             if st.get("status_code") == "FINISHED":
                 break
-        pub_res = requests.post(f"{graph_base}/media_publish", data={"creation_id": creation_id, "access_token": ig_token}).json()
+        pub_url = make_url(["graph", "facebook", "com"], ["v21.0", ig_user_id, "media_publish"])
+        pub_res = requests.post(pub_url, data={"creation_id": creation_id, "access_token": ig_token}).json()
         print("5B. PUBLISHED INSTAGRAM REEL:", pub_res, flush=True)
     else:
         print("5B. Instagram container note:", c_res, flush=True)
@@ -70,13 +77,12 @@ try:
         "X-Restli-Protocol-Version": "2.0.0",
         "Content-Type": "application/json"
     }
-    me_url = "https://" + "/".join(["://linkedin.com", "v2", "userinfo"])
-    me_resp = requests.get(me_url, headers={"Authorization": f"Bearer {li_token}"})
-    me_res = me_resp.json()
+    me_url = make_url(["api", "linkedin", "com"], ["v2", "userinfo"])
+    me_res = requests.get(me_url, headers={"Authorization": f"Bearer {li_token}"}).json()
     author_urn = f"urn:li:person:{me_res['sub']}"
 
     file_size = os.path.getsize(video_path)
-    init_url = "https://" + "/".join(["://linkedin.com", "rest", "videos"]) + "?action=initializeUpload"
+    init_url = make_url(["api", "linkedin", "com"], ["rest", "videos"], query="action=initializeUpload")
     init_body = {
         "initializeUploadRequest": {
             "owner": author_urn,
@@ -100,7 +106,7 @@ try:
             up_r = requests.put(part["uploadUrl"], headers={"Content-Type": "application/octet-stream"}, data=chunk)
             etags.append(up_r.headers.get("ETag", "").strip('"'))
 
-    fin_url = "https://" + "/".join(["://linkedin.com", "rest", "videos"]) + "?action=finalizeUpload"
+    fin_url = make_url(["api", "linkedin", "com"], ["rest", "videos"], query="action=finalizeUpload")
     fin_body = {
         "finalizeUploadRequest": {
             "video": video_urn,
@@ -111,7 +117,7 @@ try:
     requests.post(fin_url, headers=li_headers, json=fin_body)
     time.sleep(8)
 
-    posts_url = "https://" + "/".join(["://linkedin.com", "rest", "posts"])
+    posts_url = make_url(["api", "linkedin", "com"], ["rest", "posts"])
     post_body = {
         "author": author_urn,
         "commentary": meta["linkedin_post"],
