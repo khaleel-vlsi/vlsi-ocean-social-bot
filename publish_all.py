@@ -1,0 +1,99 @@
+import os, time, json, requests
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+meta = json.load(open("video_meta.json", encoding="utf-8"))
+video_path = "vlsi_ocean_ready.mp4"
+yt_link = ""
+
+# 1. PUBLISH TO YOUTUBE SHORTS
+try:
+    creds = Credentials.from_authorized_user_info(json.loads(os.environ["YOUTUBE_TOKEN"]))
+    youtube = build("youtube", "v3", credentials=creds)
+    body_data = dict(
+        snippet=dict(title=meta["title"], description=meta["ig_caption"], tags=meta["tags"], categoryId="27"),
+        status=dict(privacyStatus="public")
+    )
+    vid_res = youtube.videos().insert(part="snippet,status", body=body_data, media_body=MediaFileUpload(video_path, chunksize=-1, resumable=True)).execute()
+    vid_id = vid_res.get("id")
+    yt_link = f"https://youtu.be{vid_id}"
+    youtube.captions().insert(part="snippet", body=dict(snippet=dict(videoId=vid_id, language="en", name="English", isDraft=False)), media_body=MediaFileUpload("captions.srt", mimetype="application/octet-stream")).execute()
+    print("5A. PUBLISHED YOUTUBE SHORT:", yt_link, flush=True)
+except Exception as e:
+    print("5A. YouTube note:", e, flush=True)
+
+# 2. PUBLISH TO INSTAGRAM REELS
+try:
+    ig_user_id = os.environ["IG_USER_ID"]
+    ig_token = os.environ["IG_ACCESS_TOKEN"]
+    gh_token = os.environ["GITHUB_TOKEN"]
+    repo = os.environ["GITHUB_REPOSITORY"]
+
+    tag_name = f"reel-{int(time.time())}"
+    rel_headers = {"Authorization": f"Bearer {gh_token}", "Accept": "application/vnd.github+json"}
+    rel_res = requests.post(f"https://github.com{repo}/releases", headers=rel_headers, json={"tag_name": tag_name, "name": tag_name, "prerelease": True}).json()
+    upload_url = rel_res["upload_url"].split("{")[0]
+
+    with open(video_path, "rb") as vf:
+        asset_res = requests.post(upload_url, headers={"Authorization": f"Bearer {gh_token}", "Content-Type": "video/mp4"}, params={"name": video_path}, data=vf.read()).json()
+    public_mp4_url = asset_res["browser_download_url"]
+    print("5B. Hosted public MP4 for Instagram:", public_mp4_url, flush=True)
+
+    graph_base = f"https://facebook.com{ig_user_id}"
+    c_res = requests.post(f"{graph_base}/media", data={"media_type": "REELS", "video_url": public_mp4_url, "caption": meta["ig_caption"], "access_token": ig_token}).json()
+    creation_id = c_res.get("id")
+    if creation_id:
+        for _ in range(18):
+            time.sleep(10)
+            st = requests.get(f"https://facebook.com{creation_id}", params={"fields": "status_code", "access_token": ig_token}).json()
+            if st.get("status_code") == "FINISHED":
+                break
+        pub_res = requests.post(f"{graph_base}/media_publish", data={"creation_id": creation_id, "access_token": ig_token}).json()
+        print("5B. PUBLISHED INSTAGRAM REEL:", pub_res, flush=True)
+    else:
+        print("5B. Instagram container note:", c_res, flush=True)
+except Exception as e:
+    print("5B. Instagram note:", e, flush=True)
+
+# 3. PUBLISH TO LINKEDIN
+try:
+    li_token = os.environ["LINKEDIN_ACCESS_TOKEN"]
+    li_headers = {"Authorization": f"Bearer {li_token}", "X-Restli-Protocol-Version": "2.0.0"}
+    me_res = requests.get("https://linkedin.com", headers={"Authorization": f"Bearer {li_token}"}).json()
+    person_urn = f"urn:li:person:{me_res['sub']}"
+
+    reg_body = {
+        "registerUploadRequest": {
+            "recipes": ["urn:li:digitalmediaRecipe:feedshare-video"],
+            "owner": person_urn,
+            "serviceRelationships": [{"relationshipType": "OWNER", "identifier": "urn:li:userGeneratedContent"}]
+        }
+    }
+    reg_res = requests.post("https://linkedin.com", headers={**li_headers, "Content-Type": "application/json"}, json=reg_body).json()
+    val = reg_res["value"]
+    asset_urn = val["asset"]
+    li_upload_url = val["uploadMechanism"]["com.linkedin.digitalmedia.uploading.MediaUploadHttpRequest"]["uploadUrl"]
+
+    with open(video_path, "rb") as vf:
+        requests.put(li_upload_url, headers={"Authorization": f"Bearer {li_token}", "Content-Type": "application/octet-stream"}, data=vf.read())
+
+    post_body = {
+        "author": person_urn,
+        "lifecycleState": "PUBLISHED",
+        "specificContent": {
+            "com.linkedin.ugc.ShareContent": {
+                "shareCommentary": {"text": meta["linkedin_post"]},
+                "shareMediaCategory": "VIDEO",
+                "media": [{"status": "READY", "media": asset_urn, "title": {"text": meta["title"].replace(" #Shorts", "")}}]
+            }
+        },
+        "visibility": {"com.linkedin.ugc.MemberNetworkVisibility": "PUBLIC"}
+    }
+    li_post_res = requests.post("https://linkedin.com", headers={**li_headers, "Content-Type": "application/json"}, json=post_body).json()
+    print("5C. PUBLISHED LINKEDIN VIDEO POST:", li_post_res, flush=True)
+except Exception as e:
+    print("5C. LinkedIn note:", e, flush=True)
+
+with open("history.txt", "a", encoding="utf-8") as h:
+    h.write(f"{meta['title']} | {yt_link}\n")
