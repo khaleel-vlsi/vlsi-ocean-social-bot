@@ -1,4 +1,5 @@
 import os, time, json, requests
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlunparse
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
@@ -68,12 +69,13 @@ try:
 except Exception as e:
     print("5B. Instagram note:", e, flush=True)
 
-# 3. PUBLISH TO LINKEDIN (Modern REST Videos + Posts API)
+# 3. PUBLISH TO LINKEDIN (Auto-Updating Active YYYYMM Version Header)
 try:
     li_token = os.environ["LINKEDIN_ACCESS_TOKEN"].strip()
+    active_li_ver = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y%m")
     li_headers = {
         "Authorization": f"Bearer {li_token}",
-        "LinkedIn-Version": "202411",
+        "Linkedin-Version": active_li_ver,
         "X-Restli-Protocol-Version": "2.0.0",
         "Content-Type": "application/json"
     }
