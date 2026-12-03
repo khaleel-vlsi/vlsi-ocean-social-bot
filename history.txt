@@ -1,2 +1,3 @@
 Why Hold Violation ignores clock frequency #Shorts | https://youtu.bepJEYcMzZW9Y
 Floorplan Sanity: The Golden Rule Before PnR #Shorts | https://youtu.be/8SMUefqhKdY
+Why Clock Gating Degrades Power and Timing #Shorts | https://youtu.be/e3offY4jSP8
