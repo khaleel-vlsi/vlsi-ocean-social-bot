@@ -1,0 +1,38 @@
+name: VLSI Physical Design Ocean Omni-Channel Publisher
+on:
+  schedule:
+    - cron: '30 4 * * *'   # 10:00 AM IST (Morning College & Office Engineering Break)
+    - cron: '30 14 * * *'  # 8:00 PM IST  (Evening Interview Prep & US Morning Peak)
+  workflow_dispatch:
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install google-genai edge-tts gTTS requests google-api-python-client google-auth-oauthlib pillow scipy moviepy==1.0.3
+      - name: Generate, Render & Publish to YouTube + Instagram + LinkedIn
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python bot.py
+          python render.py
+          python publish_all.py
+      - name: Save Topic History
+        run: |
+          git config user.name "VLSI Ocean Bot"
+          git config user.email "bot@://github.com"
+          git add history.txt
+          git commit -m "Update VLSI Ocean topic history" || exit 0
+          git pull --rebase
+          git push
