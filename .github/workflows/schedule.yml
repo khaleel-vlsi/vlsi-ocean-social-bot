@@ -1,8 +1,15 @@
 name: VLSI Physical Design Ocean Omni-Channel Publisher
 on:
   schedule:
-    - cron: '30 4 * * *'   # 10:00 AM IST (Morning College & Office Engineering Break)
-    - cron: '30 14 * * *'  # 8:00 PM IST  (Evening Interview Prep & US Morning Peak)
+    # EVERY 2 HOURS DURING INDIAN INSTAGRAM ACTIVE TRAFFIC (8:00 AM - 10:00 PM IST)
+    - cron: '30 2 * * *'    # 8:00 AM IST  (Morning College & Commute Scroll)
+    - cron: '30 4 * * *'    # 10:00 AM IST (Mid-Morning Break)
+    - cron: '30 6 * * *'    # 12:00 PM IST (Lunch Hour Peak)
+    - cron: '30 8 * * *'    # 2:00 PM IST  (Afternoon Campus & Lab Break)
+    - cron: '30 10 * * *'   # 4:00 PM IST  (Evening Tea & Commute Start)
+    - cron: '30 12 * * *'   # 6:00 PM IST  (Prime Evening Instagram Surge)
+    - cron: '30 14 * * *'   # 8:00 PM IST  (Peak Dinner & Study Scroll)
+    - cron: '30 16 * * *'   # 10:00 PM IST (Peak Late-Night Student & Engineer Scroll)
   workflow_dispatch:
 
 permissions:
@@ -26,6 +33,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python bot.py
@@ -34,7 +42,7 @@ jobs:
       - name: Save Topic History
         run: |
           git config user.name "VLSI Ocean Bot"
-          git config user.email "bot@://github.com"
+          git config user.email "bot@https://github.com"
           git add history.txt
           git commit -m "Update VLSI Ocean topic history" || exit 0
           git pull --rebase
