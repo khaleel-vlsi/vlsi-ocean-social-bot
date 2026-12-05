@@ -12,3 +12,4 @@ CTS, NDR Shielding, and IR Drop Impact Explained #Shorts | https://youtu.be/eCem
 Why Routing Congestion Causes Timing Closure Failures #Shorts | https://youtu.be/Wg-msLhSPoc
 Mastering Setup and Hold Timing Formulas #Shorts | https://youtu.be/R7-X7GgNhGk
 Preventing PnR Crashes: The Input Sanity Check #Shorts | https://youtu.be/Cm1MoJd9CXY
+Why Does Max Transition Impact Setup Timing? #Shorts | https://youtu.be/oWn2NkBvyzY
