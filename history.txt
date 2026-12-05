@@ -11,3 +11,4 @@ Boost Your Productivity: 3-Line TCL Automation #Shorts | https://youtu.be/XzBEmr
 CTS, NDR Shielding, and IR Drop Impact Explained #Shorts | https://youtu.be/eCemEq3cvAM
 Why Routing Congestion Causes Timing Closure Failures #Shorts | https://youtu.be/Wg-msLhSPoc
 Mastering Setup and Hold Timing Formulas #Shorts | https://youtu.be/R7-X7GgNhGk
+Preventing PnR Crashes: The Input Sanity Check #Shorts | https://youtu.be/Cm1MoJd9CXY
