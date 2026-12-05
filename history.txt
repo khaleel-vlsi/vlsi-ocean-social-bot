@@ -7,3 +7,4 @@ Roadmap to Landing a Physical Design Job for Free #Shorts | https://youtu.be/8gQ
 Mastering STA Timing: Setup vs Hold Constraints #Shorts | https://youtu.be/OeYgyuAZ29Y
 Floorplan Sanity: Preventing PnR Database Crashes #Shorts | https://youtu.be/DeN-syxoVKE
 Why Scan Chains Break During Physical Design #Shorts | https://youtu.be/A_H8IzfwCUA
+Boost Your Productivity: 3-Line TCL Automation #Shorts | https://youtu.be/XzBEmrrPwu8
