@@ -5,3 +5,4 @@ Automate Physical Design with 3-Line TCL Scripts #Shorts | https://youtu.be/-qzB
 Mastering CTS: NDR Shielding and IR Drop Impact #Shorts | https://youtu.be/3-NwRazGhUw
 Roadmap to Landing a Physical Design Job for Free #Shorts | https://youtu.be/8gQj3x8NBxI
 Mastering STA Timing: Setup vs Hold Constraints #Shorts | https://youtu.be/OeYgyuAZ29Y
+Floorplan Sanity: Preventing PnR Database Crashes #Shorts | https://youtu.be/DeN-syxoVKE
