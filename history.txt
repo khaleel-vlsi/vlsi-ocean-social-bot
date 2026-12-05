@@ -14,3 +14,4 @@ Mastering Setup and Hold Timing Formulas #Shorts | https://youtu.be/R7-X7GgNhGk
 Preventing PnR Crashes: The Input Sanity Check #Shorts | https://youtu.be/Cm1MoJd9CXY
 Why Does Max Transition Impact Setup Timing? #Shorts | https://youtu.be/oWn2NkBvyzY
 Fix Timing Fast: 3-Line TCL Automation for PD #Shorts | https://youtu.be/ZtW3aTlxk3c
+CTS, NDR Shielding and IR Drop: Physical Design Deep Dive #Shorts | https://youtu.be/LxtGCGdiLbg
