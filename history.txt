@@ -16,3 +16,4 @@ Why Does Max Transition Impact Setup Timing? #Shorts | https://youtu.be/oWn2NkBv
 Fix Timing Fast: 3-Line TCL Automation for PD #Shorts | https://youtu.be/ZtW3aTlxk3c
 CTS, NDR Shielding and IR Drop: Physical Design Deep Dive #Shorts | https://youtu.be/LxtGCGdiLbg
 Why Routing Layers Matter for IR Drop #Shorts | https://youtu.be/T9HqHRWeTUQ
+Unlocking STA Setup and Hold Timing Formulas #Shorts | https://youtu.be/oDIcIDrsxM0
