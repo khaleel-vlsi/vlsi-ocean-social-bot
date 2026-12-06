@@ -20,3 +20,4 @@ Unlocking STA Setup and Hold Timing Formulas #Shorts | https://youtu.be/oDIcIDrs
 Floorplan Pin Density: The Hidden PnR Killer #Shorts | https://youtu.be/VmuBU2-OIgk
 Why Does Multicycle Path Affect Setup Timing? #Shorts | https://youtu.be/MHQqJyAJy4A
 Automate Physical Design: The TCL Reporting Loop #Shorts | https://youtu.be/1-4EB0rHv-Y
+CTS, NDR and IR Drop: The Hidden PnR Relationship #Shorts | https://youtu.be/L81zAYSNLCo
