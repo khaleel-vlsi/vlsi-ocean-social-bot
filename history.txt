@@ -21,3 +21,4 @@ Floorplan Pin Density: The Hidden PnR Killer #Shorts | https://youtu.be/VmuBU2-O
 Why Does Multicycle Path Affect Setup Timing? #Shorts | https://youtu.be/MHQqJyAJy4A
 Automate Physical Design: The TCL Reporting Loop #Shorts | https://youtu.be/1-4EB0rHv-Y
 CTS, NDR and IR Drop: The Hidden PnR Relationship #Shorts | https://youtu.be/L81zAYSNLCo
+Why Does Signal Skew Kill Your Timing Closure? #Shorts | https://youtu.be/2z25SJT9sMs
