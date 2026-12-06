@@ -17,3 +17,4 @@ Fix Timing Fast: 3-Line TCL Automation for PD #Shorts | https://youtu.be/ZtW3aTl
 CTS, NDR Shielding and IR Drop: Physical Design Deep Dive #Shorts | https://youtu.be/LxtGCGdiLbg
 Why Routing Layers Matter for IR Drop #Shorts | https://youtu.be/T9HqHRWeTUQ
 Unlocking STA Setup and Hold Timing Formulas #Shorts | https://youtu.be/oDIcIDrsxM0
+Floorplan Pin Density: The Hidden PnR Killer #Shorts | https://youtu.be/VmuBU2-OIgk
