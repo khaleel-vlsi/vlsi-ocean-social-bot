@@ -23,3 +23,4 @@ Automate Physical Design: The TCL Reporting Loop #Shorts | https://youtu.be/1-4E
 CTS, NDR and IR Drop: The Hidden PnR Relationship #Shorts | https://youtu.be/L81zAYSNLCo
 Why Does Signal Skew Kill Your Timing Closure? #Shorts | https://youtu.be/2z25SJT9sMs
 Mastering the STA Constraint Interview Trap #Shorts | https://youtu.be/VbJL-fq8-N8
+Why Floorplan Pin Placement Breaks Your PnR Timing #Shorts | https://youtu.be/PTYQhm6OyxU
