@@ -25,3 +25,4 @@ Why Does Signal Skew Kill Your Timing Closure? #Shorts | https://youtu.be/2z25SJ
 Mastering the STA Constraint Interview Trap #Shorts | https://youtu.be/VbJL-fq8-N8
 Why Floorplan Pin Placement Breaks Your PnR Timing #Shorts | https://youtu.be/PTYQhm6OyxU
 Why Hold Buffers Cause Crosstalk Noise #Shorts | https://youtu.be/Usl_NxOKNYo
+Automate Physical Design: The 3-Line TCL Expert Trick #Shorts | https://youtu.be/8tMFLU8_RoA
