@@ -30,3 +30,4 @@ Clock Shielding and IR Drop: Physical Design Reality #Shorts | https://youtu.be/
 Stop Overpaying for Physical Design Training #Shorts | https://youtu.be/Yu6dMwAU6DQ
 STA Setup vs Hold: Why Frequency Matters #Shorts | https://youtu.be/v8gGle5937w
 Macro Halo Sanity Check in ICC2 and Innovus #Shorts | https://youtu.be/bLGPaJ5Te-g
+Why Voltage Drops Kill Setup but Not Hold #Shorts | https://youtu.be/2CMe5rc2QgI
