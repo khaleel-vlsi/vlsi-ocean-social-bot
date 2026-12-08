@@ -34,3 +34,4 @@ Why Voltage Drops Kill Setup but Not Hold #Shorts | https://youtu.be/2CMe5rc2QgI
 Automate High-Fanout Net Audits with TCL #Shorts | https://youtu.be/L2faCKrlJ5E
 Why Clock Shields Cause Dynamic IR Drop #Shorts | https://youtu.be/D9lvrcmOn88
 Roadmap to PD Engineering: Stop Wasting Your Salary #Shorts | https://youtu.be/ZyKwr-zVeqk
+Why Hold Violations Ignore Clock Frequency #Shorts | https://youtu.be/CFC0hXD3bqc
