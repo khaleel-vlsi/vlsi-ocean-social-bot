@@ -28,3 +28,4 @@ Why Hold Buffers Cause Crosstalk Noise #Shorts | https://youtu.be/Usl_NxOKNYo
 Automate Physical Design: The 3-Line TCL Expert Trick #Shorts | https://youtu.be/8tMFLU8_RoA
 Clock Shielding and IR Drop: Physical Design Reality #Shorts | https://youtu.be/5kLZWwve7Us
 Stop Overpaying for Physical Design Training #Shorts | https://youtu.be/Yu6dMwAU6DQ
+STA Setup vs Hold: Why Frequency Matters #Shorts | https://youtu.be/v8gGle5937w
