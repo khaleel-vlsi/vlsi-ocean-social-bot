@@ -39,3 +39,4 @@ Off-Grid PG Mesh DRC Traps in ICC2 & Innovus #Shorts | https://youtu.be/Xp7dvOAf
 Why Does OCV Affect Hold Timing More Than Setup? #Shorts | https://youtu.be/Nk5Z91psC5M
 Debug High-Fanout Nets with This 3-Line TCL Script #Shorts | https://youtu.be/Io-Bn4BYSYE
 Why NDR Shielding Impacts IR Drop During CTS #Shorts | https://youtu.be/Ne0MYF3EMGQ
+Roadmap to PD Engineering: Free Career Path #Shorts | https://youtu.be/SDrQ5tR4q4I
