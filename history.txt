@@ -37,3 +37,4 @@ Roadmap to PD Engineering: Stop Wasting Your Salary #Shorts | https://youtu.be/Z
 Why Hold Violations Ignore Clock Frequency #Shorts | https://youtu.be/CFC0hXD3bqc
 Off-Grid PG Mesh DRC Traps in ICC2 & Innovus #Shorts | https://youtu.be/Xp7dvOAfa6E
 Why Does OCV Affect Hold Timing More Than Setup? #Shorts | https://youtu.be/Nk5Z91psC5M
+Debug High-Fanout Nets with This 3-Line TCL Script #Shorts | https://youtu.be/Io-Bn4BYSYE
