@@ -42,3 +42,4 @@ Why NDR Shielding Impacts IR Drop During CTS #Shorts | https://youtu.be/Ne0MYF3E
 Roadmap to PD Engineering: Free Career Path #Shorts | https://youtu.be/SDrQ5tR4q4I
 Why Setup Time Depends on Clock Period #Shorts | https://youtu.be/R1Mdpwi4fl8
 Why ICC2 and Innovus Floorplan Sanity Checks Fail #Shorts | https://youtu.be/hL_OYHAlIjU
+Why Does ECO Loop Require Tie-Cells? #Shorts | https://youtu.be/W6ZWElxv3cE
