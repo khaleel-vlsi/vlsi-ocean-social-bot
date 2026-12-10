@@ -49,3 +49,4 @@ Roadmap: Become a PD Engineer Without Spending Lakhs #Shorts |
 Unlocking The Core Logic of STA Constraints #Shorts | 
 Fix PG Rail Alignment DRCs in ICC2 and Innovus #Shorts | 
 Why Does Max Capacitance DRC Cause Setup Issues? #Shorts | 
+Automate Physical Design: The 3-Line TCL Expert Trick #Shorts | 
