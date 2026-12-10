@@ -44,3 +44,4 @@ Why Setup Time Depends on Clock Period #Shorts | https://youtu.be/R1Mdpwi4fl8
 Why ICC2 and Innovus Floorplan Sanity Checks Fail #Shorts | https://youtu.be/hL_OYHAlIjU
 Why Does ECO Loop Require Tie-Cells? #Shorts | https://youtu.be/W6ZWElxv3cE
 Automate Floating Macro Pin Checks with TCL #Shorts | https://youtu.be/TSOcbHYZoVM
+CTS NDR and IR Drop: The Hidden Trade-off #Shorts | https://youtu.be/zX2tRFnCiz0
