@@ -54,3 +54,4 @@ Why Clock Shielding Impacts IR Drop and CTS Timing #Shorts |
 Roadmap to PD Engineering: Avoid the Coaching Trap #Shorts | 
 Mastering the Setup and Hold Timing Equation #Shorts | 
 Why Floorplan Layer Constraints Cause DRC Failures #Shorts | 
+Why Does Max Transition Impact Setup Timing? #Shorts | 
