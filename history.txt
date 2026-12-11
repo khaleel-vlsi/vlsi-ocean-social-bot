@@ -52,3 +52,4 @@ Why Does Max Capacitance DRC Cause Setup Issues? #Shorts |
 Automate Physical Design: The 3-Line TCL Expert Trick #Shorts | 
 Why Clock Shielding Impacts IR Drop and CTS Timing #Shorts | 
 Roadmap to PD Engineering: Avoid the Coaching Trap #Shorts | 
+Mastering the Setup and Hold Timing Equation #Shorts | 
