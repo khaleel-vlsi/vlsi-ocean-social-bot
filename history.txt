@@ -63,3 +63,4 @@ Why Floorplan Pin Placement Breaks Synthesis #Shorts |
 Why Does Multi-Corner Multi-Mode (MCMM) Matter? #Shorts | 
 Automate Leakage Power Reporting in 3 Lines #Shorts | 
 CTS NDR Shielding vs IR Drop: The Hidden Conflict #Shorts | 
+Stop Paying 2 Lakhs for Physical Design Training #Shorts | 
