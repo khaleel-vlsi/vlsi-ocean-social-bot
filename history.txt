@@ -65,3 +65,4 @@ Automate Leakage Power Reporting in 3 Lines #Shorts |
 CTS NDR Shielding vs IR Drop: The Hidden Conflict #Shorts | 
 Stop Paying 2 Lakhs for Physical Design Training #Shorts | 
 Why Setup Violations Kill Your Timing Budget #Shorts | 
+Why Floorplan Pin Assignments Corrupt Timing #Shorts | 
