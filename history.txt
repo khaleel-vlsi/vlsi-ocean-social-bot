@@ -61,3 +61,4 @@ Roadmap: Landing Your First Physical Design Role #Shorts |
 Mastering the STA Timing Equation #Shorts | 
 Why Floorplan Pin Placement Breaks Synthesis #Shorts | 
 Why Does Multi-Corner Multi-Mode (MCMM) Matter? #Shorts | 
+Automate Leakage Power Reporting in 3 Lines #Shorts | 
