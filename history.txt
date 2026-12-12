@@ -58,3 +58,4 @@ Why Does Max Transition Impact Setup Timing? #Shorts |
 Mastering Design Rule Checks with 3-Line TCL #Shorts | 
 CTS NDR Shielding and IR Drop Optimization Tactics #Shorts | 
 Roadmap: Landing Your First Physical Design Role #Shorts | 
+Mastering the STA Timing Equation #Shorts | 
