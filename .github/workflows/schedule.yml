@@ -43,14 +43,15 @@ jobs:
           python publish_all.py
       - name: Save 500-Topic Queue & History
         run: |
+          rm -f *.mp4 *.mp3 *.wav *.png *.jpg *.srt video_meta.json
           git config user.name "VLSI Ocean Bot"
           git config user.email "vlsi-bot@https://github.com"
-          for f in vlsi_500_topics.json completed_500_archive.jsonl vlsi_history.txt; do
+          for f in vlsi_500_topics.json website_pages.json completed_500_archive.jsonl vlsi_history.txt; do
             if [ -f "$f" ]; then
               echo "Staging $f"
               git add "$f"
             fi
           done
           git commit -m "Update VLSI 500-topic queue progress" || echo "Nothing new to commit"
-          git pull --rebase
+          git pull --rebase --autostash
           git push
