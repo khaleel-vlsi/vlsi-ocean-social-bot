@@ -13,7 +13,8 @@
       "id": 2,
       "badge": "FOUNDATIONS",
       "topic": "N-type vs P-type transistors: The building blocks of silicon",
-      "done": false
+      "done": true,
+      "title": "N-Type vs P-Type Transistors in Silicon"
     },
     {
       "id": 3,
