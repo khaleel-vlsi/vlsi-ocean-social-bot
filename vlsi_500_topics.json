@@ -41,7 +41,8 @@
       "id": 6,
       "badge": "FOUNDATIONS",
       "topic": "Leakage power vs Dynamic power: Where does the battery go?",
-      "done": false
+      "done": true,
+      "title": "Leakage vs Dynamic Power in ASIC Physical Design"
     },
     {
       "id": 7,

@@ -3,3 +3,4 @@
 #3/500 | FOUNDATIONS | CMOS Inverter Operation Explained
 #4/500 | FOUNDATIONS | Demystifying the CMOS VTC Curve
 #5/500 | FOUNDATIONS | Parasitic Capacitance: The CMOS Speed Killer
+#6/500 | FOUNDATIONS | Leakage vs Dynamic Power in ASIC Physical Design
