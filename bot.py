@@ -1,9 +1,13 @@
-import os, json, random, asyncio, edge_tts
+import os, json, random, asyncio, requests, edge_tts
 from gtts import gTTS
+import numpy as np
+from scipy.io.wavfile import write as write_wav
+from moviepy.editor import AudioFileClip
 from google import genai
 from topic_planner import ensure_500_topic_queue, get_models, QUEUE_FILE
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
+PIXABAY_API_KEY = os.environ["PIXABAY_API_KEY"]
 
 queue_data = ensure_500_topic_queue()
 next_item = next((t for t in queue_data["topics"] if not t.get("done")), None)
@@ -15,7 +19,6 @@ badge = next_item["badge"]
 subtopic = next_item["topic"]
 print(f"0. Producing Video #{topic_num}/500 [{badge}]: {subtopic}", flush=True)
 
-# 15-second closing spoken CTAs highlighting your 59 modules, quizzes, flow roadmap, and plans
 PLATFORM_CTAS = [
     "Want the complete 59 module physical design path, interactive flow roadmap, module quizzes, and recorded EDA tool classes? Visit vlsiphysicaldesignocean dot com, start with eight free modules, and subscribe today.",
     "Master RTL to GDSII in one place at vlsiphysicaldesignocean dot com. Practice module wise quizzes, explore real ICC2 and Innovus scripts, check the interactive roadmap, and unlock full access starting at 499 rupees.",
@@ -79,3 +82,40 @@ try:
     asyncio.run(try_tts(pkg["script"]))
 except Exception:
     gTTS(text=pkg["script"], lang="en").save("voice.mp3")
+
+# Generate clean tech background audio track (bgm_ready.wav)
+va = AudioFileClip("voice.mp3")
+target_duration = min(va.duration, 58.0)
+va.close()
+
+sr = 22050
+t = np.linspace(0, target_duration, int(sr * target_duration), endpoint=False)
+pulse = 0.5 + 0.5 * np.sin(2 * np.pi * 2.0 * t)
+pad = np.sin(2 * np.pi * 110.0 * t) + 0.5 * np.sin(2 * np.pi * 164.81 * t) + 0.35 * np.sin(2 * np.pi * 220.0 * t) * pulse
+wave = pad / (np.max(np.abs(pad)) or 1.0)
+write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
+
+# Download Pixabay tech & microchip clips (clip_*.mp4)
+total_vid_time, clip_count = 0.0, 0
+vid_api = "/".join(["https:/", "pixabay.com", "api", "videos"]) + "/"
+keywords = pkg.get("video_keywords", []) + ["microchip circuit", "server room", "motherboard", "technology data"]
+
+for kw in keywords:
+    if total_vid_time >= target_duration + 6.0:
+        break
+    try:
+        res = requests.get(vid_api, params=dict(key=PIXABAY_API_KEY, q=kw, per_page=5), timeout=15).json()
+        for v in res.get("hits", []):
+            if total_vid_time >= target_duration + 6.0:
+                break
+            vids = v.get("videos", {})
+            v_url = vids.get("medium", {}).get("url") or vids.get("small", {}).get("url")
+            if not v_url:
+                continue
+            with open(f"clip_{clip_count}.mp4", "wb") as f:
+                f.write(requests.get(v_url, timeout=20).content)
+            total_vid_time += min(float(v.get("duration", 3.0)), 3.0)
+            clip_count += 1
+    except Exception:
+        continue
+print(f"2. Generated bgm_ready.wav & downloaded {clip_count} tech clips!", flush=True)
