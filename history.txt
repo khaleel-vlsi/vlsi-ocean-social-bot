@@ -74,3 +74,4 @@ Why Hold Violation is Independent of Clock Period #Shorts |
 Floorplan Sanity: The Missing LEF and DEF Link #Shorts | 
 Why Can't You Fix Setup Violations Using Only Buffers? #Shorts | 
 Automate Net Length Queries with 3-Line TCL #Shorts | 
+Why NDR Shielding Triggers IR Drop Issues #Shorts | 
