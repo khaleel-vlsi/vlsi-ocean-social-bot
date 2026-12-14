@@ -4,6 +4,7 @@ from google import genai
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 QUEUE_FILE = "vlsi_500_topics.json"
+PAGES_FILE = "website_pages.json"
 ARCHIVE_FILE = "completed_500_archive.jsonl"
 
 DOMAINS = [
@@ -19,31 +20,47 @@ DOMAINS = [
     ("ADVANCED NODES", "7nm / 5nm / 3nm FinFET & GAA Nodes: Double Patterning, Via Resistance, Fin Grid, Multi-Bit Flip-Flops (MBFF), DFM & Yield")
 ]
 
-def crawl_website_topics():
-    found = []
+def crawl_website_structure():
+    found_topics = []
+    found_pages = []
     headers = {"User-Agent": "VLSIOceanPlanner/1.0"}
-    for url in ["https://vlsiphysicaldesignocean.com", "https://vlsiphysicaldesignocean.com"]:
+    base_url = "https://" + "vlsiphysicaldesignocean.com"
+
+    for url in [base_url, f"{base_url}/sitemap.xml", f"{base_url}/sitemap_index.xml"]:
         try:
             html = requests.get(url, headers=headers, timeout=12).text
-            # Extract URL slugs from sitemap and headings from homepage
-            slugs = re.findall(r"vlsiphysicaldesignocean\.com/([a-z0-9\-/]+)", html.lower())
-            for s in slugs:
-                clean = s.strip("/").replace("-", " ").replace("/", " - ").title()
-                if len(clean) > 8 and not any(x in clean.lower() for x in ("wp ", "tag", "category", "author", "page", "privacy", "contact", "about")):
-                    found.append(clean)
+            # Discover all internal navigation pages & sections
+            links = re.findall(r'href=["\']([^"\']+)["\']', html, flags=re.I)
+            for lk in links:
+                if "vlsiphysicaldesignocean.com" in lk or lk.startswith("/"):
+                    clean_path = re.sub(r"^https?://(www\.)?vlsiphysicaldesignocean\.com", "", lk).strip("/")
+                    if clean_path and not any(x in clean_path.lower() for x in (".xml", ".css", ".js", ".png", ".jpg", "wp-content", "wp-json")):
+                        label = clean_path.replace("-", " ").replace("/", " > ").title()
+                        found_pages.append({"path": f"/{clean_path}", "label": label})
+
+            # Extract topic headings from homepage
             headings = re.findall(r"<h[1-3][^>]*>(.*?)</h[1-3]>", html, flags=re.I | re.S)
             for h in headings:
                 txt = re.sub(r"<[^>]+>", "", h).strip()
                 if 8 <= len(txt) <= 90:
-                    found.append(txt)
+                    found_topics.append(txt)
         except Exception:
             continue
-    seen, unique_site = set(), []
-    for item in found:
-        if item.lower() not in seen:
-            seen.add(item.lower())
-            unique_site.append(item)
-    return unique_site[:80]
+
+    seen_p, unique_pages = set(), []
+    for p in found_pages:
+        if p["path"].lower() not in seen_p:
+            seen_p.add(p["path"].lower())
+            unique_pages.append(p)
+
+    seen_t, unique_topics = set(), []
+    for t in found_topics:
+        if t.lower() not in seen_t:
+            seen_t.add(t.lower())
+            unique_topics.append(t)
+
+    json.dump({"updated_at": datetime.now(timezone.utc).isoformat(), "pages": unique_pages[:40]}, open(PAGES_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    return unique_topics[:80], unique_pages[:40]
 
 def get_models(client):
     pref = ["models/gemini-3.5-flash-lite", "models/gemini-3.5-flash", "models/gemini-3.0-flash"]
@@ -57,7 +74,6 @@ def ensure_500_topic_queue():
         if pending:
             return data
 
-    # Archive previous 500 completed topics if renewing!
     archived_titles = []
     if os.path.exists(QUEUE_FILE):
         old_data = json.load(open(QUEUE_FILE, encoding="utf-8"))
@@ -69,8 +85,8 @@ def ensure_500_topic_queue():
             if line.strip():
                 archived_titles.append(json.loads(line).get("topic", ""))
 
-    print("Building fresh 500-topic ASIC Physical Design plan from vlsiphysicaldesignocean.com...", flush=True)
-    site_topics = crawl_website_topics()
+    print("Crawling vlsiphysicaldesignocean.com pages & building 500-topic plan...", flush=True)
+    site_topics, site_pages = crawl_website_structure()
     client = genai.Client(api_key=GEMINI_API_KEY)
     models = get_models(client)
 
@@ -78,12 +94,11 @@ def ensure_500_topic_queue():
     seen_lower = {x.lower() for x in archived_titles}
 
     for idx_d, (badge, domain_desc) in enumerate(DOMAINS):
-        site_hint = f"Website reference topics to align with: {', '.join(site_topics[idx_d*8:(idx_d+1)*8])}" if site_topics else ""
-        avoid_hint = f"Never repeat any of these previously covered topics: {', '.join(archived_titles[-60:])}" if archived_titles else ""
-        prompt = f"""Generate exactly 50 distinct, non-overlapping ASIC Physical Design micro-video topics for the category '{badge}' ({domain_desc}).
+        site_hint = f"Website reference topics: {', '.join(site_topics[idx_d*8:(idx_d+1)*8])}" if site_topics else ""
+        avoid_hint = f"Never repeat: {', '.join(archived_titles[-60:])}" if archived_titles else ""
+        prompt = f"""Generate exactly 50 distinct, non-overlapping ASIC Physical Design micro-video topics for '{badge}' ({domain_desc}).
 {site_hint}
 {avoid_hint}
-Each topic must be specific enough for a 35–45 second engineering Reel/Short (e.g., exact timing check, command, physical failure mechanism, or interview question).
 Return ONLY valid JSON: list of 50 strings."""
         for m_name in models:
             try:
@@ -102,7 +117,7 @@ Return ONLY valid JSON: list of 50 strings."""
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "total_topics": len(all_500),
-        "website_topics_found": len(site_topics),
+        "website_pages_found": len(site_pages),
         "topics": all_500[:500]
     }
     json.dump(payload, open(QUEUE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
