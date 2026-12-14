@@ -48,7 +48,8 @@
       "id": 7,
       "badge": "FOUNDATIONS",
       "topic": "What is RC delay and why does wire length matter?",
-      "done": false
+      "done": true,
+      "title": "Why Wire Length Dominates Chip Delay"
     },
     {
       "id": 8,

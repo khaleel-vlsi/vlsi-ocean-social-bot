@@ -4,3 +4,4 @@
 #4/500 | FOUNDATIONS | Demystifying the CMOS VTC Curve
 #5/500 | FOUNDATIONS | Parasitic Capacitance: The CMOS Speed Killer
 #6/500 | FOUNDATIONS | Leakage vs Dynamic Power in ASIC Physical Design
+#7/500 | FOUNDATIONS | Why Wire Length Dominates Chip Delay
