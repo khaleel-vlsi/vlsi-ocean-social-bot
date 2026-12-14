@@ -75,3 +75,4 @@ Floorplan Sanity: The Missing LEF and DEF Link #Shorts |
 Why Can't You Fix Setup Violations Using Only Buffers? #Shorts | 
 Automate Net Length Queries with 3-Line TCL #Shorts | 
 Why NDR Shielding Triggers IR Drop Issues #Shorts | 
+Stop Paying Lakhs for Physical Design Careers #Shorts | 
