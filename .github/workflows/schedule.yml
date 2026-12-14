@@ -1,22 +1,21 @@
-name: VLSI Physical Design Ocean Omni-Channel Publisher
+name: VLSI Ocean Omni-Channel Auto Publisher
 on:
   schedule:
-    # EVERY 2 HOURS DURING INDIAN INSTAGRAM ACTIVE TRAFFIC (8:00 AM - 10:00 PM IST)
-    - cron: '30 2 * * *'    # 8:00 AM IST  (Morning College & Commute Scroll)
-    - cron: '30 4 * * *'    # 10:00 AM IST (Mid-Morning Break)
-    - cron: '30 6 * * *'    # 12:00 PM IST (Lunch Hour Peak)
-    - cron: '30 8 * * *'    # 2:00 PM IST  (Afternoon Campus & Lab Break)
-    - cron: '30 10 * * *'   # 4:00 PM IST  (Evening Tea & Commute Start)
-    - cron: '30 12 * * *'   # 6:00 PM IST  (Prime Evening Instagram Surge)
-    - cron: '30 14 * * *'   # 8:00 PM IST  (Peak Dinner & Study Scroll)
-    - cron: '30 16 * * *'   # 10:00 PM IST (Peak Late-Night Student & Engineer Scroll)
+    - cron: '30 2 * * *'    # 8:00 AM IST
+    - cron: '30 4 * * *'    # 10:00 AM IST
+    - cron: '30 6 * * *'    # 12:00 PM IST (Instagram + LinkedIn)
+    - cron: '30 8 * * *'    # 2:00 PM IST
+    - cron: '30 10 * * *'   # 4:00 PM IST (Instagram + LinkedIn)
+    - cron: '30 12 * * *'   # 6:00 PM IST
+    - cron: '30 14 * * *'   # 8:00 PM IST
+    - cron: '30 16 * * *'   # 10:00 PM IST
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-and-publish:
+  publish-vlsi-video:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -24,26 +23,34 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install dependencies
-        run: pip install google-genai edge-tts gTTS requests google-api-python-client google-auth-oauthlib pillow scipy moviepy==1.0.3
-      - name: Generate, Render & Publish to YouTube + Instagram + LinkedIn
+        run: |
+          sudo apt-get update && sudo apt-get install -y fonts-dejavu-core
+          pip install google-genai edge-tts gTTS requests google-api-python-client google-auth-oauthlib pillow scipy moviepy==1.0.3
+      - name: Generate, Render & Publish VLSI Video (#1 to #500)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
-          LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
+          LINKEDIN_PERSON_URN: ${{ secrets.LINKEDIN_PERSON_URN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           python bot.py
           python render.py
           python publish_all.py
-      - name: Save Topic History
+      - name: Save 500-Topic Queue & History
         run: |
           git config user.name "VLSI Ocean Bot"
-          git config user.email "bot@https://github.com"
-          git add history.txt
-          git commit -m "Update VLSI Ocean topic history" || exit 0
+          git config user.email "vlsi-bot@https://github.com"
+          for f in vlsi_500_topics.json completed_500_archive.jsonl vlsi_history.txt; do
+            if [ -f "$f" ]; then
+              echo "Staging $f"
+              git add "$f"
+            fi
+          done
+          git commit -m "Update VLSI 500-topic queue progress" || echo "Nothing new to commit"
           git pull --rebase
           git push
