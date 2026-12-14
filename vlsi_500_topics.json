@@ -1,0 +1,3007 @@
+{
+  "generated_at": "2026-12-14T02:33:37.060283+00:00",
+  "total_topics": 500,
+  "topics": [
+    {
+      "id": 1,
+      "badge": "FOUNDATIONS",
+      "topic": "What is a MOSFET? The absolute basics of ASIC switching",
+      "done": true,
+      "title": "What is a MOSFET? ASIC Switching Basics"
+    },
+    {
+      "id": 2,
+      "badge": "FOUNDATIONS",
+      "topic": "N-type vs P-type transistors: The building blocks of silicon",
+      "done": false
+    },
+    {
+      "id": 3,
+      "badge": "FOUNDATIONS",
+      "topic": "Understanding CMOS Inverter operation in 60 seconds",
+      "done": false
+    },
+    {
+      "id": 4,
+      "badge": "FOUNDATIONS",
+      "topic": "VTC curve explained: How a transistor decides 0 and 1",
+      "done": false
+    },
+    {
+      "id": 5,
+      "badge": "FOUNDATIONS",
+      "topic": "Parasitic capacitance: The silent speed killer in CMOS",
+      "done": false
+    },
+    {
+      "id": 6,
+      "badge": "FOUNDATIONS",
+      "topic": "Leakage power vs Dynamic power: Where does the battery go?",
+      "done": false
+    },
+    {
+      "id": 7,
+      "badge": "FOUNDATIONS",
+      "topic": "What is RC delay and why does wire length matter?",
+      "done": false
+    },
+    {
+      "id": 8,
+      "badge": "FOUNDATIONS",
+      "topic": "Transistor sizing: Making logic gates faster",
+      "done": false
+    },
+    {
+      "id": 9,
+      "badge": "FOUNDATIONS",
+      "topic": "CMOS layout rules: Why we can't just draw rectangles",
+      "done": false
+    },
+    {
+      "id": 10,
+      "badge": "FOUNDATIONS",
+      "topic": "The anatomy of standard cell libraries",
+      "done": false
+    },
+    {
+      "id": 11,
+      "badge": "FOUNDATIONS",
+      "topic": "Combinational vs Sequential logic: State is everything",
+      "done": false
+    },
+    {
+      "id": 12,
+      "badge": "FOUNDATIONS",
+      "topic": "How a D-Flip-Flop actually remembers a bit",
+      "done": false
+    },
+    {
+      "id": 13,
+      "badge": "FOUNDATIONS",
+      "topic": "Setup time and Hold time explained with a relay race",
+      "done": false
+    },
+    {
+      "id": 14,
+      "badge": "FOUNDATIONS",
+      "topic": "Clock skew: The enemy of synchronous design",
+      "done": false
+    },
+    {
+      "id": 15,
+      "badge": "FOUNDATIONS",
+      "topic": "Metastability: When a flip-flop gets confused",
+      "done": false
+    },
+    {
+      "id": 16,
+      "badge": "FOUNDATIONS",
+      "topic": "Combinational loops: The worst mistake in digital design",
+      "done": false
+    },
+    {
+      "id": 17,
+      "badge": "FOUNDATIONS",
+      "topic": "Multiplexers: The Swiss Army knife of logic design",
+      "done": false
+    },
+    {
+      "id": 18,
+      "badge": "FOUNDATIONS",
+      "topic": "Adders: From half-adder to ripple-carry in 60 seconds",
+      "done": false
+    },
+    {
+      "id": 19,
+      "badge": "FOUNDATIONS",
+      "topic": "Finite State Machines (FSM): Controlling your ASIC",
+      "done": false
+    },
+    {
+      "id": 20,
+      "badge": "FOUNDATIONS",
+      "topic": "Clock gating: Saving power where it hurts",
+      "done": false
+    },
+    {
+      "id": 21,
+      "badge": "FOUNDATIONS",
+      "topic": "What is RTL? Register Transfer Level made simple",
+      "done": false
+    },
+    {
+      "id": 22,
+      "badge": "FOUNDATIONS",
+      "topic": "Verilog blocking vs non-blocking assignments: Stop the bugs",
+      "done": false
+    },
+    {
+      "id": 23,
+      "badge": "FOUNDATIONS",
+      "topic": "Always blocks in Verilog: Combinational vs Sequential",
+      "done": false
+    },
+    {
+      "id": 24,
+      "badge": "FOUNDATIONS",
+      "topic": "Parameters and Generate loops in Verilog for reusable RTL",
+      "done": false
+    },
+    {
+      "id": 25,
+      "badge": "FOUNDATIONS",
+      "topic": "Writing synthesizable Verilog: Dos and Don'ts",
+      "done": false
+    },
+    {
+      "id": 26,
+      "badge": "FOUNDATIONS",
+      "topic": "Testbenches 101: How to simulate your Verilog code",
+      "done": false
+    },
+    {
+      "id": 27,
+      "badge": "FOUNDATIONS",
+      "topic": "Finite State Machine coding styles in Verilog",
+      "done": false
+    },
+    {
+      "id": 28,
+      "badge": "FOUNDATIONS",
+      "topic": "Inferred latches: The accidental memory in your RTL",
+      "done": false
+    },
+    {
+      "id": 29,
+      "badge": "FOUNDATIONS",
+      "topic": "Array packing in Verilog: Packed vs Unpacked dimensions",
+      "done": false
+    },
+    {
+      "id": 30,
+      "badge": "FOUNDATIONS",
+      "topic": "Tasks vs Functions in Verilog: When to use which",
+      "done": false
+    },
+    {
+      "id": 31,
+      "badge": "FOUNDATIONS",
+      "topic": "What is logic synthesis? Turning Verilog into gates",
+      "done": false
+    },
+    {
+      "id": 32,
+      "badge": "FOUNDATIONS",
+      "topic": "The Synthesis Flow: From RTL to Netlist",
+      "done": false
+    },
+    {
+      "id": 33,
+      "badge": "FOUNDATIONS",
+      "topic": "Timing constraints: Telling the synthesizer what you want",
+      "done": false
+    },
+    {
+      "id": 34,
+      "badge": "FOUNDATIONS",
+      "topic": "Mapping logic: How RTL becomes NAND and NOR gates",
+      "done": false
+    },
+    {
+      "id": 35,
+      "badge": "FOUNDATIONS",
+      "topic": "Area, Power, and Timing: The ASIC designer's triangle",
+      "done": false
+    },
+    {
+      "id": 36,
+      "badge": "FOUNDATIONS",
+      "topic": "Timing reports 101: Reading slack like a pro",
+      "done": false
+    },
+    {
+      "id": 37,
+      "badge": "FOUNDATIONS",
+      "topic": "What is a Liberty (.lib) file?",
+      "done": false
+    },
+    {
+      "id": 38,
+      "badge": "FOUNDATIONS",
+      "topic": "Wire Load Models vs Physical Synthesis",
+      "done": false
+    },
+    {
+      "id": 39,
+      "badge": "FOUNDATIONS",
+      "topic": "Optimization techniques: Buffering, sizing, and cloning",
+      "done": false
+    },
+    {
+      "id": 40,
+      "badge": "FOUNDATIONS",
+      "topic": "False paths and Multi-cycle paths: When to ignore timing",
+      "done": false
+    },
+    {
+      "id": 41,
+      "badge": "FOUNDATIONS",
+      "topic": "Why do we need DFT (Design for Test)?",
+      "done": false
+    },
+    {
+      "id": 42,
+      "badge": "FOUNDATIONS",
+      "topic": "Stuck-at faults: The most common manufacturing defect",
+      "done": false
+    },
+    {
+      "id": 43,
+      "badge": "FOUNDATIONS",
+      "topic": "Scan chains: Turning sequential elements into shift registers",
+      "done": false
+    },
+    {
+      "id": 44,
+      "badge": "FOUNDATIONS",
+      "topic": "Automatic Test Pattern Generation (ATPG) basics",
+      "done": false
+    },
+    {
+      "id": 45,
+      "badge": "FOUNDATIONS",
+      "topic": "Boundary Scan and JTAG: Testing chips on the board",
+      "done": false
+    },
+    {
+      "id": 46,
+      "badge": "FOUNDATIONS",
+      "topic": "Memory BIST (Built-In Self-Test): Testing RAMs efficiently",
+      "done": false
+    },
+    {
+      "id": 47,
+      "badge": "FOUNDATIONS",
+      "topic": "IDDQ testing: Catching CMOS bridging faults",
+      "done": false
+    },
+    {
+      "id": 48,
+      "badge": "FOUNDATIONS",
+      "topic": "Test coverage: How do we know our chip is good?",
+      "done": false
+    },
+    {
+      "id": 49,
+      "badge": "FOUNDATIONS",
+      "topic": "Compression logic in DFT: Saving test time and cost",
+      "done": false
+    },
+    {
+      "id": 50,
+      "badge": "FOUNDATIONS",
+      "topic": "Bridging the gap: From DFT netlist to physical layout",
+      "done": false
+    },
+    {
+      "id": 51,
+      "badge": "TIMING & STA",
+      "topic": "What is Setup Time and Why Does It Kill Your Max Frequency?",
+      "done": false
+    },
+    {
+      "id": 52,
+      "badge": "TIMING & STA",
+      "topic": "Hold Time Violations Explained: Why Fast Paths Are Dangerous",
+      "done": false
+    },
+    {
+      "id": 53,
+      "badge": "TIMING & STA",
+      "topic": "The Anatomy of a Timing Path: Launch vs. Capture Clocks",
+      "done": false
+    },
+    {
+      "id": 54,
+      "badge": "TIMING & STA",
+      "topic": "Demystifying OCV (On-Chip Variation) in Modern ASIC Design",
+      "done": false
+    },
+    {
+      "id": 55,
+      "badge": "TIMING & STA",
+      "topic": "What is POCV / AOCV and How Does It Save PPA?",
+      "done": false
+    },
+    {
+      "id": 56,
+      "badge": "TIMING & STA",
+      "topic": "CRPR (Clock Reconvergence Pessimism Removal): What Is It and Why You Need It",
+      "done": false
+    },
+    {
+      "id": 57,
+      "badge": "TIMING & STA",
+      "topic": "Crosstalk Delay: When Your Neighboring Wire Slows You Down",
+      "done": false
+    },
+    {
+      "id": 58,
+      "badge": "TIMING & STA",
+      "topic": "Crosstalk Noise: Glitches That Cause Functional Failures",
+      "done": false
+    },
+    {
+      "id": 59,
+      "badge": "TIMING & STA",
+      "topic": "PrimeTime vs Tempus: Which Signoff STA Tool Should You Trust?",
+      "done": false
+    },
+    {
+      "id": 60,
+      "badge": "TIMING & STA",
+      "topic": "How to Fix a Setup Violation Without Changing the Netlist",
+      "done": false
+    },
+    {
+      "id": 61,
+      "badge": "TIMING & STA",
+      "topic": "Fixing Hold Violations: The Art of Buffer Insertion",
+      "done": false
+    },
+    {
+      "id": 62,
+      "badge": "TIMING & STA",
+      "topic": "What is Maximum Transition and Why Does It Corrupt STA?",
+      "done": false
+    },
+    {
+      "id": 63,
+      "badge": "TIMING & STA",
+      "topic": "Capacitance Violations: The Silent Killer of Timing",
+      "done": false
+    },
+    {
+      "id": 64,
+      "badge": "TIMING & STA",
+      "topic": "Multi-Mode Multi-Corner (MMMC) STA Explained in 60 Seconds",
+      "done": false
+    },
+    {
+      "id": 65,
+      "badge": "TIMING & STA",
+      "topic": "Understanding SI (Signal Integrity) Analysis in PrimeTime",
+      "done": false
+    },
+    {
+      "id": 66,
+      "badge": "TIMING & STA",
+      "topic": "What is a False Path and How to Safely Define It",
+      "done": false
+    },
+    {
+      "id": 67,
+      "badge": "TIMING & STA",
+      "topic": "Multicycle Paths: How to Give Your Circuit More Time",
+      "done": false
+    },
+    {
+      "id": 68,
+      "badge": "TIMING & STA",
+      "topic": "Clock Gating Checks: Setup and Hold on Enable Pins",
+      "done": false
+    },
+    {
+      "id": 69,
+      "badge": "TIMING & STA",
+      "topic": "Recovery and Removal Checks in Asynchronous Resets",
+      "done": false
+    },
+    {
+      "id": 70,
+      "badge": "TIMING & STA",
+      "topic": "Generating and Using SDC Constraints Like a Pro",
+      "done": false
+    },
+    {
+      "id": 71,
+      "badge": "TIMING & STA",
+      "topic": "Derate Factors in OCV: How Much Margin is Too Much?",
+      "done": false
+    },
+    {
+      "id": 72,
+      "badge": "TIMING & STA",
+      "topic": "Understanding Atypical Corners: SSG, FF, and Temp Effects",
+      "done": false
+    },
+    {
+      "id": 73,
+      "badge": "TIMING & STA",
+      "topic": "PrimeTime Tcl Scripting: Automating Timing ECOs",
+      "done": false
+    },
+    {
+      "id": 74,
+      "badge": "TIMING & STA",
+      "topic": "Tempus Common UI: Speeding Up Signoff Closures",
+      "done": false
+    },
+    {
+      "id": 75,
+      "badge": "TIMING & STA",
+      "topic": "What is AWM (Advanced Waveform Propagation) in STA?",
+      "done": false
+    },
+    {
+      "id": 76,
+      "badge": "TIMING & STA",
+      "topic": "Combining OCV and Statistical Timing for 7nm and Below",
+      "done": false
+    },
+    {
+      "id": 77,
+      "badge": "TIMING & STA",
+      "topic": "How to Debug a Negative Slack Path in PrimeTime",
+      "done": false
+    },
+    {
+      "id": 78,
+      "badge": "TIMING & STA",
+      "topic": "Why Your Pre-Route and Post-Route Timing Don't Match",
+      "done": false
+    },
+    {
+      "id": 79,
+      "badge": "TIMING & STA",
+      "topic": "The Impact of IR Drop on STA and Timing Closure",
+      "done": false
+    },
+    {
+      "id": 80,
+      "badge": "TIMING & STA",
+      "topic": "Timing Closure Strategies for High-Speed SerDes Interfaces",
+      "done": false
+    },
+    {
+      "id": 81,
+      "badge": "TIMING & STA",
+      "topic": "Understanding Latency, Uncertainty, and Jitter in SDC",
+      "done": false
+    },
+    {
+      "id": 82,
+      "badge": "TIMING & STA",
+      "topic": "Source Synchronous vs System Synchronous Timing",
+      "done": false
+    },
+    {
+      "id": 83,
+      "badge": "TIMING & STA",
+      "topic": "Input and Output Delay Budgeting for Top-Level STA",
+      "done": false
+    },
+    {
+      "id": 84,
+      "badge": "TIMING & STA",
+      "topic": "What is Time Borrowing in Latch-Based Designs?",
+      "done": false
+    },
+    {
+      "id": 85,
+      "badge": "TIMING & STA",
+      "topic": "Half-Cycle Paths Demystified",
+      "done": false
+    },
+    {
+      "id": 86,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing Clock Trees: Sinks, Skew, and Insertion Delay",
+      "done": false
+    },
+    {
+      "id": 87,
+      "badge": "TIMING & STA",
+      "topic": "Local OCV vs Global OCV: A Designer's Dilemma",
+      "done": false
+    },
+    {
+      "id": 88,
+      "badge": "TIMING & STA",
+      "topic": "How to Use 'report_timing -pba_mode' for Better Slack",
+      "done": false
+    },
+    {
+      "id": 89,
+      "badge": "TIMING & STA",
+      "topic": "Path Based Analysis (PBA) vs Graph Based Analysis (GBA)",
+      "done": false
+    },
+    {
+      "id": 90,
+      "badge": "TIMING & STA",
+      "topic": "What is an End-Point Failing Timing Check?",
+      "done": false
+    },
+    {
+      "id": 91,
+      "badge": "TIMING & STA",
+      "topic": "Handling Asynchronous Clock Domains with Synchronizers",
+      "done": false
+    },
+    {
+      "id": 92,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing Data-to-Data Checks in Complex Control Logic",
+      "done": false
+    },
+    {
+      "id": 93,
+      "badge": "TIMING & STA",
+      "topic": "Why FinFET Physics Makes Crosstalk Worse",
+      "done": false
+    },
+    {
+      "id": 94,
+      "badge": "TIMING & STA",
+      "topic": "Using Shielding to Mitigate Crosstalk in Critical Nets",
+      "done": false
+    },
+    {
+      "id": 95,
+      "badge": "TIMING & STA",
+      "topic": "ECO Generation in PrimeTime: Stitching Spares Effectively",
+      "done": false
+    },
+    {
+      "id": 96,
+      "badge": "TIMING & STA",
+      "topic": "Understanding SPEF Backannotation and Its Role in STA",
+      "done": false
+    },
+    {
+      "id": 97,
+      "badge": "TIMING & STA",
+      "topic": "Why Power-Aware STA (UPF) Adds Complexity to Timing",
+      "done": false
+    },
+    {
+      "id": 98,
+      "badge": "TIMING & STA",
+      "topic": "Debugging 'Unconstrained Paths' in Your SDC Report",
+      "done": false
+    },
+    {
+      "id": 99,
+      "badge": "TIMING & STA",
+      "topic": "Optimizing Power and Timing Simultaneously during Signoff",
+      "done": false
+    },
+    {
+      "id": 100,
+      "badge": "TIMING & STA",
+      "topic": "Top 3 Common STA Mistakes Junior Layout Engineers Make",
+      "done": false
+    },
+    {
+      "id": 101,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Sanity check: What is a Netlist-to-Layout consistency check in physical design?",
+      "done": false
+    },
+    {
+      "id": 102,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Top 3 sanity checks every physical designer must run before floorplanning.",
+      "done": false
+    },
+    {
+      "id": 103,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to verify I/O pin placement against the package footprint in minute 1.",
+      "done": false
+    },
+    {
+      "id": 104,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Sanity checking floorplan aspect ratios and utilization limits.",
+      "done": false
+    },
+    {
+      "id": 105,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Quick check: Identifying floating inputs and unrouted power pins pre-placement.",
+      "done": false
+    },
+    {
+      "id": 106,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Macro placement 101: Aligning blocks to the manufacturing grid.",
+      "done": false
+    },
+    {
+      "id": 107,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Why channel-based macro placement beats abutment for high-congestion designs.",
+      "done": false
+    },
+    {
+      "id": 108,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Sanity checking macro orientation to minimize routing blockages.",
+      "done": false
+    },
+    {
+      "id": 109,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to place memory macros for optimal data path flow.",
+      "done": false
+    },
+    {
+      "id": 110,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Macro placement sanity check: Avoiding the center of the chip for huge memories.",
+      "done": false
+    },
+    {
+      "id": 111,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "What is a macro halo and why does it prevent routing disasters?",
+      "done": false
+    },
+    {
+      "id": 112,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to define dynamic halo sizes based on metal layer routing blockages.",
+      "done": false
+    },
+    {
+      "id": 113,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "The golden rule of asymmetrical halo sizing for dense macro interfaces.",
+      "done": false
+    },
+    {
+      "id": 114,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Macro channels vs. Halos: When to use which for congestion relief.",
+      "done": false
+    },
+    {
+      "id": 115,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Debugging DRC violations caused by overlapping macro halos.",
+      "done": false
+    },
+    {
+      "id": 116,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Static vs. Dynamic IR Drop: What every junior designer gets wrong.",
+      "done": false
+    },
+    {
+      "id": 117,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Why IR drop is the silent killer of high-performance FinFET designs.",
+      "done": false
+    },
+    {
+      "id": 118,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How power grid density directly correlates to IR drop reduction.",
+      "done": false
+    },
+    {
+      "id": 119,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Debugging dynamic IR drop hotspots during the placement stage.",
+      "done": false
+    },
+    {
+      "id": 120,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "The impact of clock tree switching activity on vectorless IR drop analysis.",
+      "done": false
+    },
+    {
+      "id": 121,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Voltus workflow 1: Setting up power grid views (PGV) for standard cells.",
+      "done": false
+    },
+    {
+      "id": 122,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to run a vectorless static IR drop analysis in Cadence Voltus.",
+      "done": false
+    },
+    {
+      "id": 123,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Interpreting Voltus IR drop color maps like a senior layout engineer.",
+      "done": false
+    },
+    {
+      "id": 124,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Using Voltus to identify weak power strap connections in your floorplan.",
+      "done": false
+    },
+    {
+      "id": 125,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Fixing IR drop violations by adding decap cells and widening power straps.",
+      "done": false
+    },
+    {
+      "id": 126,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "StarRC extraction 101: Why accurate RC extraction matters for timing closure.",
+      "done": false
+    },
+    {
+      "id": 127,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "StarRC command file essentials: Temperature, process corners, and ITFs.",
+      "done": false
+    },
+    {
+      "id": 128,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Understanding coupled vs. decoupled capacitance in StarRC extraction.",
+      "done": false
+    },
+    {
+      "id": 129,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to handle floating metal fills during StarRC parasitic extraction.",
+      "done": false
+    },
+    {
+      "id": 130,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "StarRC process variation corners: Typ, Best, Worst, and MMMC setup.",
+      "done": false
+    },
+    {
+      "id": 131,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Floorplanning power grid: Designing a robust mesh with M1 to Top Metal.",
+      "done": false
+    },
+    {
+      "id": 132,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to size power ring widths based on total chip current consumption.",
+      "done": false
+    },
+    {
+      "id": 133,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Sanity check your power grid resistance using Voltus and StarRC loops.",
+      "done": false
+    },
+    {
+      "id": 134,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "The impact of via pillars on power grid IR drop mitigation.",
+      "done": false
+    },
+    {
+      "id": 135,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Fixing electromigration (EM) violations in power straps using Voltus.",
+      "done": false
+    },
+    {
+      "id": 136,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Macro power planning: Stitching macro PG pins to the top-level mesh.",
+      "done": false
+    },
+    {
+      "id": 137,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to prevent routing congestion around macro corners during floorplanning.",
+      "done": false
+    },
+    {
+      "id": 138,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Sanity checking tap cell placement and well-tie spacing in the floorplan.",
+      "done": false
+    },
+    {
+      "id": 139,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Using Voltus to analyze voltage drop across power switch cells in UPF designs.",
+      "done": false
+    },
+    {
+      "id": 140,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "StarRC extraction for advanced nodes: Managing 3D-RC and sidewall capacitance.",
+      "done": false
+    },
+    {
+      "id": 141,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Quick tip: How to run incremental StarRC extraction after ECO routing.",
+      "done": false
+    },
+    {
+      "id": 142,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Floorplan sanity check: Ensuring all power domains are properly enclosed by guard rings.",
+      "done": false
+    },
+    {
+      "id": 143,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to set up multi-corner multi-mode (MCMM) extraction in StarRC.",
+      "done": false
+    },
+    {
+      "id": 144,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Analyzing StarRC reports to find high-resistance nets killing your setup time.",
+      "done": false
+    },
+    {
+      "id": 145,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Voltus IR drop mitigation: Swapping standard cells for multi-Vt variants.",
+      "done": false
+    },
+    {
+      "id": 146,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Sanity checking power switch placement for effective IR drop reduction in sleep mode.",
+      "done": false
+    },
+    {
+      "id": 147,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "How to optimize macro placement using congestion maps and pin accessibility.",
+      "done": false
+    },
+    {
+      "id": 148,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "The role of decoupling capacitors inside macro halos for noise reduction.",
+      "done": false
+    },
+    {
+      "id": 149,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Debugging StarRC extraction errors related to missing tech files and layer maps.",
+      "done": false
+    },
+    {
+      "id": 150,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "The ultimate floorplan sign-off checklist: From sanity check to StarRC extraction.",
+      "done": false
+    },
+    {
+      "id": 151,
+      "badge": "PLACEMENT & CTS",
+      "topic": "What is standard cell padding and why do we need it during placement?",
+      "done": false
+    },
+    {
+      "id": 152,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Fixing routing congestion in high-utilization blocks using placement blockages.",
+      "done": false
+    },
+    {
+      "id": 153,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to identify congestion hotspots before running Clock Tree Synthesis (CTS).",
+      "done": false
+    },
+    {
+      "id": 154,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The impact of cell density on post-route timing closure.",
+      "done": false
+    },
+    {
+      "id": 155,
+      "badge": "PLACEMENT & CTS",
+      "topic": "What is global vs. detailed placement in the physical design flow?",
+      "done": false
+    },
+    {
+      "id": 156,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Preventing DRC violations during placement with proper spacing rules.",
+      "done": false
+    },
+    {
+      "id": 157,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to handle high-fanout nets (HFNs) during pre-CTS optimization.",
+      "done": false
+    },
+    {
+      "id": 158,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Why routing congestion happens in narrow channels between macro blocks.",
+      "done": false
+    },
+    {
+      "id": 159,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Using boundary cells and endcaps to prevent DRC issues in placement.",
+      "done": false
+    },
+    {
+      "id": 160,
+      "badge": "PLACEMENT & CTS",
+      "topic": "What is useful skew and how does it rescue failing setup paths?",
+      "done": false
+    },
+    {
+      "id": 161,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Understanding local skew vs. global skew in advanced clock trees.",
+      "done": false
+    },
+    {
+      "id": 162,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to set up Non-Default Rules (NDRs) for top-level clock routing.",
+      "done": false
+    },
+    {
+      "id": 163,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Double-spacing and shielding NDRs: When to use which for clock nets?",
+      "done": false
+    },
+    {
+      "id": 164,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How NDRs help mitigate electromigration (EM) in high-power clock trees.",
+      "done": false
+    },
+    {
+      "id": 165,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Balancing insertion delay and skew during Clock Tree Synthesis.",
+      "done": false
+    },
+    {
+      "id": 166,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The role of Useful Skew in fixing hold violations without adding buffers.",
+      "done": false
+    },
+    {
+      "id": 167,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Why H-Tree structures are still relevant for modern clock distribution.",
+      "done": false
+    },
+    {
+      "id": 168,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to fix cross-talk glitches on clock nets using custom NDRs.",
+      "done": false
+    },
+    {
+      "id": 169,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The trade-off between clock power and clock skew optimization.",
+      "done": false
+    },
+    {
+      "id": 170,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to use multi-corner multi-mode (MCMM) settings effectively in CTS.",
+      "done": false
+    },
+    {
+      "id": 171,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Mitigating on-chip variation (OCV) through smart clock tree topology.",
+      "done": false
+    },
+    {
+      "id": 172,
+      "badge": "PLACEMENT & CTS",
+      "topic": "What are useful skew corners and how do tools calculate them?",
+      "done": false
+    },
+    {
+      "id": 173,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to fix local congestion around macro pins during placement.",
+      "done": false
+    },
+    {
+      "id": 174,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The hidden dangers of aggressive useful skew on hold time closure.",
+      "done": false
+    },
+    {
+      "id": 175,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Why your CTS engine fails to build a balanced clock tree.",
+      "done": false
+    },
+    {
+      "id": 176,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Using layer biasing in placement to direct routing resources.",
+      "done": false
+    },
+    {
+      "id": 177,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to handle floating gates and unplaced instances pre-CTS.",
+      "done": false
+    },
+    {
+      "id": 178,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The difference between spine, mesh, and tree clock architectures.",
+      "done": false
+    },
+    {
+      "id": 179,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to analyze a clock Qor report after CTS completion.",
+      "done": false
+    },
+    {
+      "id": 180,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Fixing setup violations using strategic gate sizing during placement.",
+      "done": false
+    },
+    {
+      "id": 181,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Why placement congestion often turns into routing congestion.",
+      "done": false
+    },
+    {
+      "id": 182,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to use abutment and multi-height cells for area recovery.",
+      "done": false
+    },
+    {
+      "id": 183,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The impact of voltage drop (IR drop) on clock tree latency.",
+      "done": false
+    },
+    {
+      "id": 184,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to manage transition time (slew) violations in CTS.",
+      "done": false
+    },
+    {
+      "id": 185,
+      "badge": "PLACEMENT & CTS",
+      "topic": "What is latency skew and how does it affect synchronous interfaces?",
+      "done": false
+    },
+    {
+      "id": 186,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Using virtual flat placement for hierarchical design flows.",
+      "done": false
+    },
+    {
+      "id": 187,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to fix hold violations by intentionally adding negative useful skew.",
+      "done": false
+    },
+    {
+      "id": 188,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The importance of sink clustering during the initial CTS phase.",
+      "done": false
+    },
+    {
+      "id": 189,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to write a robust CTS constraint file (SDF/SDC).",
+      "done": false
+    },
+    {
+      "id": 190,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Why buffer insertion in CTS can sometimes increase dynamic power.",
+      "done": false
+    },
+    {
+      "id": 191,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to handle level shifters and isolation cells during placement.",
+      "done": false
+    },
+    {
+      "id": 192,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The role of congestion-driven placement in modern nodes (7nm and below).",
+      "done": false
+    },
+    {
+      "id": 193,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to debug a clock tree that fails max capacitance constraints.",
+      "done": false
+    },
+    {
+      "id": 194,
+      "badge": "PLACEMENT & CTS",
+      "topic": "What are integrated clock gating (ICG) cells and how do we place them?",
+      "done": false
+    },
+    {
+      "id": 195,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to use redundant vias (via ladders) in clock routing.",
+      "done": false
+    },
+    {
+      "id": 196,
+      "badge": "PLACEMENT & CTS",
+      "topic": "The impact of FinFET orientation on placement and routing rules.",
+      "done": false
+    },
+    {
+      "id": 197,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to perform ECO placement after freezing the netlist.",
+      "done": false
+    },
+    {
+      "id": 198,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Why localized thermal gradients impact clock skew and how to fix them.",
+      "done": false
+    },
+    {
+      "id": 199,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Best practices for shielding critical clocks with VSS/VDD nets.",
+      "done": false
+    },
+    {
+      "id": 200,
+      "badge": "PLACEMENT & CTS",
+      "topic": "How to transition smoothly from placement sign-off to CTS execution.",
+      "done": false
+    },
+    {
+      "id": 201,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "What is Detailed Routing in ASIC design and how does it resolve complex interconnects?",
+      "done": false
+    },
+    {
+      "id": 202,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Global vs Detail Routing: Bridging the gap in physical design closure.",
+      "done": false
+    },
+    {
+      "id": 203,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Demystifying wire spreading and widening during detailed routing.",
+      "done": false
+    },
+    {
+      "id": 204,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "How routing congestion maps guide detail routers to prevent shorts.",
+      "done": false
+    },
+    {
+      "id": 205,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Layer assignment strategies for horizontal and vertical metal routing.",
+      "done": false
+    },
+    {
+      "id": 206,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Minimizing via count in detail routing to reduce via resistance and improve yield.",
+      "done": false
+    },
+    {
+      "id": 207,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "What is the Antenna Effect in IC design and why does it happen?",
+      "done": false
+    },
+    {
+      "id": 208,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Physics of plasma charging damage during plasma-based manufacturing.",
+      "done": false
+    },
+    {
+      "id": 209,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "How adding reverse-biased diodes fixes antenna violations instantly.",
+      "done": false
+    },
+    {
+      "id": 210,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Jumper insertion vs diode insertion for antenna fix tradeoffs.",
+      "done": false
+    },
+    {
+      "id": 211,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Signal integrity impacts of antenna diodes on high-speed nets.",
+      "done": false
+    },
+    {
+      "id": 212,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Understanding DRC (Design Rule Checking): The non-negotiable manufacturing guardrails.",
+      "done": false
+    },
+    {
+      "id": 213,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Spacing vs Width DRCs: Why nanometer nodes have strict dimensional rules.",
+      "done": false
+    },
+    {
+      "id": 214,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Tough DRCs: Solving minimum metal area and density violations.",
+      "done": false
+    },
+    {
+      "id": 215,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Off-grid and notch violations in custom layout routing.",
+      "done": false
+    },
+    {
+      "id": 216,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Automated DRC signoff flows using industry-standard physical verification tools.",
+      "done": false
+    },
+    {
+      "id": 217,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "What is LVS (Layout Versus Schematic) and why can't tapeout happen without it?",
+      "done": false
+    },
+    {
+      "id": 218,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "How device extraction works during LVS signoff checks.",
+      "done": false
+    },
+    {
+      "id": 219,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Debugging short and open circuits flagged in LVS reports.",
+      "done": false
+    },
+    {
+      "id": 220,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Dealing with floating gates, substrate taps, and well ties in LVS.",
+      "done": false
+    },
+    {
+      "id": 221,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Hierarchical LVS vs Flat LVS: Speeding up verification for massive SoC designs.",
+      "done": false
+    },
+    {
+      "id": 222,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "What is Formality? Ensuring functional equivalence post-synthesis and layout.",
+      "done": false
+    },
+    {
+      "id": 223,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Logic Equivalence Checking (LEC): Comparing golden RTL against gate-level netlists.",
+      "done": false
+    },
+    {
+      "id": 224,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "How buffer insertion and net renaming during physical design affect Formality.",
+      "done": false
+    },
+    {
+      "id": 225,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Resolving Formality black boxes, uncompared points, and false negatives.",
+      "done": false
+    },
+    {
+      "id": 226,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "ECO (Engineering Change Order) flows: Fixing bugs without re-spinning silicon.",
+      "done": false
+    },
+    {
+      "id": 227,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Metal-only ECOs vs Sram/Gate ECOs: Time-to-market lifesavers.",
+      "done": false
+    },
+    {
+      "id": 228,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "How spare cells are strategically placed for post-layout ECO flexibility.",
+      "done": false
+    },
+    {
+      "id": 229,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Timing-driven ECO: Fixing setup and hold violations with minimal layout disruption.",
+      "done": false
+    },
+    {
+      "id": 230,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Functional ECO implementation: Patching logic gates in routed GDSII databases.",
+      "done": false
+    },
+    {
+      "id": 231,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Crosstalk mitigation techniques during detail routing in advanced nodes.",
+      "done": false
+    },
+    {
+      "id": 232,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Shielding critical clock and sensitive analog nets to prevent signal integrity failures.",
+      "done": false
+    },
+    {
+      "id": 233,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "IR-drop aware routing: Widening power and signal tracks to prevent electromigration.",
+      "done": false
+    },
+    {
+      "id": 234,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "FinFET routing quirks: Grid alignment, color assignments, and track pitch limitations.",
+      "done": false
+    },
+    {
+      "id": 235,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "EUV lithography routing rules: Unidirectional routing tracks and restricted pin access.",
+      "done": false
+    },
+    {
+      "id": 236,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Understanding via pillars and stacked vias for ultra-low resistance routing.",
+      "done": false
+    },
+    {
+      "id": 237,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "How multi-patterning (SAQP/SADP) impacts detail routing and layout decomposition.",
+      "done": false
+    },
+    {
+      "id": 238,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Automated via redundancy (double-via insertion) to boost yield and reliability.",
+      "done": false
+    },
+    {
+      "id": 239,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Handling dummy metal fill insertion post-routing for CMP planarization.",
+      "done": false
+    },
+    {
+      "id": 240,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Dynamic vs Static IR drop signoff: Correlating routing current density with voltage maps.",
+      "done": false
+    },
+    {
+      "id": 241,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Electromigration (EM) signoff rules for high-current power and clock routing.",
+      "done": false
+    },
+    {
+      "id": 242,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Timing signoff correlation: Why post-route RC extraction is critical for hold closure.",
+      "done": false
+    },
+    {
+      "id": 243,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "SI signoff: Glitch analysis and delta-delay calculation on congested routes.",
+      "done": false
+    },
+    {
+      "id": 244,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "FastECO vs Full-chip ECO: Balancing turnaround time with design closure quality.",
+      "done": false
+    },
+    {
+      "id": 245,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Handling ECO routing changes without triggering new DRC and LVS violations.",
+      "done": false
+    },
+    {
+      "id": 246,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "ECO script automation: TCL-based scripting for rapid logic and route patches.",
+      "done": false
+    },
+    {
+      "id": 247,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Physical verification signoff: Merging GDS/OASIS files and running final DRC decks.",
+      "done": false
+    },
+    {
+      "id": 248,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Post-route optimization: Sizing, buffering, and route-swapping for final timing margin.",
+      "done": false
+    },
+    {
+      "id": 249,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Why ECO signoff requires running LVS, DRC, and Formality simultaneously.",
+      "done": false
+    },
+    {
+      "id": 250,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "The ultimate Tapeout checklist: Passing routing, signoff, and physical verification with zero errors.",
+      "done": false
+    },
+    {
+      "id": 251,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to launch Synopsys ICC2 and load a physical design database in 60 seconds",
+      "done": false
+    },
+    {
+      "id": 252,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Mastering the 'read_db' and 'read_verilog' commands in ICC2 for netlist import",
+      "done": false
+    },
+    {
+      "id": 253,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Top 5 essential Fusion Compiler (FC) GUI shortcuts every layout engineer needs",
+      "done": false
+    },
+    {
+      "id": 254,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Understanding the 'compile_fusion' command: RTL-to-GDSII powerhouse explained",
+      "done": false
+    },
+    {
+      "id": 255,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to query design statistics using 'report_qor' in ICC2",
+      "done": false
+    },
+    {
+      "id": 256,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging floorplan overlaps using the 'check_seals' and 'check_floorplan' commands",
+      "done": false
+    },
+    {
+      "id": 257,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Setting up multi-corner multi-mode (MCMM) scenarios using 'create_scenario' in ICC2",
+      "done": false
+    },
+    {
+      "id": 258,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to define a power grid in Fusion Compiler using 'create_pg_mesh'",
+      "done": false
+    },
+    {
+      "id": 259,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Demystifying 'synthesize_ic_network' for robust clock tree synthesis (CTS) in ICC2",
+      "done": false
+    },
+    {
+      "id": 260,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Using 'report_timing -delay_type max' to debug setup violations in FC",
+      "done": false
+    },
+    {
+      "id": 261,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to fix hold time violations efficiently with 'clock_opt -to fix_hold'",
+      "done": false
+    },
+    {
+      "id": 262,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Unlocking design metrics with custom Tcl get_attribute commands in ICC2",
+      "done": false
+    },
+    {
+      "id": 263,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to write out a DEF file in ICC2 using 'write_def'",
+      "done": false
+    },
+    {
+      "id": 264,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Streamlining your GDSII/OASIS streamout with 'write_gds' in Fusion Compiler",
+      "done": false
+    },
+    {
+      "id": 265,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to isolate congestion hotspots using 'report_congestion' in ICC2",
+      "done": false
+    },
+    {
+      "id": 266,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Applying physical constraints on hierarchical blocks with 'create_voltage_area'",
+      "done": false
+    },
+    {
+      "id": 267,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to safely delete cells without breaking connections using 'remove_cell' in ICC2",
+      "done": false
+    },
+    {
+      "id": 268,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Navigating the ICC2 interactive editing mode with 'change_selection'",
+      "done": false
+    },
+    {
+      "id": 269,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to perform ECO routing in Fusion Compiler using 'route_eco'",
+      "done": false
+    },
+    {
+      "id": 270,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Understanding 'set_app_options' vs old 'set_si_options' variables in ICC2",
+      "done": false
+    },
+    {
+      "id": 271,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to run physical-aware logic synthesis in Fusion Compiler with 'compile_ultra'",
+      "done": false
+    },
+    {
+      "id": 272,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging LVS/DRC clean designs by running 'check_physical_design' in ICC2",
+      "done": false
+    },
+    {
+      "id": 273,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to analyze IR drop natively in Fusion Compiler using 'analyze_ir_drop'",
+      "done": false
+    },
+    {
+      "id": 274,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Quickly finding high-fanout nets with 'get_nets -filter {num_pins > 100}' in ICC2",
+      "done": false
+    },
+    {
+      "id": 275,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to apply spare cells effectively using 'insert_spare_cells' in FC",
+      "done": false
+    },
+    {
+      "id": 276,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Mastering placement blockages with 'create_placement_blockage' in ICC2",
+      "done": false
+    },
+    {
+      "id": 277,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to run global routing estimation (GRE) using 'route_global' in FC",
+      "done": false
+    },
+    {
+      "id": 278,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging high transition times with 'report_constraint -all_violators -max_transition'",
+      "done": false
+    },
+    {
+      "id": 279,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to manage power domains with 'create_power_domain' in ICC2",
+      "done": false
+    },
+    {
+      "id": 280,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Using 'derive_pg_connection' to automatically connect power pins in FC",
+      "done": false
+    },
+    {
+      "id": 281,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to run metal slotting and filling with 'create_metal_fill' in ICC2",
+      "done": false
+    },
+    {
+      "id": 282,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Analyzing clock skew components with 'report_clock_qor' in Fusion Compiler",
+      "done": false
+    },
+    {
+      "id": 283,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to customize your ICC2 GUI layout and save workspace settings",
+      "done": false
+    },
+    {
+      "id": 284,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Fixing max capacitance violations using 'size_cell' and buffer insertion",
+      "done": false
+    },
+    {
+      "id": 285,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to query specific pin locations using 'get_attribute [get_pins] full_name'",
+      "done": false
+    },
+    {
+      "id": 286,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Running Litho-Friendly Design (LFD) checks in Fusion Compiler flows",
+      "done": false
+    },
+    {
+      "id": 287,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to handle boundary optimization issues using 'set_boundary_optimization false'",
+      "done": false
+    },
+    {
+      "id": 288,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Using 'report_timing_summary' to get a high-level QoR snapshot in ICC2",
+      "done": false
+    },
+    {
+      "id": 289,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to execute layer-based routing restrictions with 'set_routing_rule'",
+      "done": false
+    },
+    {
+      "id": 290,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging tie-high and tie-low cell insertion in ICC2",
+      "done": false
+    },
+    {
+      "id": 291,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to setup and run physical verification (DRC/LVS) runsets inside FC",
+      "done": false
+    },
+    {
+      "id": 292,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Mastering the 'foreach' Tcl loop for automating design analysis in ICC2",
+      "done": false
+    },
+    {
+      "id": 293,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to resolve feedthrough creation issues during hierarchical budgeting",
+      "done": false
+    },
+    {
+      "id": 294,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Using 'report_power' to identify dynamic and leakage power hogs in FC",
+      "done": false
+    },
+    {
+      "id": 295,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to perform cell swapping for optimization with 'size_cell' in ICC2",
+      "done": false
+    },
+    {
+      "id": 296,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Understanding 'get_flat_cells' vs 'get_cells' for flat vs hierarchical queries",
+      "done": false
+    },
+    {
+      "id": 297,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to implement via ladders and redundant vias using 'set_ignored_layers'",
+      "done": false
+    },
+    {
+      "id": 298,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging routing blockages and shorts in ICC2 with 'get_route_options'",
+      "done": false
+    },
+    {
+      "id": 299,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "How to generate a comprehensive text report of all constraints using 'write_sdc'",
+      "done": false
+    },
+    {
+      "id": 300,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Top 3 lab debugging tips for resolving fatal crash logs in ICC2 and Fusion Compiler",
+      "done": false
+    },
+    {
+      "id": 301,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Stop using the GUI: Why dbGet is your new best friend in Innovus",
+      "done": false
+    },
+    {
+      "id": 302,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Top 5 dbGet one-liners every Physical Design engineer needs to know",
+      "done": false
+    },
+    {
+      "id": 303,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to query instance coordinates instantly using Innovus dbGet",
+      "done": false
+    },
+    {
+      "id": 304,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Find all violating nets in 2 seconds flat with dbGet",
+      "done": false
+    },
+    {
+      "id": 305,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Extracting pin coordinates programmatically with Innovus Tcl",
+      "done": false
+    },
+    {
+      "id": 306,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Check core utilization on the fly using simple dbGet commands",
+      "done": false
+    },
+    {
+      "id": 307,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to traverse the Innovus database hierarchy using dbGet",
+      "done": false
+    },
+    {
+      "id": 308,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Listing all macros in your design without opening the GUI",
+      "done": false
+    },
+    {
+      "id": 309,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Querying routing congestion hotspots via dbGet in Innovus",
+      "done": false
+    },
+    {
+      "id": 310,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Find floating pins instantly using Tcl and dbGet",
+      "done": false
+    },
+    {
+      "id": 311,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Innovus Flow Optimization: Stop guessing, start scripting",
+      "done": false
+    },
+    {
+      "id": 312,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Anatomy of a robust TCR (Tcl Command Recipe) flow in Innovus",
+      "done": false
+    },
+    {
+      "id": 313,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to modularize your Innovus PnR execution scripts",
+      "done": false
+    },
+    {
+      "id": 314,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automating floorplan checks in your Innovus batch run",
+      "done": false
+    },
+    {
+      "id": 315,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Speed up placement convergence with custom TCR parameters",
+      "done": false
+    },
+    {
+      "id": 316,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Dynamic voltage drop mitigation through automated Innovus flows",
+      "done": false
+    },
+    {
+      "id": 317,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Building a self-healing clock tree synthesis (CTS) flow",
+      "done": false
+    },
+    {
+      "id": 318,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Catching DRC explosions early with custom TCR checkpoints",
+      "done": false
+    },
+    {
+      "id": 319,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Parallelizing Innovus execution for 3x faster turnaround time",
+      "done": false
+    },
+    {
+      "id": 320,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to write an idempotent Innovus PnR runscript",
+      "done": false
+    },
+    {
+      "id": 321,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Mastering multi-corner multi-mode (MCMM) setup in Innovus",
+      "done": false
+    },
+    {
+      "id": 322,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Fixing setup violations without breaking hold: Innovus flow tricks",
+      "done": false
+    },
+    {
+      "id": 323,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Advanced post-route optimization flags in Innovus you aren't using",
+      "done": false
+    },
+    {
+      "id": 324,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Minimizing total wirelength (TWL) during placement optimization",
+      "done": false
+    },
+    {
+      "id": 325,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to handle high-density macro placement like a senior layout engineer",
+      "done": false
+    },
+    {
+      "id": 326,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Routing through obstacles: Advanced Innovus NanoRoute controls",
+      "done": false
+    },
+    {
+      "id": 327,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Reducing antenna violations automatically in Innovus",
+      "done": false
+    },
+    {
+      "id": 328,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Layer optimization tips for 3nm/5nm designs in Innovus",
+      "done": false
+    },
+    {
+      "id": 329,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Taming clock skew in high-frequency ARM cores using Innovus CTS",
+      "done": false
+    },
+    {
+      "id": 330,
+      "badge": "INNOVUS FLOWS",
+      "topic": "ECO flow execution: Sourcing netlist changes without a full re-run",
+      "done": false
+    },
+    {
+      "id": 331,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Using dbGet to audit your floorplan before placement starts",
+      "done": false
+    },
+    {
+      "id": 332,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to extract bounding boxes of specific LEF macros via Tcl",
+      "done": false
+    },
+    {
+      "id": 333,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Querying slack paths directly from the Innovus database",
+      "done": false
+    },
+    {
+      "id": 334,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Finding high-fanout nets instantly with dbGet",
+      "done": false
+    },
+    {
+      "id": 335,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automated PG mesh verification using Innovus Tcl queries",
+      "done": false
+    },
+    {
+      "id": 336,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to check standard cell spacing rules via script",
+      "done": false
+    },
+    {
+      "id": 337,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Querying layer resistance and capacitance using the Innovus DB",
+      "done": false
+    },
+    {
+      "id": 338,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Extracting instTerms and net connections programmatically",
+      "done": false
+    },
+    {
+      "id": 339,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to list all spares in your design using dbGet",
+      "done": false
+    },
+    {
+      "id": 340,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Checking pad pin assignments via Tcl in Innovus",
+      "done": false
+    },
+    {
+      "id": 341,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Debugging crash dumps in Innovus execution logs",
+      "done": false
+    },
+    {
+      "id": 342,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to profile your Innovus PnR script for bottlenecks",
+      "done": false
+    },
+    {
+      "id": 343,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Setting up email/Slack notifications on Innovus run completion",
+      "done": false
+    },
+    {
+      "id": 344,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Version-controlling your Innovus TCR flows effectively",
+      "done": false
+    },
+    {
+      "id": 345,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Handling License timeouts in large-scale Innovus batch farms",
+      "done": false
+    },
+    {
+      "id": 346,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automating design rule manual waivers in Innovus",
+      "done": false
+    },
+    {
+      "id": 347,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Creating custom histograms of slack using dbGet and Tcl",
+      "done": false
+    },
+    {
+      "id": 348,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Streamlining signoff handoff (Innovus to Tempus/Calibre)",
+      "done": false
+    },
+    {
+      "id": 349,
+      "badge": "INNOVUS FLOWS",
+      "topic": "How to build a golden regression flow for your PnR scripts",
+      "done": false
+    },
+    {
+      "id": 350,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Zero to Hero: Writing your first production-ready Innovus TCR flow",
+      "done": false
+    },
+    {
+      "id": 351,
+      "badge": "TCL & LINUX",
+      "topic": "Automate ASIC Floorplanning with TCL: 5 Essential Commands in 60 Seconds",
+      "done": false
+    },
+    {
+      "id": 352,
+      "badge": "TCL & LINUX",
+      "topic": "Mastering Linux Grep for Synthesis Log Analysis: Zero to Hero",
+      "done": false
+    },
+    {
+      "id": 353,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Macros for Verilog & TCL: Record Once, Repeat Forever",
+      "done": false
+    },
+    {
+      "id": 354,
+      "badge": "TCL & LINUX",
+      "topic": "TCL Lists vs Arrays in Physical Design: When to Use Which",
+      "done": false
+    },
+    {
+      "id": 355,
+      "badge": "TCL & LINUX",
+      "topic": "Top 10 Linux Bash Aliases Every ASIC Designer Needs",
+      "done": false
+    },
+    {
+      "id": 356,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Visual Block Mode: Mass Edit Netlists Like a Pro",
+      "done": false
+    },
+    {
+      "id": 357,
+      "badge": "TCL & LINUX",
+      "topic": "Debugging Setup Violations with Custom TCL Timing Queries",
+      "done": false
+    },
+    {
+      "id": 358,
+      "badge": "TCL & LINUX",
+      "topic": "Linux Find Command Hacks for Massive Simulation Log Directories",
+      "done": false
+    },
+    {
+      "id": 359,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Ex Commands & Global Search-Replace in SDC Files",
+      "done": false
+    },
+    {
+      "id": 360,
+      "badge": "TCL & LINUX",
+      "topic": "Writing Robust TCL Procedures with Error Handling for EDA Tools",
+      "done": false
+    },
+    {
+      "id": 361,
+      "badge": "TCL & LINUX",
+      "topic": "Mastering AWK for PnR Report Parsing and Metric Extraction",
+      "done": false
+    },
+    {
+      "id": 362,
+      "badge": "TCL & LINUX",
+      "topic": "Navigating Large DEF/LEF Files Instantly with GVIM Tags",
+      "done": false
+    },
+    {
+      "id": 363,
+      "badge": "TCL & LINUX",
+      "topic": "TCL Regular Expressions in Synopsys DC/ICC2: Quick Guide",
+      "done": false
+    },
+    {
+      "id": 364,
+      "badge": "TCL & LINUX",
+      "topic": "Linux Sed Command Magic for Quick Netlist Modifications",
+      "done": false
+    },
+    {
+      "id": 365,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Split Screens & Diff Mode: Comparing Two SDC Files",
+      "done": false
+    },
+    {
+      "id": 366,
+      "badge": "TCL & LINUX",
+      "topic": "Automating DRC Cleanup Checklists Using TCL Scripting",
+      "done": false
+    },
+    {
+      "id": 367,
+      "badge": "TCL & LINUX",
+      "topic": "Checking Server Health & CPU Load During Heavy Signoff Runs",
+      "done": false
+    },
+    {
+      "id": 368,
+      "badge": "TCL & LINUX",
+      "topic": "Customizing Your .vimrc for Ultimate ASIC Productivity",
+      "done": false
+    },
+    {
+      "id": 369,
+      "badge": "TCL & LINUX",
+      "topic": "TCL Iteration Loops (foreach, while) in Place and Route",
+      "done": false
+    },
+    {
+      "id": 370,
+      "badge": "TCL & LINUX",
+      "topic": "Linux Tar & Gzip Best Practices for Massive Design Databases",
+      "done": false
+    },
+    {
+      "id": 371,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Auto-Complete for TCL and SDC Commands",
+      "done": false
+    },
+    {
+      "id": 372,
+      "badge": "TCL & LINUX",
+      "topic": "Querying Pin Capacitance and Transition via PrimeTime TCL",
+      "done": false
+    },
+    {
+      "id": 373,
+      "badge": "TCL & LINUX",
+      "topic": "Using 'top' and 'htop' to Monitor EDA Tool Memory Consumption",
+      "done": false
+    },
+    {
+      "id": 374,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Folding: Hide Standard Cell Instantiations for Clarity",
+      "done": false
+    },
+    {
+      "id": 375,
+      "badge": "TCL & LINUX",
+      "topic": "Building a Custom TCL Command Line Interface for Your Flow",
+      "done": false
+    },
+    {
+      "id": 376,
+      "badge": "TCL & LINUX",
+      "topic": "Linux Watch Command: Real-Time PnR Job Status Monitoring",
+      "done": false
+    },
+    {
+      "id": 377,
+      "badge": "TCL & LINUX",
+      "topic": "Quick Navigation in GVIM Using Marks and Jumps",
+      "done": false
+    },
+    {
+      "id": 378,
+      "badge": "TCL & LINUX",
+      "topic": "Extracting Congestion Maps via Automated TCL Scripts",
+      "done": false
+    },
+    {
+      "id": 379,
+      "badge": "TCL & LINUX",
+      "topic": "Understanding Linux File Permissions for Multi-User ASIC Projects",
+      "done": false
+    },
+    {
+      "id": 380,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Search & Highlight Trick for Timing Path Endpoints",
+      "done": false
+    },
+    {
+      "id": 381,
+      "badge": "TCL & LINUX",
+      "topic": "TCL File I/O: Reading and Writing CSV Reports in Innovus",
+      "done": false
+    },
+    {
+      "id": 382,
+      "badge": "TCL & LINUX",
+      "topic": "Using 'find' and 'xargs' to Clean Up Old Simulation Runs",
+      "done": false
+    },
+    {
+      "id": 383,
+      "badge": "TCL & LINUX",
+      "topic": "Recording and Playing Back Complex Edits in GVIM",
+      "done": false
+    },
+    {
+      "id": 384,
+      "badge": "TCL & LINUX",
+      "topic": "Automating Clock Tree Synthesis (CTS) Quality Checks with TCL",
+      "done": false
+    },
+    {
+      "id": 385,
+      "badge": "TCL & LINUX",
+      "topic": "Linux Diff & Vimdiff: Merging ECO Netlists Seamlessly",
+      "done": false
+    },
+    {
+      "id": 386,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Omnicomplete for Verilog and SystemVerilog Modules",
+      "done": false
+    },
+    {
+      "id": 387,
+      "badge": "TCL & LINUX",
+      "topic": "Dynamic Variable Scoping in Nested TCL Procedures",
+      "done": false
+    },
+    {
+      "id": 388,
+      "badge": "TCL & LINUX",
+      "topic": "Disk Space Management: Finding Heavy Design Databases in Linux",
+      "done": false
+    },
+    {
+      "id": 389,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Syntax Highlighting Tweaks for SDC and Liberty Files",
+      "done": false
+    },
+    {
+      "id": 390,
+      "badge": "TCL & LINUX",
+      "topic": "TCL Wrapper Scripts for Batch-Mode Signoff Extraction",
+      "done": false
+    },
+    {
+      "id": 391,
+      "badge": "TCL & LINUX",
+      "topic": "Linux Rsync Tips for Fast Data Transfer Between Compute Farms",
+      "done": false
+    },
+    {
+      "id": 392,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM as a Terminal Inside Your ASIC Workspace",
+      "done": false
+    },
+    {
+      "id": 393,
+      "badge": "TCL & LINUX",
+      "topic": "Automating Via Ladder Insertion via Custom TCL Snippets",
+      "done": false
+    },
+    {
+      "id": 394,
+      "badge": "TCL & LINUX",
+      "topic": "Checking License Availability Using Linux Shell Aliases",
+      "done": false
+    },
+    {
+      "id": 395,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Macro Trick: Convert CSV to TCL List in Seconds",
+      "done": false
+    },
+    {
+      "id": 396,
+      "badge": "TCL & LINUX",
+      "topic": "Parsing SPEF Parasitic Files with Custom TCL Parsers",
+      "done": false
+    },
+    {
+      "id": 397,
+      "badge": "TCL & LINUX",
+      "topic": "Using Screen or Tmux to Never Lose a Long-Running PnR Session",
+      "done": false
+    },
+    {
+      "id": 398,
+      "badge": "TCL & LINUX",
+      "topic": "GVIM Plugin Essentials for Hardware Design Engineers",
+      "done": false
+    },
+    {
+      "id": 399,
+      "badge": "TCL & LINUX",
+      "topic": "TCL Error Trapping: Catching PnR Divergence Early",
+      "done": false
+    },
+    {
+      "id": 400,
+      "badge": "TCL & LINUX",
+      "topic": "Mastering Linux Command Piping for Advanced ASIC Log Mining",
+      "done": false
+    },
+    {
+      "id": 401,
+      "badge": "INTERVIEW PREP",
+      "topic": "Top 5 Physical Design Interview Questions Asked at Qualcomm",
+      "done": false
+    },
+    {
+      "id": 402,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Explain Your Last Tapeout in 60 Seconds",
+      "done": false
+    },
+    {
+      "id": 403,
+      "badge": "INTERVIEW PREP",
+      "topic": "Freshder vs Experienced: What Do ASIC Interviewers Actually Look For?",
+      "done": false
+    },
+    {
+      "id": 404,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is IR Drop and How Do You Fix It in Synthesis?",
+      "done": false
+    },
+    {
+      "id": 405,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Setup and Hold Time Violation Like I'm 5",
+      "done": false
+    },
+    {
+      "id": 406,
+      "badge": "INTERVIEW PREP",
+      "topic": "Top 3 Floorplanning Mistakes That Kill Timing Closure",
+      "done": false
+    },
+    {
+      "id": 407,
+      "badge": "INTERVIEW PREP",
+      "topic": "Clock Tree Synthesis (CTS): The Ultimate Interview Trap",
+      "done": false
+    },
+    {
+      "id": 408,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Electro-Migration (EM) and Why Does It Cause Tapeout Delays?",
+      "done": false
+    },
+    {
+      "id": 409,
+      "badge": "INTERVIEW PREP",
+      "topic": "Multicycle Paths: How to Constraint Them Correctly for Synthesis",
+      "done": false
+    },
+    {
+      "id": 410,
+      "badge": "INTERVIEW PREP",
+      "topic": "Antenna Effect: Causes, Fixes, and Interview Explanations",
+      "done": false
+    },
+    {
+      "id": 411,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Handle Negative Slack in Static Timing Analysis (STA)",
+      "done": false
+    },
+    {
+      "id": 412,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is OCV (On-Chip Variation) and AOCV/POCV Modeling?",
+      "done": false
+    },
+    {
+      "id": 413,
+      "badge": "INTERVIEW PREP",
+      "topic": "Demystifying Power Ground (PG) Mesh Design in Advanced Nodes",
+      "done": false
+    },
+    {
+      "id": 414,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the Difference Between Placement Blockages and Density Screens?",
+      "done": false
+    },
+    {
+      "id": 415,
+      "badge": "INTERVIEW PREP",
+      "topic": "ECO (Engineering Change Order) Flow: Functional vs Timing ECO",
+      "done": false
+    },
+    {
+      "id": 416,
+      "badge": "INTERVIEW PREP",
+      "topic": "How Do You Debug Congestion Issues During Global Routing?",
+      "done": false
+    },
+    {
+      "id": 417,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Cross-Talk Glitch and Delay in Deep Submicron Design",
+      "done": false
+    },
+    {
+      "id": 418,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is a Phantom Cell in Physical Verification (DRC/LVS)?",
+      "done": false
+    },
+    {
+      "id": 419,
+      "badge": "INTERVIEW PREP",
+      "topic": "FinFET Technology: What Changes in Physical Design at 7nm and Below?",
+      "done": false
+    },
+    {
+      "id": 420,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Answer: 'Tell Me About a Time Your Chip Failed Tapeout'",
+      "done": false
+    },
+    {
+      "id": 421,
+      "badge": "INTERVIEW PREP",
+      "topic": "Top 5 PnR Tools Commands Every ASIC Engineer Must Know",
+      "done": false
+    },
+    {
+      "id": 422,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Leakage Power vs Dynamic Power and How to Reduce Both?",
+      "done": false
+    },
+    {
+      "id": 423,
+      "badge": "INTERVIEW PREP",
+      "topic": "Power Domain Isolation Strategies in Low-Power Multi-VDD Designs",
+      "done": false
+    },
+    {
+      "id": 424,
+      "badge": "INTERVIEW PREP",
+      "topic": "Level Shifters Placement Rules in Mixed-Voltage Designs",
+      "done": false
+    },
+    {
+      "id": 425,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Setup and Run PrimeTime for Signoff STA",
+      "done": false
+    },
+    {
+      "id": 426,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Via Laddering and Why It's Crucial for Reliability",
+      "done": false
+    },
+    {
+      "id": 427,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Crosstalk Noise and How Do You Fix SI Violations?",
+      "done": false
+    },
+    {
+      "id": 428,
+      "badge": "INTERVIEW PREP",
+      "topic": "Decap Cells: Where, Why, and How Many to Insert?",
+      "done": false
+    },
+    {
+      "id": 429,
+      "badge": "INTERVIEW PREP",
+      "topic": "Understanding GDSII vs OASIS Stream Formats",
+      "done": false
+    },
+    {
+      "id": 430,
+      "badge": "INTERVIEW PREP",
+      "topic": "DRC Clean vs LVS Clean: What's the Real Difference?",
+      "done": false
+    },
+    {
+      "id": 431,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Optimize Clock Skew and Insertion Delay in CTS",
+      "done": false
+    },
+    {
+      "id": 432,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Lithography Hotspot Fixing in Physical Verification?",
+      "done": false
+    },
+    {
+      "id": 433,
+      "badge": "INTERVIEW PREP",
+      "topic": "Handling Asynchronous Clock Domains in Physical Design",
+      "done": false
+    },
+    {
+      "id": 434,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Well Tap Cell Insertion Rules and Spacing",
+      "done": false
+    },
+    {
+      "id": 435,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is a 'Don't Touch' Attribute and When Should You Use It?",
+      "done": false
+    },
+    {
+      "id": 436,
+      "badge": "INTERVIEW PREP",
+      "topic": "Design for Testability (DFT): Scan Stitching Impact on Routing",
+      "done": false
+    },
+    {
+      "id": 437,
+      "badge": "INTERVIEW PREP",
+      "topic": "Top 3 Python/Tcl Scripting Questions in ASIC Interviews",
+      "done": false
+    },
+    {
+      "id": 438,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Calculate Maximum Operating Frequency (Fmax) from STA Report",
+      "done": false
+    },
+    {
+      "id": 439,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Electromigration Signoff and Which Tool is Used?",
+      "done": false
+    },
+    {
+      "id": 440,
+      "badge": "INTERVIEW PREP",
+      "topic": "Handling ESD Protection Diodes in I/O Pad Ring Design",
+      "done": false
+    },
+    {
+      "id": 441,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Standard Cell Height Shrinkage in Advanced Nodes",
+      "done": false
+    },
+    {
+      "id": 442,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the Purpose of Filler Cells (Metal Fill & Decap Fill)?",
+      "done": false
+    },
+    {
+      "id": 443,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Fix Max Transition and Max Capacitance Violations",
+      "done": false
+    },
+    {
+      "id": 444,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Back-End-of-Line (BEOL) Metal Stacking?",
+      "done": false
+    },
+    {
+      "id": 445,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Timing Borrowing in Latch-Based Designs",
+      "done": false
+    },
+    {
+      "id": 446,
+      "badge": "INTERVIEW PREP",
+      "topic": "How Do You Perform IR Drop Analysis (Static vs Dynamic)?",
+      "done": false
+    },
+    {
+      "id": 447,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is a SDC File and What is the Correct Command Order?",
+      "done": false
+    },
+    {
+      "id": 448,
+      "badge": "INTERVIEW PREP",
+      "topic": "Top Causes of Setup Violations at High Temperatures",
+      "done": false
+    },
+    {
+      "id": 449,
+      "badge": "INTERVIEW PREP",
+      "topic": "How to Prepare Your Resume for a Senior Physical Design Role",
+      "done": false
+    },
+    {
+      "id": 450,
+      "badge": "INTERVIEW PREP",
+      "topic": "Mock Interview: Answering 'What is the Hardest Timing Path You Closed?'",
+      "done": false
+    },
+    {
+      "id": 451,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to highlight Synopsys Fusion Compiler on your resume",
+      "done": false
+    },
+    {
+      "id": 452,
+      "badge": "CAREER & TOOLS",
+      "topic": "Top 3 resume buzzwords semiconductor recruiters hate",
+      "done": false
+    },
+    {
+      "id": 453,
+      "badge": "CAREER & TOOLS",
+      "topic": "Structuring your ASIC Physical Design project experience for ATS",
+      "done": false
+    },
+    {
+      "id": 454,
+      "badge": "CAREER & TOOLS",
+      "topic": "Cadence Innovus vs Synopsys ICC2: Which to put first on your resume",
+      "done": false
+    },
+    {
+      "id": 455,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to pass the ATS resume screen for Qualcomm and Apple",
+      "done": false
+    },
+    {
+      "id": 456,
+      "badge": "CAREER & TOOLS",
+      "topic": "Top 5 certifications that actually help in ASIC physical design",
+      "done": false
+    },
+    {
+      "id": 457,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to write a killer summary for a Senior Physical Design Engineer resume",
+      "done": false
+    },
+    {
+      "id": 458,
+      "badge": "CAREER & TOOLS",
+      "topic": "Translating post-silicon validation experience into physical design bullets",
+      "done": false
+    },
+    {
+      "id": 459,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to format your STA (Static Timing Analysis) achievements on a resume",
+      "done": false
+    },
+    {
+      "id": 460,
+      "badge": "CAREER & TOOLS",
+      "topic": "Building an ASIC resume with zero industry experience (for fresh grads)",
+      "done": false
+    },
+    {
+      "id": 461,
+      "badge": "CAREER & TOOLS",
+      "topic": "The exact portfolio layout for a Junior Physical Design Engineer",
+      "done": false
+    },
+    {
+      "id": 462,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to showcase FinFET node experience (7nm/5nm/3nm) effectively",
+      "done": false
+    },
+    {
+      "id": 463,
+      "badge": "CAREER & TOOLS",
+      "topic": "Listing scripting skills (Tcl/Python/Perl): What hiring managers look for",
+      "done": false
+    },
+    {
+      "id": 464,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to quantify your PPA (Power, Performance, Area) achievements on paper",
+      "done": false
+    },
+    {
+      "id": 465,
+      "badge": "CAREER & TOOLS",
+      "topic": "Resume mistakes that instantly reject you from top semiconductor firms",
+      "done": false
+    },
+    {
+      "id": 466,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to prepare for the Synopsys certified professional exam",
+      "done": false
+    },
+    {
+      "id": 467,
+      "badge": "CAREER & TOOLS",
+      "topic": "Cadence certification guide for physical design engineers",
+      "done": false
+    },
+    {
+      "id": 468,
+      "badge": "CAREER & TOOLS",
+      "topic": "Is the Arm Accredited Engineer certification worth your time?",
+      "done": false
+    },
+    {
+      "id": 469,
+      "badge": "CAREER & TOOLS",
+      "topic": "Self-studying for advanced ASIC design: Certifications vs GitHub projects",
+      "done": false
+    },
+    {
+      "id": 470,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to leverage IEEE credentials on your semiconductor resume",
+      "done": false
+    },
+    {
+      "id": 471,
+      "badge": "CAREER & TOOLS",
+      "topic": "The exact day-to-day workflow of a Physical Design Engineer at Nvidia",
+      "done": false
+    },
+    {
+      "id": 472,
+      "badge": "CAREER & TOOLS",
+      "topic": "From netlist to GDSII: The complete enterprise job workflow explained",
+      "done": false
+    },
+    {
+      "id": 473,
+      "badge": "CAREER & TOOLS",
+      "topic": "How IP integration fits into the daily life of an ASIC designer",
+      "done": false
+    },
+    {
+      "id": 474,
+      "badge": "CAREER & TOOLS",
+      "topic": "Understanding the handoff between Logic Synthesis and Floorplanning",
+      "done": false
+    },
+    {
+      "id": 475,
+      "badge": "CAREER & TOOLS",
+      "topic": "The exact steps of running congestion analysis in a live job",
+      "done": false
+    },
+    {
+      "id": 476,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to handle ECO (Engineering Change Order) workflows under tight tapeout deadlines",
+      "done": false
+    },
+    {
+      "id": 477,
+      "badge": "CAREER & TOOLS",
+      "topic": "Power grid design workflow: IR drop analysis in standard cells",
+      "done": false
+    },
+    {
+      "id": 478,
+      "badge": "CAREER & TOOLS",
+      "topic": "Clock Tree Synthesis (CTS) job execution: Step-by-step industry workflow",
+      "done": false
+    },
+    {
+      "id": 479,
+      "badge": "CAREER & TOOLS",
+      "topic": "Routing closure workflow: Tackling DRC and LVS like a senior engineer",
+      "done": false
+    },
+    {
+      "id": 480,
+      "badge": "CAREER & TOOLS",
+      "topic": "Working with foundry PDKs (TSMC vs Samsung vs Intel Foundry)",
+      "done": false
+    },
+    {
+      "id": 481,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to write Tcl scripts that automate your daily physical design tasks",
+      "done": false
+    },
+    {
+      "id": 482,
+      "badge": "CAREER & TOOLS",
+      "topic": "Python in ASIC design: Real-world workflow use cases",
+      "done": false
+    },
+    {
+      "id": 483,
+      "badge": "CAREER & TOOLS",
+      "topic": "Using Git for Tcl script management in semiconductor design teams",
+      "done": false
+    },
+    {
+      "id": 484,
+      "badge": "CAREER & TOOLS",
+      "topic": "Debugging PrimeTime timing reports in a real tapeout scenario",
+      "done": false
+    },
+    {
+      "id": 485,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to run Calibre LVS/DRC in an enterprise verification workflow",
+      "done": false
+    },
+    {
+      "id": 486,
+      "badge": "CAREER & TOOLS",
+      "topic": "LinkedIn profile optimization for ASIC Physical Design Engineers",
+      "done": false
+    },
+    {
+      "id": 487,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to network with hiring managers at Broadcom and AMD",
+      "done": false
+    },
+    {
+      "id": 488,
+      "badge": "CAREER & TOOLS",
+      "topic": "Answering 'Tell me about a time you missed timing' in an interview",
+      "done": false
+    },
+    {
+      "id": 489,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to negotiate your salary as a Senior Physical Design Engineer",
+      "done": false
+    },
+    {
+      "id": 490,
+      "badge": "CAREER & TOOLS",
+      "topic": "Contract vs Full-time ASIC design roles: Pros and cons",
+      "done": false
+    },
+    {
+      "id": 491,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to transition from FPGA design to ASIC Physical Design on your resume",
+      "done": false
+    },
+    {
+      "id": 492,
+      "badge": "CAREER & TOOLS",
+      "topic": "Moving from Analog Layout to Digital Physical Design: Resume makeover",
+      "done": false
+    },
+    {
+      "id": 493,
+      "badge": "CAREER & TOOLS",
+      "topic": "Highlighting DFT (Design for Test) knowledge on a physical design resume",
+      "done": false
+    },
+    {
+      "id": 494,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to document tapeout experience on your CV for maximum impact",
+      "done": false
+    },
+    {
+      "id": 495,
+      "badge": "CAREER & TOOLS",
+      "topic": "Top 3 open-source physical design tools to mention on your resume (OpenROAD)",
+      "done": false
+    },
+    {
+      "id": 496,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to pitch your Master's thesis on VLSI to semiconductor recruiters",
+      "done": false
+    },
+    {
+      "id": 497,
+      "badge": "CAREER & TOOLS",
+      "topic": "Handling NDA constraints when describing past tapeouts on a resume",
+      "done": false
+    },
+    {
+      "id": 498,
+      "badge": "CAREER & TOOLS",
+      "topic": "The role of cross-functional workflows: Working with DFT, Verification, and Arch teams",
+      "done": false
+    },
+    {
+      "id": 499,
+      "badge": "CAREER & TOOLS",
+      "topic": "How to structure your education section for overseas semiconductor jobs",
+      "done": false
+    },
+    {
+      "id": 500,
+      "badge": "CAREER & TOOLS",
+      "topic": "Creating a 1-page vs 2-page resume for Principal ASIC Engineers",
+      "done": false
+    }
+  ]
+}
