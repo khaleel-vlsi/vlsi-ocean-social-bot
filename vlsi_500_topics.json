@@ -20,7 +20,8 @@
       "id": 3,
       "badge": "FOUNDATIONS",
       "topic": "Understanding CMOS Inverter operation in 60 seconds",
-      "done": false
+      "done": true,
+      "title": "CMOS Inverter Operation Explained"
     },
     {
       "id": 4,
