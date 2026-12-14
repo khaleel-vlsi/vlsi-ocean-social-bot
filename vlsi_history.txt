@@ -1,3 +1,4 @@
 #1/500 | FOUNDATIONS | What is a MOSFET? ASIC Switching Basics
 #2/500 | FOUNDATIONS | N-Type vs P-Type Transistors in Silicon
 #3/500 | FOUNDATIONS | CMOS Inverter Operation Explained
+#4/500 | FOUNDATIONS | Demystifying the CMOS VTC Curve

@@ -27,7 +27,8 @@
       "id": 4,
       "badge": "FOUNDATIONS",
       "topic": "VTC curve explained: How a transistor decides 0 and 1",
-      "done": false
+      "done": true,
+      "title": "Demystifying the CMOS VTC Curve"
     },
     {
       "id": 5,
