@@ -34,7 +34,8 @@
       "id": 5,
       "badge": "FOUNDATIONS",
       "topic": "Parasitic capacitance: The silent speed killer in CMOS",
-      "done": false
+      "done": true,
+      "title": "Parasitic Capacitance: The CMOS Speed Killer"
     },
     {
       "id": 6,
