@@ -41,6 +41,7 @@ Return ONLY valid JSON with keys:
 - "title": crisp engineering title under 55 chars (no hashtags)
 - "top_badge": "{badge}"
 - "caption": 3-line technical summary + 6 VLSI hashtags + footer highlighting your 59 modules, interactive flow roadmap, module quizzes, and subscription plans at https://vlsiphysicaldesignocean.com
+- "tags": list of 10 VLSI physical design SEO tags
 - "video_keywords": list of 10 microchip/circuit/server/engineering 2-word stock video queries
 - "script": spoken English teaching script (75 to 88 words, zero outro)."""
 
@@ -61,6 +62,13 @@ teaching_body = pkg.get("script", "").strip()
 if not teaching_body.endswith((".", "!", "?")):
     teaching_body += "."
 pkg["script"] = f"{teaching_body} {closing_cta}"
+
+# Populate all platform caption keys expected by publish_all.py
+base_cap = pkg.get("caption", f"{pkg.get('title', subtopic)}\n\nExplore 59+ VLSI Physical Design Modules, Interactive Flow Graph, Module Quizzes & Affordable Plans: https://vlsiphysicaldesignocean.com")
+pkg["ig_caption"] = base_cap
+pkg["linkedin_post"] = base_cap
+pkg["yt_description"] = base_cap
+pkg.setdefault("tags", ["VLSI", "Physical Design", "ASIC", "STA", "PnR", "Semiconductor", "ICC2", "Innovus"])
 
 next_item["done"] = True
 next_item["title"] = pkg.get("title", subtopic)
@@ -83,7 +91,6 @@ try:
 except Exception:
     gTTS(text=pkg["script"], lang="en").save("voice.mp3")
 
-# Generate clean tech background audio track (bgm_ready.wav)
 va = AudioFileClip("voice.mp3")
 target_duration = min(va.duration, 58.0)
 va.close()
@@ -95,7 +102,6 @@ pad = np.sin(2 * np.pi * 110.0 * t) + 0.5 * np.sin(2 * np.pi * 164.81 * t) + 0.3
 wave = pad / (np.max(np.abs(pad)) or 1.0)
 write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
 
-# Download Pixabay tech & microchip clips (clip_*.mp4)
 total_vid_time, clip_count = 0.0, 0
 vid_api = "/".join(["https:/", "pixabay.com", "api", "videos"]) + "/"
 keywords = pkg.get("video_keywords", []) + ["microchip circuit", "server room", "motherboard", "technology data"]
