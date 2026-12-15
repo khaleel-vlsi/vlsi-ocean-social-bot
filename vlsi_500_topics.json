@@ -69,7 +69,8 @@
       "id": 10,
       "badge": "FOUNDATIONS",
       "topic": "The anatomy of standard cell libraries",
-      "done": false
+      "done": true,
+      "title": "Anatomy of Standard Cell Libraries"
     },
     {
       "id": 11,
