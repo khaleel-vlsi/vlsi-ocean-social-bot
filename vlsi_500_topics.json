@@ -90,7 +90,8 @@
       "id": 13,
       "badge": "FOUNDATIONS",
       "topic": "Setup time and Hold time explained with a relay race",
-      "done": false
+      "done": true,
+      "title": "Mastering Setup and Hold Time Like a Relay Race"
     },
     {
       "id": 14,
