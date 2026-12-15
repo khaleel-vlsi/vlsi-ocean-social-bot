@@ -97,7 +97,8 @@
       "id": 14,
       "badge": "FOUNDATIONS",
       "topic": "Clock skew: The enemy of synchronous design",
-      "done": false
+      "done": true,
+      "title": "Conquering Clock Skew in Physical Design"
     },
     {
       "id": 15,
