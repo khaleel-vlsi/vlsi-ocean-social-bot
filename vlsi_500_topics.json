@@ -62,7 +62,8 @@
       "id": 9,
       "badge": "FOUNDATIONS",
       "topic": "CMOS layout rules: Why we can't just draw rectangles",
-      "done": false
+      "done": true,
+      "title": "Why CMOS Layout Rules Prevent Short Circuits"
     },
     {
       "id": 10,

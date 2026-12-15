@@ -6,3 +6,4 @@
 #6/500 | FOUNDATIONS | Leakage vs Dynamic Power in ASIC Physical Design
 #7/500 | FOUNDATIONS | Why Wire Length Dominates Chip Delay
 #8/500 | FOUNDATIONS | Transistor Sizing for Speed
+#9/500 | FOUNDATIONS | Why CMOS Layout Rules Prevent Short Circuits
