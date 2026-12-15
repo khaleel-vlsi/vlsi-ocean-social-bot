@@ -83,7 +83,8 @@
       "id": 12,
       "badge": "FOUNDATIONS",
       "topic": "How a D-Flip-Flop actually remembers a bit",
-      "done": false
+      "done": true,
+      "title": "How a D-Flip-Flop Actually Remembers a Bit"
     },
     {
       "id": 13,
