@@ -55,7 +55,8 @@
       "id": 8,
       "badge": "FOUNDATIONS",
       "topic": "Transistor sizing: Making logic gates faster",
-      "done": false
+      "done": true,
+      "title": "Transistor Sizing for Speed"
     },
     {
       "id": 9,
