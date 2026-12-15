@@ -76,7 +76,8 @@
       "id": 11,
       "badge": "FOUNDATIONS",
       "topic": "Combinational vs Sequential logic: State is everything",
-      "done": false
+      "done": true,
+      "title": "Combinational vs Sequential Logic in Tapeout"
     },
     {
       "id": 12,

@@ -8,3 +8,4 @@
 #8/500 | FOUNDATIONS | Transistor Sizing for Speed
 #9/500 | FOUNDATIONS | Why CMOS Layout Rules Prevent Short Circuits
 #10/500 | FOUNDATIONS | Anatomy of Standard Cell Libraries
+#11/500 | FOUNDATIONS | Combinational vs Sequential Logic in Tapeout
