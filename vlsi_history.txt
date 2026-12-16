@@ -22,3 +22,4 @@
 #22/500 | FOUNDATIONS | Blocking vs Non-Blocking: Stop Synthesis Bugs
 #23/500 | FOUNDATIONS | Verilog Always Blocks: Combinational vs Sequential
 #24/500 | FOUNDATIONS | Verilog Parameters and Generate Loops in RTL
+#25/500 | FOUNDATIONS | Synthesizable Verilog: Dos and Don'ts
