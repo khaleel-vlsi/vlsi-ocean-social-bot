@@ -23,3 +23,4 @@
 #23/500 | FOUNDATIONS | Verilog Always Blocks: Combinational vs Sequential
 #24/500 | FOUNDATIONS | Verilog Parameters and Generate Loops in RTL
 #25/500 | FOUNDATIONS | Synthesizable Verilog: Dos and Don'ts
+#26/500 | FOUNDATIONS | Verilog Testbenches 101 for Silicon Design

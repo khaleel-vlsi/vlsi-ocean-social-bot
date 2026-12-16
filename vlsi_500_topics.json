@@ -181,7 +181,8 @@
       "id": 26,
       "badge": "FOUNDATIONS",
       "topic": "Testbenches 101: How to simulate your Verilog code",
-      "done": false
+      "done": true,
+      "title": "Verilog Testbenches 101 for Silicon Design"
     },
     {
       "id": 27,
