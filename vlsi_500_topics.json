@@ -160,7 +160,8 @@
       "id": 23,
       "badge": "FOUNDATIONS",
       "topic": "Always blocks in Verilog: Combinational vs Sequential",
-      "done": false
+      "done": true,
+      "title": "Verilog Always Blocks: Combinational vs Sequential"
     },
     {
       "id": 24,

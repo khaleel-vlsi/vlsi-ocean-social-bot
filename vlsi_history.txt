@@ -20,3 +20,4 @@
 #20/500 | FOUNDATIONS | Clock Gating: Saving Power Where It Hurts
 #21/500 | FOUNDATIONS | What is RTL in ASIC Physical Design
 #22/500 | FOUNDATIONS | Blocking vs Non-Blocking: Stop Synthesis Bugs
+#23/500 | FOUNDATIONS | Verilog Always Blocks: Combinational vs Sequential
