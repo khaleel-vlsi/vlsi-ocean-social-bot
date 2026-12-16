@@ -146,7 +146,8 @@
       "id": 21,
       "badge": "FOUNDATIONS",
       "topic": "What is RTL? Register Transfer Level made simple",
-      "done": false
+      "done": true,
+      "title": "What is RTL in ASIC Physical Design"
     },
     {
       "id": 22,
