@@ -118,7 +118,8 @@
       "id": 17,
       "badge": "FOUNDATIONS",
       "topic": "Multiplexers: The Swiss Army knife of logic design",
-      "done": false
+      "done": true,
+      "title": "Multiplexers: The Swiss Army Knife of Logic Design"
     },
     {
       "id": 18,

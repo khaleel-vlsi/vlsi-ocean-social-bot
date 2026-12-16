@@ -14,3 +14,4 @@
 #14/500 | FOUNDATIONS | Conquering Clock Skew in Physical Design
 #15/500 | FOUNDATIONS | Metastability in Flip-Flops: The Tapeout Nightmare
 #16/500 | FOUNDATIONS | Why Combinational Loops Destroy Chips
+#17/500 | FOUNDATIONS | Multiplexers: The Swiss Army Knife of Logic Design
