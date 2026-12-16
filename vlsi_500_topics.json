@@ -132,7 +132,8 @@
       "id": 19,
       "badge": "FOUNDATIONS",
       "topic": "Finite State Machines (FSM): Controlling your ASIC",
-      "done": false
+      "done": true,
+      "title": "FSM State Encoding in ASIC Physical Design"
     },
     {
       "id": 20,
