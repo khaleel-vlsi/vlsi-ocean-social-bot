@@ -167,7 +167,8 @@
       "id": 24,
       "badge": "FOUNDATIONS",
       "topic": "Parameters and Generate loops in Verilog for reusable RTL",
-      "done": false
+      "done": true,
+      "title": "Verilog Parameters and Generate Loops in RTL"
     },
     {
       "id": 25,
