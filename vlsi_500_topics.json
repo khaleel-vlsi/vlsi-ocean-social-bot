@@ -195,7 +195,8 @@
       "id": 28,
       "badge": "FOUNDATIONS",
       "topic": "Inferred latches: The accidental memory in your RTL",
-      "done": false
+      "done": true,
+      "title": "Fixing Inferred Latches in RTL"
     },
     {
       "id": 29,
