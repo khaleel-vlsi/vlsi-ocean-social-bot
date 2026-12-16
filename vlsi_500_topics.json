@@ -139,7 +139,8 @@
       "id": 20,
       "badge": "FOUNDATIONS",
       "topic": "Clock gating: Saving power where it hurts",
-      "done": false
+      "done": true,
+      "title": "Clock Gating: Saving Power Where It Hurts"
     },
     {
       "id": 21,
