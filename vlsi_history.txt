@@ -12,3 +12,4 @@
 #12/500 | FOUNDATIONS | How a D-Flip-Flop Actually Remembers a Bit
 #13/500 | FOUNDATIONS | Mastering Setup and Hold Time Like a Relay Race
 #14/500 | FOUNDATIONS | Conquering Clock Skew in Physical Design
+#15/500 | FOUNDATIONS | Metastability in Flip-Flops: The Tapeout Nightmare

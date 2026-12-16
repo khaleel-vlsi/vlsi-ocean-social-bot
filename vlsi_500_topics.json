@@ -104,7 +104,8 @@
       "id": 15,
       "badge": "FOUNDATIONS",
       "topic": "Metastability: When a flip-flop gets confused",
-      "done": false
+      "done": true,
+      "title": "Metastability in Flip-Flops: The Tapeout Nightmare"
     },
     {
       "id": 16,
