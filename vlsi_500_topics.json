@@ -111,7 +111,8 @@
       "id": 16,
       "badge": "FOUNDATIONS",
       "topic": "Combinational loops: The worst mistake in digital design",
-      "done": false
+      "done": true,
+      "title": "Why Combinational Loops Destroy Chips"
     },
     {
       "id": 17,
