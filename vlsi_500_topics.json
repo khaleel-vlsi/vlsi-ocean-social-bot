@@ -188,7 +188,8 @@
       "id": 27,
       "badge": "FOUNDATIONS",
       "topic": "Finite State Machine coding styles in Verilog",
-      "done": false
+      "done": true,
+      "title": "FSM Coding Styles for Reliable ASIC Tapeouts"
     },
     {
       "id": 28,

@@ -24,3 +24,4 @@
 #24/500 | FOUNDATIONS | Verilog Parameters and Generate Loops in RTL
 #25/500 | FOUNDATIONS | Synthesizable Verilog: Dos and Don'ts
 #26/500 | FOUNDATIONS | Verilog Testbenches 101 for Silicon Design
+#27/500 | FOUNDATIONS | FSM Coding Styles for Reliable ASIC Tapeouts
