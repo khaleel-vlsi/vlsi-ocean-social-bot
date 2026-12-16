@@ -125,7 +125,8 @@
       "id": 18,
       "badge": "FOUNDATIONS",
       "topic": "Adders: From half-adder to ripple-carry in 60 seconds",
-      "done": false
+      "done": true,
+      "title": "Adders: Half-Adder to Ripple-Carry in 60 Seconds"
     },
     {
       "id": 19,

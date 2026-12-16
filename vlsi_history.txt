@@ -15,3 +15,4 @@
 #15/500 | FOUNDATIONS | Metastability in Flip-Flops: The Tapeout Nightmare
 #16/500 | FOUNDATIONS | Why Combinational Loops Destroy Chips
 #17/500 | FOUNDATIONS | Multiplexers: The Swiss Army Knife of Logic Design
+#18/500 | FOUNDATIONS | Adders: Half-Adder to Ripple-Carry in 60 Seconds
