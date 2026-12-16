@@ -202,7 +202,8 @@
       "id": 29,
       "badge": "FOUNDATIONS",
       "topic": "Array packing in Verilog: Packed vs Unpacked dimensions",
-      "done": false
+      "done": true,
+      "title": "Packed vs Unpacked Arrays in Verilog"
     },
     {
       "id": 30,

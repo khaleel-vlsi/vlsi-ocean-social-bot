@@ -26,3 +26,4 @@
 #26/500 | FOUNDATIONS | Verilog Testbenches 101 for Silicon Design
 #27/500 | FOUNDATIONS | FSM Coding Styles for Reliable ASIC Tapeouts
 #28/500 | FOUNDATIONS | Fixing Inferred Latches in RTL
+#29/500 | FOUNDATIONS | Packed vs Unpacked Arrays in Verilog
