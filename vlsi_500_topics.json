@@ -237,7 +237,8 @@
       "id": 34,
       "badge": "FOUNDATIONS",
       "topic": "Mapping logic: How RTL becomes NAND and NOR gates",
-      "done": false
+      "done": true,
+      "title": "Mapping Logic: RTL to NAND and NOR Gates"
     },
     {
       "id": 35,
