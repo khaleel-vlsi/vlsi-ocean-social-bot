@@ -216,7 +216,8 @@
       "id": 31,
       "badge": "FOUNDATIONS",
       "topic": "What is logic synthesis? Turning Verilog into gates",
-      "done": false
+      "done": true,
+      "title": "What is Logic Synthesis? Verilog to Gates"
     },
     {
       "id": 32,
