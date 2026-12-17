@@ -27,3 +27,4 @@
 #27/500 | FOUNDATIONS | FSM Coding Styles for Reliable ASIC Tapeouts
 #28/500 | FOUNDATIONS | Fixing Inferred Latches in RTL
 #29/500 | FOUNDATIONS | Packed vs Unpacked Arrays in Verilog
+#30/500 | FOUNDATIONS | Tasks vs Functions in Verilog for Synthesis

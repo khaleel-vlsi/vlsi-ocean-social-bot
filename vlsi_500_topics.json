@@ -209,7 +209,8 @@
       "id": 30,
       "badge": "FOUNDATIONS",
       "topic": "Tasks vs Functions in Verilog: When to use which",
-      "done": false
+      "done": true,
+      "title": "Tasks vs Functions in Verilog for Synthesis"
     },
     {
       "id": 31,
