@@ -32,3 +32,4 @@
 #32/500 | FOUNDATIONS | Demystifying the Synthesis Flow RTL to Netlist
 #33/500 | FOUNDATIONS | Mastering Timing Constraints for Synthesis
 #34/500 | FOUNDATIONS | Mapping Logic: RTL to NAND and NOR Gates
+#35/500 | FOUNDATIONS | PPA Trade-Offs: Balancing Area Power Timing

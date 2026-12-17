@@ -244,7 +244,8 @@
       "id": 35,
       "badge": "FOUNDATIONS",
       "topic": "Area, Power, and Timing: The ASIC designer's triangle",
-      "done": false
+      "done": true,
+      "title": "PPA Trade-Offs: Balancing Area Power Timing"
     },
     {
       "id": 36,
