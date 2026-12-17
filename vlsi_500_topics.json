@@ -223,7 +223,8 @@
       "id": 32,
       "badge": "FOUNDATIONS",
       "topic": "The Synthesis Flow: From RTL to Netlist",
-      "done": false
+      "done": true,
+      "title": "Demystifying the Synthesis Flow RTL to Netlist"
     },
     {
       "id": 33,

@@ -29,3 +29,4 @@
 #29/500 | FOUNDATIONS | Packed vs Unpacked Arrays in Verilog
 #30/500 | FOUNDATIONS | Tasks vs Functions in Verilog for Synthesis
 #31/500 | FOUNDATIONS | What is Logic Synthesis? Verilog to Gates
+#32/500 | FOUNDATIONS | Demystifying the Synthesis Flow RTL to Netlist
