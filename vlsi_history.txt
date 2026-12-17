@@ -34,3 +34,4 @@
 #34/500 | FOUNDATIONS | Mapping Logic: RTL to NAND and NOR Gates
 #35/500 | FOUNDATIONS | PPA Trade-Offs: Balancing Area Power Timing
 #36/500 | FOUNDATIONS | Mastering Timing Reports 101: Reading Slack Like a Pro
+#37/500 | FOUNDATIONS | Demystifying the Liberty .lib File in ASIC Design

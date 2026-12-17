@@ -258,7 +258,8 @@
       "id": 37,
       "badge": "FOUNDATIONS",
       "topic": "What is a Liberty (.lib) file?",
-      "done": false
+      "done": true,
+      "title": "Demystifying the Liberty .lib File in ASIC Design"
     },
     {
       "id": 38,
