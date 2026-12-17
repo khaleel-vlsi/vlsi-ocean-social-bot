@@ -230,7 +230,8 @@
       "id": 33,
       "badge": "FOUNDATIONS",
       "topic": "Timing constraints: Telling the synthesizer what you want",
-      "done": false
+      "done": true,
+      "title": "Mastering Timing Constraints for Synthesis"
     },
     {
       "id": 34,
