@@ -293,7 +293,8 @@
       "id": 42,
       "badge": "FOUNDATIONS",
       "topic": "Stuck-at faults: The most common manufacturing defect",
-      "done": false
+      "done": true,
+      "title": "Stuck-At Faults in Silicon Manufacturing"
     },
     {
       "id": 43,
