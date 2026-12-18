@@ -272,7 +272,8 @@
       "id": 39,
       "badge": "FOUNDATIONS",
       "topic": "Optimization techniques: Buffering, sizing, and cloning",
-      "done": false
+      "done": true,
+      "title": "Buffering, Sizing, and Cloning in ASIC Design"
     },
     {
       "id": 40,

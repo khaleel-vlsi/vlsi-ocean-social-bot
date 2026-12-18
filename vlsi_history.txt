@@ -36,3 +36,4 @@
 #36/500 | FOUNDATIONS | Mastering Timing Reports 101: Reading Slack Like a Pro
 #37/500 | FOUNDATIONS | Demystifying the Liberty .lib File in ASIC Design
 #38/500 | FOUNDATIONS | Wire Load Models vs Physical Synthesis
+#39/500 | FOUNDATIONS | Buffering, Sizing, and Cloning in ASIC Design
