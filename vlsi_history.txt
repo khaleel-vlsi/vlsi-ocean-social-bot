@@ -42,3 +42,4 @@
 #42/500 | FOUNDATIONS | Stuck-At Faults in Silicon Manufacturing
 #43/500 | FOUNDATIONS | Scan Chain Fundamentals & Physical Layout
 #44/500 | FOUNDATIONS | ATPG Basics in ASIC Physical Design
+#45/500 | FOUNDATIONS | JTAG Boundary Scan: Testing Silicon on the Board

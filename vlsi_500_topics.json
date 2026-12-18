@@ -314,7 +314,8 @@
       "id": 45,
       "badge": "FOUNDATIONS",
       "topic": "Boundary Scan and JTAG: Testing chips on the board",
-      "done": false
+      "done": true,
+      "title": "JTAG Boundary Scan: Testing Silicon on the Board"
     },
     {
       "id": 46,
