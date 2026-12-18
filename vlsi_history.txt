@@ -38,3 +38,4 @@
 #38/500 | FOUNDATIONS | Wire Load Models vs Physical Synthesis
 #39/500 | FOUNDATIONS | Buffering, Sizing, and Cloning in ASIC Design
 #40/500 | FOUNDATIONS | Mastering False Paths and Multi-Cycle Paths
+#41/500 | FOUNDATIONS | Why DFT is Mandatory for ASIC Tapeout

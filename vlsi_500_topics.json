@@ -286,7 +286,8 @@
       "id": 41,
       "badge": "FOUNDATIONS",
       "topic": "Why do we need DFT (Design for Test)?",
-      "done": false
+      "done": true,
+      "title": "Why DFT is Mandatory for ASIC Tapeout"
     },
     {
       "id": 42,
