@@ -41,3 +41,4 @@
 #41/500 | FOUNDATIONS | Why DFT is Mandatory for ASIC Tapeout
 #42/500 | FOUNDATIONS | Stuck-At Faults in Silicon Manufacturing
 #43/500 | FOUNDATIONS | Scan Chain Fundamentals & Physical Layout
+#44/500 | FOUNDATIONS | ATPG Basics in ASIC Physical Design

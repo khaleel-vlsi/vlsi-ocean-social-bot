@@ -307,7 +307,8 @@
       "id": 44,
       "badge": "FOUNDATIONS",
       "topic": "Automatic Test Pattern Generation (ATPG) basics",
-      "done": false
+      "done": true,
+      "title": "ATPG Basics in ASIC Physical Design"
     },
     {
       "id": 45,
