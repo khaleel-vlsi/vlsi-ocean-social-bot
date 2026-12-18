@@ -40,3 +40,4 @@
 #40/500 | FOUNDATIONS | Mastering False Paths and Multi-Cycle Paths
 #41/500 | FOUNDATIONS | Why DFT is Mandatory for ASIC Tapeout
 #42/500 | FOUNDATIONS | Stuck-At Faults in Silicon Manufacturing
+#43/500 | FOUNDATIONS | Scan Chain Fundamentals & Physical Layout

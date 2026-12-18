@@ -300,7 +300,8 @@
       "id": 43,
       "badge": "FOUNDATIONS",
       "topic": "Scan chains: Turning sequential elements into shift registers",
-      "done": false
+      "done": true,
+      "title": "Scan Chain Fundamentals & Physical Layout"
     },
     {
       "id": 44,
