@@ -265,7 +265,8 @@
       "id": 38,
       "badge": "FOUNDATIONS",
       "topic": "Wire Load Models vs Physical Synthesis",
-      "done": false
+      "done": true,
+      "title": "Wire Load Models vs Physical Synthesis"
     },
     {
       "id": 39,
