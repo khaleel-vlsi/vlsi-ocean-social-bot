@@ -47,3 +47,4 @@
 #47/500 | FOUNDATIONS | IDDQ Testing and CMOS Bridging Faults
 #48/500 | FOUNDATIONS | Achieving High Test Coverage in Physical Design
 #49/500 | FOUNDATIONS | DFT Compression Logic: Saving Test Time & Cost
+#50/500 | FOUNDATIONS | Bridging DFT Netlist to Physical Layout

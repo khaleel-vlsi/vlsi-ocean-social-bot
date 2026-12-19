@@ -349,7 +349,8 @@
       "id": 50,
       "badge": "FOUNDATIONS",
       "topic": "Bridging the gap: From DFT netlist to physical layout",
-      "done": false
+      "done": true,
+      "title": "Bridging DFT Netlist to Physical Layout"
     },
     {
       "id": 51,
