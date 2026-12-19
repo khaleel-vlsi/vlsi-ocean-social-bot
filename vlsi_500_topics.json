@@ -335,7 +335,8 @@
       "id": 48,
       "badge": "FOUNDATIONS",
       "topic": "Test coverage: How do we know our chip is good?",
-      "done": false
+      "done": true,
+      "title": "Achieving High Test Coverage in Physical Design"
     },
     {
       "id": 49,

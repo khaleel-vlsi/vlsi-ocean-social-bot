@@ -45,3 +45,4 @@
 #45/500 | FOUNDATIONS | JTAG Boundary Scan: Testing Silicon on the Board
 #46/500 | FOUNDATIONS | Mastering Memory BIST in Physical Design
 #47/500 | FOUNDATIONS | IDDQ Testing and CMOS Bridging Faults
+#48/500 | FOUNDATIONS | Achieving High Test Coverage in Physical Design
