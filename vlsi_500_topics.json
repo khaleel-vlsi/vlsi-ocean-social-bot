@@ -363,7 +363,8 @@
       "id": 52,
       "badge": "TIMING & STA",
       "topic": "Hold Time Violations Explained: Why Fast Paths Are Dangerous",
-      "done": false
+      "done": true,
+      "title": "Fixing Hold Time Violations in Physical Design"
     },
     {
       "id": 53,
