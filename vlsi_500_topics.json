@@ -321,7 +321,8 @@
       "id": 46,
       "badge": "FOUNDATIONS",
       "topic": "Memory BIST (Built-In Self-Test): Testing RAMs efficiently",
-      "done": false
+      "done": true,
+      "title": "Mastering Memory BIST in Physical Design"
     },
     {
       "id": 47,
