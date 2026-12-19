@@ -328,7 +328,8 @@
       "id": 47,
       "badge": "FOUNDATIONS",
       "topic": "IDDQ testing: Catching CMOS bridging faults",
-      "done": false
+      "done": true,
+      "title": "IDDQ Testing and CMOS Bridging Faults"
     },
     {
       "id": 48,
