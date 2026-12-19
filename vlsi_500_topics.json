@@ -356,7 +356,8 @@
       "id": 51,
       "badge": "TIMING & STA",
       "topic": "What is Setup Time and Why Does It Kill Your Max Frequency?",
-      "done": false
+      "done": true,
+      "title": "Why Setup Time Destroys Your Max Frequency"
     },
     {
       "id": 52,

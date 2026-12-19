@@ -48,3 +48,4 @@
 #48/500 | FOUNDATIONS | Achieving High Test Coverage in Physical Design
 #49/500 | FOUNDATIONS | DFT Compression Logic: Saving Test Time & Cost
 #50/500 | FOUNDATIONS | Bridging DFT Netlist to Physical Layout
+#51/500 | TIMING & STA | Why Setup Time Destroys Your Max Frequency
