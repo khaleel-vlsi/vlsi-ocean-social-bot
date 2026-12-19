@@ -342,7 +342,8 @@
       "id": 49,
       "badge": "FOUNDATIONS",
       "topic": "Compression logic in DFT: Saving test time and cost",
-      "done": false
+      "done": true,
+      "title": "DFT Compression Logic: Saving Test Time & Cost"
     },
     {
       "id": 50,
