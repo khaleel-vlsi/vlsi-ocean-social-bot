@@ -370,7 +370,8 @@
       "id": 53,
       "badge": "TIMING & STA",
       "topic": "The Anatomy of a Timing Path: Launch vs. Capture Clocks",
-      "done": false
+      "done": true,
+      "title": "Launch vs. Capture Clocks in STA"
     },
     {
       "id": 54,
