@@ -377,7 +377,8 @@
       "id": 54,
       "badge": "TIMING & STA",
       "topic": "Demystifying OCV (On-Chip Variation) in Modern ASIC Design",
-      "done": false
+      "done": true,
+      "title": "Demystifying OCV in Modern ASIC Design"
     },
     {
       "id": 55,

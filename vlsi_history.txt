@@ -51,3 +51,4 @@
 #51/500 | TIMING & STA | Why Setup Time Destroys Your Max Frequency
 #52/500 | TIMING & STA | Fixing Hold Time Violations in Physical Design
 #53/500 | TIMING & STA | Launch vs. Capture Clocks in STA
+#54/500 | TIMING & STA | Demystifying OCV in Modern ASIC Design
