@@ -391,7 +391,8 @@
       "id": 56,
       "badge": "TIMING & STA",
       "topic": "CRPR (Clock Reconvergence Pessimism Removal): What Is It and Why You Need It",
-      "done": false
+      "done": true,
+      "title": "CRPR: Clock Reconvergence Pessimism Removal"
     },
     {
       "id": 57,

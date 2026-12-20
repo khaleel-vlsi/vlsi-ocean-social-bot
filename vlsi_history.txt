@@ -53,3 +53,4 @@
 #53/500 | TIMING & STA | Launch vs. Capture Clocks in STA
 #54/500 | TIMING & STA | Demystifying OCV in Modern ASIC Design
 #55/500 | TIMING & STA | POCV and AOCV: Saving PPA in STA
+#56/500 | TIMING & STA | CRPR: Clock Reconvergence Pessimism Removal
