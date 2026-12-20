@@ -55,3 +55,4 @@
 #55/500 | TIMING & STA | POCV and AOCV: Saving PPA in STA
 #56/500 | TIMING & STA | CRPR: Clock Reconvergence Pessimism Removal
 #57/500 | TIMING & STA | Crosstalk Delay: When Neighboring Wires Slow You Down
+#58/500 | TIMING & STA | Crosstalk Glitch Hazards in Tapeouts
