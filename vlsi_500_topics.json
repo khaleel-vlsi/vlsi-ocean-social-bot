@@ -398,7 +398,8 @@
       "id": 57,
       "badge": "TIMING & STA",
       "topic": "Crosstalk Delay: When Your Neighboring Wire Slows You Down",
-      "done": false
+      "done": true,
+      "title": "Crosstalk Delay: When Neighboring Wires Slow You Down"
     },
     {
       "id": 58,
