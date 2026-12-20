@@ -52,3 +52,4 @@
 #52/500 | TIMING & STA | Fixing Hold Time Violations in Physical Design
 #53/500 | TIMING & STA | Launch vs. Capture Clocks in STA
 #54/500 | TIMING & STA | Demystifying OCV in Modern ASIC Design
+#55/500 | TIMING & STA | POCV and AOCV: Saving PPA in STA
