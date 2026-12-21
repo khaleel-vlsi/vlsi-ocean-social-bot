@@ -468,7 +468,8 @@
       "id": 67,
       "badge": "TIMING & STA",
       "topic": "Multicycle Paths: How to Give Your Circuit More Time",
-      "done": false
+      "done": true,
+      "title": "Mastering Multicycle Paths in Static Timing Analysis"
     },
     {
       "id": 68,
