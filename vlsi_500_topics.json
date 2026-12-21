@@ -426,7 +426,8 @@
       "id": 61,
       "badge": "TIMING & STA",
       "topic": "Fixing Hold Violations: The Art of Buffer Insertion",
-      "done": false
+      "done": true,
+      "title": "Fixing Hold Violations with Buffer Insertion"
     },
     {
       "id": 62,
