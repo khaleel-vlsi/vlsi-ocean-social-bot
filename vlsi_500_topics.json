@@ -419,7 +419,8 @@
       "id": 60,
       "badge": "TIMING & STA",
       "topic": "How to Fix a Setup Violation Without Changing the Netlist",
-      "done": false
+      "done": true,
+      "title": "Fix Setup Violations Without Netlist Changes"
     },
     {
       "id": 61,
