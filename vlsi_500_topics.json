@@ -454,7 +454,8 @@
       "id": 65,
       "badge": "TIMING & STA",
       "topic": "Understanding SI (Signal Integrity) Analysis in PrimeTime",
-      "done": false
+      "done": true,
+      "title": "PrimeTime SI Analysis & Crosstalk Fixes"
     },
     {
       "id": 66,
