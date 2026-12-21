@@ -447,7 +447,8 @@
       "id": 64,
       "badge": "TIMING & STA",
       "topic": "Multi-Mode Multi-Corner (MMMC) STA Explained in 60 Seconds",
-      "done": false
+      "done": true,
+      "title": "Mastering MMMC STA in Physical Design"
     },
     {
       "id": 65,
