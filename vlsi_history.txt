@@ -63,3 +63,4 @@
 #63/500 | TIMING & STA | Max Capacitance: The Silent Timing Killer
 #64/500 | TIMING & STA | Mastering MMMC STA in Physical Design
 #65/500 | TIMING & STA | PrimeTime SI Analysis & Crosstalk Fixes
+#66/500 | TIMING & STA | False Path Definition & Safety in STA
