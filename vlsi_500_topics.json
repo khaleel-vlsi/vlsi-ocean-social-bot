@@ -489,7 +489,8 @@
       "id": 70,
       "badge": "TIMING & STA",
       "topic": "Generating and Using SDC Constraints Like a Pro",
-      "done": false
+      "done": true,
+      "title": "Pro SDC Constraints for Tapeout Success"
     },
     {
       "id": 71,

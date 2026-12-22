@@ -67,3 +67,4 @@
 #67/500 | TIMING & STA | Mastering Multicycle Paths in Static Timing Analysis
 #68/500 | TIMING & STA | Clock Gating Setup and Hold Checks Explained
 #69/500 | TIMING & STA | Recovery and Removal Checks in Asynchronous Resets
+#70/500 | TIMING & STA | Pro SDC Constraints for Tapeout Success
