@@ -510,7 +510,8 @@
       "id": 73,
       "badge": "TIMING & STA",
       "topic": "PrimeTime Tcl Scripting: Automating Timing ECOs",
-      "done": false
+      "done": true,
+      "title": "Automating Timing ECOs with PrimeTime Tcl"
     },
     {
       "id": 74,

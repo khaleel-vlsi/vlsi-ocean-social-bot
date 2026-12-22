@@ -70,3 +70,4 @@
 #70/500 | TIMING & STA | Pro SDC Constraints for Tapeout Success
 #71/500 | TIMING & STA | OCV Derate Factors: Stop Over-Constraining STA
 #72/500 | TIMING & STA | Atypical Corners in STA: SSG, FF, and Temp Effects
+#73/500 | TIMING & STA | Automating Timing ECOs with PrimeTime Tcl
