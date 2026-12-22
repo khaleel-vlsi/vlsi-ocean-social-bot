@@ -65,3 +65,4 @@
 #65/500 | TIMING & STA | PrimeTime SI Analysis & Crosstalk Fixes
 #66/500 | TIMING & STA | False Path Definition & Safety in STA
 #67/500 | TIMING & STA | Mastering Multicycle Paths in Static Timing Analysis
+#68/500 | TIMING & STA | Clock Gating Setup and Hold Checks Explained

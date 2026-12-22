@@ -475,7 +475,8 @@
       "id": 68,
       "badge": "TIMING & STA",
       "topic": "Clock Gating Checks: Setup and Hold on Enable Pins",
-      "done": false
+      "done": true,
+      "title": "Clock Gating Setup and Hold Checks Explained"
     },
     {
       "id": 69,
