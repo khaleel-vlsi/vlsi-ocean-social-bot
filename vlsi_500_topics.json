@@ -482,7 +482,8 @@
       "id": 69,
       "badge": "TIMING & STA",
       "topic": "Recovery and Removal Checks in Asynchronous Resets",
-      "done": false
+      "done": true,
+      "title": "Recovery and Removal Checks in Asynchronous Resets"
     },
     {
       "id": 70,
