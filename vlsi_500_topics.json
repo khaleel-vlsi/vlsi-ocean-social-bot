@@ -503,7 +503,8 @@
       "id": 72,
       "badge": "TIMING & STA",
       "topic": "Understanding Atypical Corners: SSG, FF, and Temp Effects",
-      "done": false
+      "done": true,
+      "title": "Atypical Corners in STA: SSG, FF, and Temp Effects"
     },
     {
       "id": 73,
