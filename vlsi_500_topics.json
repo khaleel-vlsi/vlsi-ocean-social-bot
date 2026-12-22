@@ -517,7 +517,8 @@
       "id": 74,
       "badge": "TIMING & STA",
       "topic": "Tempus Common UI: Speeding Up Signoff Closures",
-      "done": false
+      "done": true,
+      "title": "Tempus Common UI: Speeding Up Signoff Closures"
     },
     {
       "id": 75,
