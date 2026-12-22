@@ -72,3 +72,4 @@
 #72/500 | TIMING & STA | Atypical Corners in STA: SSG, FF, and Temp Effects
 #73/500 | TIMING & STA | Automating Timing ECOs with PrimeTime Tcl
 #74/500 | TIMING & STA | Tempus Common UI: Speeding Up Signoff Closures
+#75/500 | TIMING & STA | What is AWM Advanced Waveform Propagation in STA

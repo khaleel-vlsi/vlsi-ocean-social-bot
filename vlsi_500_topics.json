@@ -524,7 +524,8 @@
       "id": 75,
       "badge": "TIMING & STA",
       "topic": "What is AWM (Advanced Waveform Propagation) in STA?",
-      "done": false
+      "done": true,
+      "title": "What is AWM Advanced Waveform Propagation in STA"
     },
     {
       "id": 76,
