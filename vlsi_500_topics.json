@@ -552,7 +552,8 @@
       "id": 79,
       "badge": "TIMING & STA",
       "topic": "The Impact of IR Drop on STA and Timing Closure",
-      "done": false
+      "done": true,
+      "title": "Impact of IR Drop on STA & Timing Closure"
     },
     {
       "id": 80,

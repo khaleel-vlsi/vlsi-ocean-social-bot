@@ -76,3 +76,4 @@
 #76/500 | TIMING & STA | OCV & SSTA at 7nm and Below
 #77/500 | TIMING & STA | Debugging Negative Slack Paths in PrimeTime
 #78/500 | TIMING & STA | Why Pre-Route and Post-Route Timing Differ
+#79/500 | TIMING & STA | Impact of IR Drop on STA & Timing Closure
