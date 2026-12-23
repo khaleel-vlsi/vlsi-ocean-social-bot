@@ -566,7 +566,8 @@
       "id": 81,
       "badge": "TIMING & STA",
       "topic": "Understanding Latency, Uncertainty, and Jitter in SDC",
-      "done": false
+      "done": true,
+      "title": "Mastering Latency, Uncertainty, and Jitter in SDC"
     },
     {
       "id": 82,
