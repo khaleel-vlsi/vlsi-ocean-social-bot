@@ -573,7 +573,8 @@
       "id": 82,
       "badge": "TIMING & STA",
       "topic": "Source Synchronous vs System Synchronous Timing",
-      "done": false
+      "done": true,
+      "title": "Source vs System Synchronous Timing in Tapeout"
     },
     {
       "id": 83,

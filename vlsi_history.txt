@@ -79,3 +79,4 @@
 #79/500 | TIMING & STA | Impact of IR Drop on STA & Timing Closure
 #80/500 | TIMING & STA | SerDes Timing Closure Strategies in Physical Design
 #81/500 | TIMING & STA | Mastering Latency, Uncertainty, and Jitter in SDC
+#82/500 | TIMING & STA | Source vs System Synchronous Timing in Tapeout
