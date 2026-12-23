@@ -559,7 +559,8 @@
       "id": 80,
       "badge": "TIMING & STA",
       "topic": "Timing Closure Strategies for High-Speed SerDes Interfaces",
-      "done": false
+      "done": true,
+      "title": "SerDes Timing Closure Strategies in Physical Design"
     },
     {
       "id": 81,

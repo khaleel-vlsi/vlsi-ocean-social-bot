@@ -77,3 +77,4 @@
 #77/500 | TIMING & STA | Debugging Negative Slack Paths in PrimeTime
 #78/500 | TIMING & STA | Why Pre-Route and Post-Route Timing Differ
 #79/500 | TIMING & STA | Impact of IR Drop on STA & Timing Closure
+#80/500 | TIMING & STA | SerDes Timing Closure Strategies in Physical Design
