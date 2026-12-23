@@ -74,3 +74,4 @@
 #74/500 | TIMING & STA | Tempus Common UI: Speeding Up Signoff Closures
 #75/500 | TIMING & STA | What is AWM Advanced Waveform Propagation in STA
 #76/500 | TIMING & STA | OCV & SSTA at 7nm and Below
+#77/500 | TIMING & STA | Debugging Negative Slack Paths in PrimeTime

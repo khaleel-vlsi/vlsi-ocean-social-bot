@@ -538,7 +538,8 @@
       "id": 77,
       "badge": "TIMING & STA",
       "topic": "How to Debug a Negative Slack Path in PrimeTime",
-      "done": false
+      "done": true,
+      "title": "Debugging Negative Slack Paths in PrimeTime"
     },
     {
       "id": 78,
