@@ -75,3 +75,4 @@
 #75/500 | TIMING & STA | What is AWM Advanced Waveform Propagation in STA
 #76/500 | TIMING & STA | OCV & SSTA at 7nm and Below
 #77/500 | TIMING & STA | Debugging Negative Slack Paths in PrimeTime
+#78/500 | TIMING & STA | Why Pre-Route and Post-Route Timing Differ
