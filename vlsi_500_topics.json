@@ -580,7 +580,8 @@
       "id": 83,
       "badge": "TIMING & STA",
       "topic": "Input and Output Delay Budgeting for Top-Level STA",
-      "done": false
+      "done": true,
+      "title": "IO Delay Budgeting Strategies for Top-Level STA"
     },
     {
       "id": 84,
