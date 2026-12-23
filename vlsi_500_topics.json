@@ -531,7 +531,8 @@
       "id": 76,
       "badge": "TIMING & STA",
       "topic": "Combining OCV and Statistical Timing for 7nm and Below",
-      "done": false
+      "done": true,
+      "title": "OCV & SSTA at 7nm and Below"
     },
     {
       "id": 77,
