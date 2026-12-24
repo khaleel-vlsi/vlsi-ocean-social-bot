@@ -629,7 +629,8 @@
       "id": 90,
       "badge": "TIMING & STA",
       "topic": "What is an End-Point Failing Timing Check?",
-      "done": false
+      "done": true,
+      "title": "Demystifying End-Point Failing Timing Checks in Physical Design"
     },
     {
       "id": 91,
