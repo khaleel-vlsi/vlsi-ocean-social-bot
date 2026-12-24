@@ -608,7 +608,8 @@
       "id": 87,
       "badge": "TIMING & STA",
       "topic": "Local OCV vs Global OCV: A Designer's Dilemma",
-      "done": false
+      "done": true,
+      "title": "Local OCV vs Global OCV in STA"
     },
     {
       "id": 88,
