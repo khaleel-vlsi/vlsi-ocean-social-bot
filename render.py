@@ -22,10 +22,11 @@ def get_font(path, size):
     return ImageFont.truetype(path, size) if path else ImageFont.load_default(size=size)
 
 voice_audio = AudioFileClip("voice.mp3")
-max_dur = 30.5 if is_promo else 52.0
-target_duration = min(voice_audio.duration, max_dur)
+bgm_audio = AudioFileClip("bgm_ready.wav")
+max_dur = 30.0 if is_promo else 52.0
+target_duration = min(voice_audio.duration, bgm_audio.duration, max_dur) - 0.05
 voice_audio = voice_audio.subclip(0, target_duration)
-final_audio = CompositeAudioClip([voice_audio.volumex(1.2), AudioFileClip("bgm_ready.wav").subclip(0, target_duration)])
+final_audio = CompositeAudioClip([voice_audio.volumex(1.2), bgm_audio.subclip(0, target_duration)])
 
 cut_len = 2.2 if is_promo else 3.2
 clip_files = sorted(glob.glob("clip_*.mp4"), key=lambda x: int(re.search(r'(\d+)', x).group(1)))
@@ -56,7 +57,7 @@ bd.text(((W - 80) // 2, 38), meta.get("top_badge", "VLSI INTERVIEW Q&A").upper()
         fill=(255, 230, 80, 255), font=get_font(FONT_BOLD, 30), anchor="mm")
 top_banner.save("top_banner.png")
 
-wm_text = "vlsiphysicaldesignocean.com/dashboard" if is_promo else "vlsiphysicaldesignocean.com"
+wm_text = "https://vlsiphysicaldesignocean.com" if is_promo else "vlsiphysicaldesignocean.com"
 wm_banner = Image.new("RGBA", (W - 80, 52), (5, 15, 30, 215))
 wd = ImageDraw.Draw(wm_banner)
 wd.text(((W - 80) // 2, 26), wm_text,
@@ -74,7 +75,7 @@ sub_clips = [
     ImageClip("wm_banner.png").set_start(0).set_duration(target_duration).set_position(("center", 1050))
 ]
 
-timed_caps = meta.get("timed_captions", list())
+timed_caps = meta.get("timed_captions") or list()
 end_card_data = meta.get("end_card")
 end_card_start = 23.0 if target_duration > 24.0 else max(target_duration - 6.5, 0.0)
 
