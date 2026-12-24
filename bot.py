@@ -22,11 +22,7 @@ promo_deadline = datetime(2027, 1, 3, 23, 59, tzinfo=IST)
 SITE_URL = make_url("vlsiphysicaldesignocean.com")
 DASHBOARD_URL = make_url("vlsiphysicaldesignocean.com", "/dashboard")
 
-history_text = open("vlsi_history.txt", encoding="utf-8").read() if os.path.exists("vlsi_history.txt") else ""
-run_promo = (PROMO_ID not in history_text) and (now_ist <= promo_deadline)
-
-if run_promo:
-    print("0. Producing One-Time Promo Reel: Christmas & New Year 35% OFF Offer", flush=True)
+def build_promo_pkg():
     voiceover_script = (
         "Preparing for a VLSI interview in 2027? "
         "Get 35% off India plans at VLSI Physical Design Ocean! "
@@ -42,7 +38,7 @@ if run_promo:
         f"👉 Grab the offer: {DASHBOARD_URL}\n\n"
         "#VLSI #PhysicalDesign #ASIC #Semiconductor #VLSIJobs #ChipDesign #STA #PnR #EngineeringIndia"
     )
-    pkg = {
+    return {
         "is_promo": True,
         "title": "35% OFF VLSI Physical Design Ocean | New Year 2027 Offer",
         "top_badge": "35% OFF • 24 DEC – 3 JAN",
@@ -84,10 +80,8 @@ if run_promo:
             "url": "https://vlsiphysicaldesignocean.com"
         }
     }
-    with open("vlsi_history.txt", "a", encoding="utf-8") as hf:
-        hf.write(f"{PROMO_ID} | {pkg['title']}\n")
 
-else:
+def build_topic_pkg():
     queue_data = ensure_500_topic_queue()
     next_item = next((t for t in queue_data["topics"] if not t.get("done")), None)
     if not next_item:
@@ -160,8 +154,7 @@ else:
 
     with open("vlsi_history.txt", "a", encoding="utf-8") as hf:
         hf.write(f"#{topic_num}/500 | {badge} | {pkg.get('title', subtopic)}\n")
-
-json.dump(pkg, open("video_meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    return pkg
 
 async def try_tts(txt, voice="en-IN-PrabhatNeural"):
     comm = edge_tts.Communicate(txt, voice, rate="+4%")
@@ -170,24 +163,32 @@ async def try_tts(txt, voice="en-IN-PrabhatNeural"):
             if ch.get("type") == "audio":
                 f.write(ch.get("data"))
 
-try:
-    asyncio.run(try_tts(pkg["script"]))
-except Exception:
-    gTTS(text=pkg["script"], lang="en", tld="co.in").save("voice.mp3")
+def download_clips(keywords, target_duration):
+    total_vid_time = 0.0
+    clip_count = 0
+    vid_api = make_url("pixabay.com", "/api/videos/")
+    for kw in keywords:
+        if total_vid_time >= target_duration + 6.0:
+            break
+        try:
+            res = requests.get(vid_api, params=dict(key=PIXABAY_API_KEY, q=kw, per_page=5), timeout=15).json()
+            for v in res.get("hits", list()):
+                if total_vid_time >= target_duration + 6.0:
+                    break
+                vids = v.get("videos", dict())
+                v_url = vids.get("medium", dict()).get("url") or vids.get("small", dict()).get("url")
+                if not v_url:
+                    continue
+                with open(f"clip_{clip_count}.mp4", "wb") as f:
+                    f.write(requests.get(v_url, timeout=20).content)
+                total_vid_time += min(float(v.get("duration", 3.0)), 3.0)
+                clip_count += 1
+        except Exception:
+            continue
+    return clip_count
 
-va = AudioFileClip("voice.mp3")
-target_duration = min(va.duration, 30.0 if run_promo else 58.0)
-va.close()
+history_text = open("vlsi_history.txt", encoding="utf-8").read() if os.path.exists("vlsi_history.txt") else ""
+run_promo = (PROMO_ID not in history_text) and (now_ist <= promo_deadline)
 
-sr = 22050
-t = np.linspace(0, target_duration, int(sr * target_duration), endpoint=False)
-pulse = 0.5 + 0.5 * np.sin(2 * np.pi * (2.5 if run_promo else 2.0) * t)
-pad = np.sin(2 * np.pi * 130.81 * t) + 0.5 * np.sin(2 * np.pi * 196.00 * t) + 0.35 * np.sin(2 * np.pi * 261.63 * t) * pulse
-wave = pad / (np.max(np.abs(pad)) or 1.0)
-write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
-
-total_vid_time, clip_count = 0.0, 0
-vid_api = make_url("pixabay.com", "/api/videos/")
-keywords = list(pkg.get("video_keywords") or []) + ["microchip circuit", "server room", "motherboard", "technology data"]
-
-for kw in keywords:
+if run_promo:
+    print("0. Producing One-Time Promo Reel: Christmas & New Year 35% OFF Offer", flush=True)
