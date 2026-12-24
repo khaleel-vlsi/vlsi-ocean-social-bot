@@ -14,10 +14,8 @@ meta = json.load(open("video_meta.json", encoding="utf-8"))
 video_path = "vlsi_ocean_ready.mp4"
 yt_link = ""
 
-# Set to "instagram" for Instagram Reel only, or "youtube,instagram,linkedin" for all platforms
 TARGETS = {t.strip().lower() for t in os.environ.get("PUBLISH_TARGETS", "instagram").split(",")}
 
-# 1. PUBLISH TO YOUTUBE SHORTS
 if "youtube" in TARGETS:
     try:
         creds = Credentials.from_authorized_user_info(json.loads(os.environ["YOUTUBE_TOKEN"]))
@@ -47,7 +45,6 @@ if "youtube" in TARGETS:
     except Exception as e:
         print("5A. YouTube note:", e, flush=True)
 
-# 2. PUBLISH TO INSTAGRAM REELS
 if "instagram" in TARGETS:
     try:
         ig_user_id = os.environ["IG_USER_ID"].strip()
@@ -66,7 +63,7 @@ if "instagram" in TARGETS:
         rel_res = rel_resp.json()
         if "upload_url" not in rel_res:
             raise RuntimeError(f"GitHub release failed ({rel_resp.status_code}): {rel_res}")
-        upload_url = rel_res["upload_url"].split("{")[0]
+        upload_url, _ = rel_res["upload_url"].split("{", 1)
 
         with open(video_path, "rb") as vf:
             asset_res = requests.post(
@@ -105,7 +102,6 @@ if "instagram" in TARGETS:
     except Exception as e:
         print("5B. Instagram note:", e, flush=True)
 
-# 3. PUBLISH TO LINKEDIN
 if "linkedin" in TARGETS:
     try:
         li_token = os.environ["LINKEDIN_ACCESS_TOKEN"].strip()
@@ -161,7 +157,7 @@ if "linkedin" in TARGETS:
             "author": author_urn,
             "commentary": meta["linkedin_post"],
             "visibility": "PUBLIC",
-            "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": [], "thirdPartyDistributionChannels": []},
+            "distribution": {"feedDistribution": "MAIN_FEED", "targetEntities": list(), "thirdPartyDistributionChannels": list()},
             "content": {"media": {"title": meta["title"].replace(" #Shorts", "")[:95], "id": video_urn}},
             "lifecycleState": "PUBLISHED",
             "isReshareDisabledByAuthor": False
