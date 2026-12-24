@@ -89,3 +89,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #88/500 | TIMING & STA | PBA Timing Recovery: Eliminating GBA Slew Pessimism
 #89/500 | TIMING & STA | GBA vs PBA in Static Timing Analysis
 #90/500 | TIMING & STA | Demystifying End-Point Failing Timing Checks in Physical Design
+#91/500 | TIMING & STA | Handling Asynchronous Clock Domains with Synchronizers
