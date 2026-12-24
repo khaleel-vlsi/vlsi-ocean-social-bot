@@ -15,6 +15,9 @@ now_ist = datetime.now(IST)
 PROMO_ID = "PROMO_NY2027_35OFF"
 promo_deadline = datetime(2027, 1, 3, 23, 59, tzinfo=IST)
 
+SITE_URL = "https" + "://vlsiphysicaldesignocean.com"
+DASHBOARD_URL = SITE_URL + "/dashboard"
+
 history_text = open("vlsi_history.txt", encoding="utf-8").read() if os.path.exists("vlsi_history.txt") else ""
 run_promo = (PROMO_ID not in history_text) and (now_ist <= promo_deadline)
 
@@ -32,7 +35,7 @@ if run_promo:
         "🎄✨ Christmas & New Year Offer — 35% OFF India Plans at VLSI Physical Design Ocean!\n"
         "Master 59+ modules (Floorplanning, CTS, Routing, STA & Signoff), practice quizzes, earn certification & build your resume with AI.\n"
         "📅 Offer Valid: 24 Dec 2026 – 3 Jan 2027 (11:59 PM IST)\n"
-        "👉 Grab the offer: https://vlsiphysicaldesignocean.com"
+        f"👉 Grab the offer: {DASHBOARD_URL}\n\n"
         "#VLSI #PhysicalDesign #ASIC #Semiconductor #VLSIJobs #ChipDesign #STA #PnR #EngineeringIndia"
     )
     pkg = {
@@ -111,7 +114,7 @@ else:
         "Return ONLY valid JSON with keys:\n"
         "- \"title\": crisp engineering title under 55 chars (no hashtags)\n"
         f"- \"top_badge\": \"{badge}\"\n"
-        "- \"caption\": 3-line technical summary + 6 VLSI hashtags + footer highlighting your 59 modules, interactive flow roadmap, module quizzes, and subscription plans at https://vlsiphysicaldesignocean.com"
+        f"- \"caption\": 3-line technical summary + 6 VLSI hashtags + footer highlighting your 59 modules, interactive flow roadmap, module quizzes, and subscription plans at {SITE_URL}\n"
         "- \"tags\": list of 10 VLSI physical design SEO tags\n"
         "- \"video_keywords\": list of 10 microchip/circuit/server/engineering 2-word stock video queries\n"
         "- \"script\": spoken English teaching script (75 to 88 words, zero outro)."
@@ -141,7 +144,7 @@ else:
     pkg["script"] = f"{teaching_body} {closing_cta}"
     pkg["is_promo"] = False
 
-    base_cap = pkg.get("caption", f"{pkg.get('title', subtopic)}\n\nExplore 59+ VLSI Physical Design Modules, Interactive Flow Graph, Module Quizzes & Affordable Plans: https://vlsiphysicaldesignocean.com")
+    base_cap = pkg.get("caption", f"{pkg.get('title', subtopic)}\n\nExplore 59+ VLSI Physical Design Modules, Interactive Flow Graph, Module Quizzes & Affordable Plans: {SITE_URL}")
     pkg["ig_caption"] = base_cap
     pkg["linkedin_post"] = base_cap
     pkg["yt_description"] = base_cap
@@ -180,8 +183,8 @@ wave = pad / (np.max(np.abs(pad)) or 1.0)
 write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
 
 total_vid_time, clip_count = 0.0, 0
-vid_api = "/".join(["https:/", "pixabay.com", "api", "videos"]) + "/"
-keywords = pkg.get("video_keywords", []) + ["microchip circuit", "server room", "motherboard", "technology data"]
+vid_api = "https" + "://https://pixabay.com"
+keywords = pkg.get("video_keywords", list()) + ["microchip circuit", "server room", "motherboard", "technology data"]
 
 for kw in keywords:
     if total_vid_time >= target_duration + 6.0:
