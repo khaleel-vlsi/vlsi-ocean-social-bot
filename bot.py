@@ -1,5 +1,6 @@
 import os, json, random, asyncio, requests, edge_tts
 from datetime import datetime, timezone, timedelta
+from urllib.parse import urlunparse
 from gtts import gTTS
 import numpy as np
 from scipy.io.wavfile import write as write_wav
@@ -10,13 +11,16 @@ from topic_planner import ensure_500_topic_queue, get_models, QUEUE_FILE
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 PIXABAY_API_KEY = os.environ["PIXABAY_API_KEY"]
 
+def make_url(host, path=""):
+    return urlunparse(("https", host, path, "", "", ""))
+
 IST = timezone(timedelta(hours=5, minutes=30))
 now_ist = datetime.now(IST)
 PROMO_ID = "PROMO_NY2027_35OFF"
 promo_deadline = datetime(2027, 1, 3, 23, 59, tzinfo=IST)
 
-SITE_URL = "https" + "://vlsiphysicaldesignocean.com"
-DASHBOARD_URL = SITE_URL + "/dashboard"
+SITE_URL = make_url("vlsiphysicaldesignocean.com")
+DASHBOARD_URL = make_url("vlsiphysicaldesignocean.com", "/dashboard")
 
 history_text = open("vlsi_history.txt", encoding="utf-8").read() if os.path.exists("vlsi_history.txt") else ""
 run_promo = (PROMO_ID not in history_text) and (now_ist <= promo_deadline)
@@ -183,10 +187,7 @@ wave = pad / (np.max(np.abs(pad)) or 1.0)
 write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
 
 total_vid_time, clip_count = 0.0, 0
-vid_api = "https" + "://https://pixabay.com"
+vid_api = make_url("pixabay.com", "/api/videos/")
 keywords = pkg.get("video_keywords", list()) + ["microchip circuit", "server room", "motherboard", "technology data"]
 
 for kw in keywords:
-    if total_vid_time >= target_duration + 6.0:
-        break
-    try:
