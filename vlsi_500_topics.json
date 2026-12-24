@@ -601,7 +601,8 @@
       "id": 86,
       "badge": "TIMING & STA",
       "topic": "Analyzing Clock Trees: Sinks, Skew, and Insertion Delay",
-      "done": false
+      "done": true,
+      "title": "Clock Tree Sinks Skew and Insertion Delay"
     },
     {
       "id": 87,
