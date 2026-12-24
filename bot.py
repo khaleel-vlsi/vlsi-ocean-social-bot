@@ -1,86 +1,82 @@
-import os, json, random, asyncio, requests, edge_tts
+import os, json, asyncio, requests, edge_tts
 from gtts import gTTS
 import numpy as np
 from scipy.io.wavfile import write as write_wav
 from moviepy.editor import AudioFileClip
-from google import genai
-from topic_planner import ensure_500_topic_queue, get_models, QUEUE_FILE
 
-GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 PIXABAY_API_KEY = os.environ["PIXABAY_API_KEY"]
 
-queue_data = ensure_500_topic_queue()
-next_item = next((t for t in queue_data["topics"] if not t.get("done")), None)
-if not next_item:
-    raise RuntimeError("Topic queue refresh pending; will retry next slot.")
+print("0. Producing Promo Reel: Christmas & New Year 35% OFF Offer", flush=True)
 
-topic_num = next_item["id"]
-badge = next_item["badge"]
-subtopic = next_item["topic"]
-print(f"0. Producing Video #{topic_num}/500 [{badge}]: {subtopic}", flush=True)
+# Exact 30-second Indian English voiceover script
+voiceover_script = (
+    "Preparing for a VLSI interview in 2027? "
+    "Get 35% off India plans at VLSI Physical Design Ocean! "
+    "Explore 59-plus structured modules, from Floorplanning and CTS to Routing, STA and Signoff. "
+    "Practice with quizzes and interview prep, earn certification, and build your resume with AI. "
+    "Plans start at 324 rupees. New subscriptions and extensions or upgrades qualify. "
+    "Offer ends January 3 at 11:59 PM IST. Visit the dashboard today."
+)
 
-PLATFORM_CTAS = [
-    "Want the complete 59 module physical design path, interactive flow roadmap, module quizzes, and recorded EDA tool classes? Visit vlsiphysicaldesignocean dot com, start with eight free modules, and subscribe today.",
-    "Master RTL to GDSII in one place at vlsiphysicaldesignocean dot com. Practice module wise quizzes, explore real ICC2 and Innovus scripts, check the interactive roadmap, and unlock full access starting at 499 rupees.",
-    "Preparing for semiconductor interviews? Head to vlsiphysicaldesignocean dot com for 59 structured modules, timed MCQ quizzes, resume guides, and affordable subscription plans built for VLSI engineers.",
-    "Everything from basic CMOS to physical signoff, recorded video lectures, interactive quizzes, and TCL automation guides is waiting on vlsiphysicaldesignocean dot com. Explore the free modules and subscribe today."
-]
-closing_cta = random.choice(PLATFORM_CTAS)
+promo_caption = (
+    "🎄✨ Christmas & New Year Offer — 35% OFF India Plans at VLSI Physical Design Ocean!\n"
+    "Master 59+ modules (Floorplanning, CTS, Routing, STA & Signoff), practice quizzes, earn certification & build your resume with AI.\n"
+    "📅 Offer Valid: 24 Dec 2026 – 3 Jan 2027 (11:59 PM IST)\n"
+    "👉 Grab the offer: https://vlsiphysicaldesignocean.com"
+    "#VLSI #PhysicalDesign #ASIC #Semiconductor #VLSIJobs #ChipDesign #STA #PnR #EngineeringIndia"
+)
 
-client = genai.Client(api_key=GEMINI_API_KEY)
-prompt = f"""You are a senior ASIC Physical Design Engineer teaching real tapeout concepts to VLSI students and engineers.
-MANDATORY TOPIC (#{topic_num} of 500): [{badge}] {subtopic}
-
-RULES:
-1. TEACHING BODY ONLY: Explain the exact physical design mechanism, real chip cause, and practical fix.
-2. DO NOT include any website mention or outro inside "script" (we append the 15-second platform outro separately).
-3. HOOK (0–3s): Start immediately with a sharp interview question or real tapeout issue (no greetings).
-4. LENGTH: Strictly 75 to 88 words (~30 seconds spoken) so the total video with outro is ~45 seconds. Short 7-to-10 word sentences.
-
-Return ONLY valid JSON with keys:
-- "title": crisp engineering title under 55 chars (no hashtags)
-- "top_badge": "{badge}"
-- "caption": 3-line technical summary + 6 VLSI hashtags + footer highlighting your 59 modules, interactive flow roadmap, module quizzes, and subscription plans at https://vlsiphysicaldesignocean.com
-- "tags": list of 10 VLSI physical design SEO tags
-- "video_keywords": list of 10 microchip/circuit/server/engineering 2-word stock video queries
-- "script": spoken English teaching script (75 to 88 words, zero outro)."""
-
-pkg = None
-for m_name in get_models(client):
-    try:
-        raw = client.models.generate_content(model=m_name, contents=prompt).text
-        pkg = json.loads(raw.strip().removeprefix("```json").removesuffix("```").strip())
-        print("1. Generated script using:", m_name, "->", pkg.get("title"), flush=True)
-        break
-    except Exception:
-        continue
-
-if not pkg:
-    raise RuntimeError("Gemini busy; will retry next scheduled slot.")
-
-teaching_body = pkg.get("script", "").strip()
-if not teaching_body.endswith((".", "!", "?")):
-    teaching_body += "."
-pkg["script"] = f"{teaching_body} {closing_cta}"
-
-# Populate all platform caption keys expected by publish_all.py
-base_cap = pkg.get("caption", f"{pkg.get('title', subtopic)}\n\nExplore 59+ VLSI Physical Design Modules, Interactive Flow Graph, Module Quizzes & Affordable Plans: https://vlsiphysicaldesignocean.com")
-pkg["ig_caption"] = base_cap
-pkg["linkedin_post"] = base_cap
-pkg["yt_description"] = base_cap
-pkg.setdefault("tags", ["VLSI", "Physical Design", "ASIC", "STA", "PnR", "Semiconductor", "ICC2", "Innovus"])
-
-next_item["done"] = True
-next_item["title"] = pkg.get("title", subtopic)
-json.dump(queue_data, open(QUEUE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+pkg = {
+    "title": "35% OFF VLSI Physical Design Ocean | New Year 2027 Offer",
+    "top_badge": "🎄 35% OFF • 24 DEC – 3 JAN",
+    "script": voiceover_script,
+    "caption": promo_caption,
+    "ig_caption": promo_caption,
+    "linkedin_post": promo_caption,
+    "yt_description": promo_caption,
+    "tags": [
+        "VLSI", "Physical Design", "ASIC", "STA", "PnR",
+        "Semiconductor", "ICC2", "Innovus", "VLSI Interview", "VLSI Course"
+    ],
+    "video_keywords": [
+        "microchip circuit",
+        "christmas lights",
+        "circuit board",
+        "new year fireworks",
+        "processor chip",
+        "data center"
+    ],
+    # Structured timeline & end-card data for render.py
+    "timed_captions": [
+        {"start": 0.0, "end": 4.0, "text": "Preparing for a VLSI interview in 2027?"},
+        {"start": 4.0, "end": 9.0, "text": "35% OFF India Plans!\nVLSI Physical Design Ocean", "highlight": "35% OFF"},
+        {"start": 9.0, "end": 17.0, "text": "59+ Structured Modules:\nFloorplanning • CTS • Routing • STA • Signoff"},
+        {"start": 17.0, "end": 23.0, "text": "✔ Quizzes & Interview Prep\n✔ Earn Certification\n✔ Build Your Resume with AI"},
+        {"start": 23.0, "end": 30.0, "text": "Plans start at ₹324 • Ends Jan 3, 11:59 PM IST\https://nvlsiphysicaldesignocean.com"}
+    ],
+    "end_card": {
+        "dates": "24 Dec 2026 to 3 Jan 2027 (Ends 11:59 PM IST)",
+        "note": "New subscriptions & extensions or upgrades qualify",
+        "plans": [
+            {"duration": "1 Month", "offer": "₹324", "original": "₹499"},
+            {"duration": "2 Months", "offer": "₹519", "original": "₹799"},
+            {"duration": "3 Months", "offer": "₹649", "original": "₹999"},
+            {"duration": "6 Months", "offer": "₹974", "original": "₹1,499"},
+            {"duration": "12 Months", "offer": "₹1,169", "original": "₹1,799"}
+        ],
+        "cta": "Don’t miss this offer",
+        "url": "https://vlsiphysicaldesignocean.com"
+    }
+}
 
 with open("vlsi_history.txt", "a", encoding="utf-8") as hf:
-    hf.write(f"#{topic_num}/500 | {badge} | {pkg.get('title', subtopic)}\n")
+    hf.write(f"PROMO | Christmas & NY 2027 Offer | {pkg['title']}\n")
 
-json.dump(pkg, open("video_meta.json", "w", encoding="utf-8"), ensure_ascii=False)
+json.dump(pkg, open("video_meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
-async def try_tts(txt, voice="en-US-AndrewNeural"):
-    comm = edge_tts.Communicate(txt, voice, rate="+3%")
+# Generate natural Indian English voiceover
+async def try_tts(txt, voice="en-IN-PrabhatNeural"):
+    comm = edge_tts.Communicate(txt, voice, rate="+5%")
     with open("voice.mp3", "wb") as f:
         async for ch in comm.stream():
             if ch.get("type") == "audio":
@@ -89,22 +85,27 @@ async def try_tts(txt, voice="en-US-AndrewNeural"):
 try:
     asyncio.run(try_tts(pkg["script"]))
 except Exception:
-    gTTS(text=pkg["script"], lang="en").save("voice.mp3")
+    gTTS(text=pkg["script"], lang="en", tld="co.in").save("voice.mp3")
 
 va = AudioFileClip("voice.mp3")
-target_duration = min(va.duration, 58.0)
+target_duration = min(va.duration, 30.0)
 va.close()
 
+# Upbeat energetic background synth pulse
 sr = 22050
 t = np.linspace(0, target_duration, int(sr * target_duration), endpoint=False)
-pulse = 0.5 + 0.5 * np.sin(2 * np.pi * 2.0 * t)
-pad = np.sin(2 * np.pi * 110.0 * t) + 0.5 * np.sin(2 * np.pi * 164.81 * t) + 0.35 * np.sin(2 * np.pi * 220.0 * t) * pulse
+pulse = 0.5 + 0.5 * np.sin(2 * np.pi * 2.5 * t)
+pad = (
+    np.sin(2 * np.pi * 130.81 * t)
+    + 0.5 * np.sin(2 * np.pi * 196.00 * t)
+    + 0.35 * np.sin(2 * np.pi * 261.63 * t) * pulse
+)
 wave = pad / (np.max(np.abs(pad)) or 1.0)
 write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
 
 total_vid_time, clip_count = 0.0, 0
-vid_api = "/".join(["https:/", "pixabay.com", "api", "videos"]) + "/"
-keywords = pkg.get("video_keywords", []) + ["microchip circuit", "server room", "motherboard", "technology data"]
+vid_api = "https://pixabay.com"
+keywords = pkg.get("video_keywords", [])
 
 for kw in keywords:
     if total_vid_time >= target_duration + 6.0:
@@ -124,4 +125,5 @@ for kw in keywords:
             clip_count += 1
     except Exception:
         continue
-print(f"2. Generated bgm_ready.wav & downloaded {clip_count} tech clips!", flush=True)
+
+print(f"2. Generated Indian English voiceover ({target_duration:.1f}s), bgm_ready.wav & {clip_count} clips!", flush=True)
