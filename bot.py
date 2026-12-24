@@ -120,14 +120,15 @@ def build_topic_pkg():
         "- \"script\": spoken English teaching script (75 to 88 words, zero outro)."
     )
 
+    fence = chr(96) * 3
     pkg = None
     for m_name in get_models(client):
         try:
             raw = client.models.generate_content(model=m_name, contents=prompt).text
             cleaned = raw.strip()
-            if cleaned.startswith("```json"):
+            if cleaned.startswith(fence + "json"):
                 cleaned = cleaned[7:]
-            if cleaned.endswith("```"):
+            if cleaned.endswith(fence):
                 cleaned = cleaned[:-3]
             pkg = json.loads(cleaned.strip())
             print("1. Generated script using:", m_name, "->", pkg.get("title"), flush=True)
@@ -194,4 +195,3 @@ def main():
     run_promo = (PROMO_ID not in history_text) and (now_ist <= promo_deadline)
 
     if run_promo:
-        print("0. Producing One-Time Promo Reel: Christmas & New Year 35% OFF Offer", flush=True)
