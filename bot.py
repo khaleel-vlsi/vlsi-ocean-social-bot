@@ -74,7 +74,7 @@ if run_promo:
                 {"duration": "12 Months", "offer": "₹1,169", "original": "₹1,799"}
             ],
             "cta": "Don’t miss this offer",
-            "url": "https://vlsiphysicaldesignocean.com"
+            "url": "vlsiphysicaldesignocean.com/dashboard"
         }
     }
     with open("vlsi_history.txt", "a", encoding="utf-8") as hf:
@@ -100,28 +100,33 @@ else:
     closing_cta = random.choice(PLATFORM_CTAS)
 
     client = genai.Client(api_key=GEMINI_API_KEY)
-    prompt = f"""You are a senior ASIC Physical Design Engineer teaching real tapeout concepts to VLSI students and engineers.
-MANDATORY TOPIC (#{topic_num} of 500): [{badge}] {subtopic}
-
-RULES:
-1. TEACHING BODY ONLY: Explain the exact physical design mechanism, real chip cause, and practical fix.
-2. DO NOT include any website mention or outro inside "script" (we append the 15-second platform outro separately).
-3. HOOK (0–3s): Start immediately with a sharp interview question or real tapeout issue (no greetings).
-4. LENGTH: Strictly 75 to 88 words (~30 seconds spoken) so the total video with outro is ~45 seconds. Short 7-to-10 word sentences.
-
-Return ONLY valid JSON with keys:
-- "title": crisp engineering title under 55 chars (no hashtags)
-- "top_badge": "{badge}"
-- "caption": 3-line technical summary + 6 VLSI hashtags + footer highlighting your 59 modules, interactive flow roadmap, module quizzes, and subscription plans at https://vlsiphysicaldesignocean.com
-- "tags": list of 10 VLSI physical design SEO tags
-- "video_keywords": list of 10 microchip/circuit/server/engineering 2-word stock video queries
-- "script": spoken English teaching script (75 to 88 words, zero outro)."""
+    prompt = (
+        f"You are a senior ASIC Physical Design Engineer teaching real tapeout concepts to VLSI students and engineers.\n"
+        f"MANDATORY TOPIC (#{topic_num} of 500): [{badge}] {subtopic}\n\n"
+        "RULES:\n"
+        "1. TEACHING BODY ONLY: Explain the exact physical design mechanism, real chip cause, and practical fix.\n"
+        "2. DO NOT include any website mention or outro inside \"script\" (we append the 15-second platform outro separately).\n"
+        "3. HOOK (0–3s): Start immediately with a sharp interview question or real tapeout issue (no greetings).\n"
+        "4. LENGTH: Strictly 75 to 88 words (~30 seconds spoken) so the total video with outro is ~45 seconds. Short 7-to-10 word sentences.\n\n"
+        "Return ONLY valid JSON with keys:\n"
+        "- \"title\": crisp engineering title under 55 chars (no hashtags)\n"
+        f"- \"top_badge\": \"{badge}\"\n"
+        "- \"caption\": 3-line technical summary + 6 VLSI hashtags + footer highlighting your 59 modules, interactive flow roadmap, module quizzes, and subscription plans at https://vlsiphysicaldesignocean.com"
+        "- \"tags\": list of 10 VLSI physical design SEO tags\n"
+        "- \"video_keywords\": list of 10 microchip/circuit/server/engineering 2-word stock video queries\n"
+        "- \"script\": spoken English teaching script (75 to 88 words, zero outro)."
+    )
 
     pkg = None
     for m_name in get_models(client):
         try:
             raw = client.models.generate_content(model=m_name, contents=prompt).text
-            pkg = json.loads(raw.strip().removeprefix("```json").removesuffix("```").strip())
+            cleaned = raw.strip()
+            if cleaned.startswith("```json"):
+                cleaned = cleaned[7:]
+            if cleaned.endswith("```"):
+                cleaned = cleaned[:-3]
+            pkg = json.loads(cleaned.strip())
             print("1. Generated script using:", m_name, "->", pkg.get("title"), flush=True)
             break
         except Exception:
@@ -182,10 +187,3 @@ for kw in keywords:
     if total_vid_time >= target_duration + 6.0:
         break
     try:
-        res = requests.get(vid_api, params=dict(key=PIXABAY_API_KEY, q=kw, per_page=5), timeout=15).json()
-        for v in res.get("hits", []):
-            if total_vid_time >= target_duration + 6.0:
-                break
-            vids = v.get("videos", {})
-            v_url = vids.get("medium", {}).get("url") or vids.get("small", {}).get("url")
-            if not v_url:
