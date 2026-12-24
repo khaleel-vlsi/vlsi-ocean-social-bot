@@ -81,3 +81,4 @@
 #81/500 | TIMING & STA | Mastering Latency, Uncertainty, and Jitter in SDC
 #82/500 | TIMING & STA | Source vs System Synchronous Timing in Tapeout
 #83/500 | TIMING & STA | IO Delay Budgeting Strategies for Top-Level STA
+#84/500 | TIMING & STA | Time Borrowing in Latch-Based Designs

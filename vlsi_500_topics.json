@@ -587,7 +587,8 @@
       "id": 84,
       "badge": "TIMING & STA",
       "topic": "What is Time Borrowing in Latch-Based Designs?",
-      "done": false
+      "done": true,
+      "title": "Time Borrowing in Latch-Based Designs"
     },
     {
       "id": 85,
