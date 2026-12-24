@@ -29,7 +29,7 @@ final_audio = CompositeAudioClip([voice_audio.volumex(1.2), AudioFileClip("bgm_r
 
 cut_len = 2.2 if is_promo else 3.2
 clip_files = sorted(glob.glob("clip_*.mp4"), key=lambda x: int(re.search(r'(\d+)', x).group(1)))
-clips = []
+clips = list()
 for vf in clip_files:
     try:
         rc = VideoFileClip(vf).without_audio()
@@ -51,7 +51,7 @@ else:
 
 top_banner = Image.new("RGBA", (W - 80, 76), (12, 55, 88, 240))
 bd = ImageDraw.Draw(top_banner)
-bd.rectangle([0, 0, W - 81, 75], outline=(255, 215, 70, 255), width=3)
+bd.rectangle((0, 0, W - 81, 75), outline=(255, 215, 70, 255), width=3)
 bd.text(((W - 80) // 2, 38), meta.get("top_badge", "VLSI INTERVIEW Q&A").upper(),
         fill=(255, 230, 80, 255), font=get_font(FONT_BOLD, 30), anchor="mm")
 top_banner.save("top_banner.png")
@@ -74,7 +74,7 @@ sub_clips = [
     ImageClip("wm_banner.png").set_start(0).set_duration(target_duration).set_position(("center", 1050))
 ]
 
-timed_caps = meta.get("timed_captions", [])
+timed_caps = meta.get("timed_captions", list())
 end_card_data = meta.get("end_card")
 end_card_start = 23.0 if target_duration > 24.0 else max(target_duration - 6.5, 0.0)
 
@@ -97,7 +97,7 @@ if timed_caps:
             card_w, card_h = W - 80, 320
             cap_img = Image.new("RGBA", (card_w, card_h), (8, 18, 38, 225))
             d = ImageDraw.Draw(cap_img)
-            d.rectangle([0, 0, card_w - 1, card_h - 1], outline=(0, 230, 215, 255), width=3)
+            d.rectangle((0, 0, card_w - 1, card_h - 1), outline=(0, 230, 215, 255), width=3)
 
             if item.get("highlight") == "35% OFF":
                 d.text((card_w // 2, 100), "35% OFF", fill=(255, 220, 60, 255),
@@ -107,7 +107,7 @@ if timed_caps:
                 d.text((card_w // 2, 258), "VLSI PHYSICAL DESIGN OCEAN", fill=(100, 245, 255, 255),
                        font=get_font(FONT_BOLD, 28), anchor="mm")
             else:
-                lines = []
+                lines = list()
                 for raw_line in item["text"].split("\n"):
                     lines.extend(textwrap.wrap(raw_line, width=26))
                 wrapped = "\n".join(lines[:4])
@@ -144,7 +144,7 @@ if end_card_data and target_duration > end_card_start:
     ec_w, ec_h = W - 72, 830
     ec_img = Image.new("RGBA", (ec_w, ec_h), (9, 19, 42, 248))
     ed = ImageDraw.Draw(ec_img)
-    ed.rectangle([0, 0, ec_w - 1, ec_h - 1], outline=(255, 210, 65, 255), width=4)
+    ed.rectangle((0, 0, ec_w - 1, ec_h - 1), outline=(255, 210, 65, 255), width=4)
 
     ed.text((ec_w // 2, 48), "CHRISTMAS & NEW YEAR 35% OFF", fill=(255, 220, 65, 255),
             font=get_font(FONT_BOLD, 30), anchor="mm")
@@ -159,7 +159,7 @@ if end_card_data and target_duration > end_card_start:
     f_old = get_font(FONT_REG, 28)
 
     for plan in end_card_data["plans"]:
-        ed.rounded_rectangle([28, y_pos - 30, ec_w - 28, y_pos + 32], radius=12,
+        ed.rounded_rectangle((28, y_pos - 30, ec_w - 28, y_pos + 32), radius=12,
                              fill=(18, 36, 72, 255), outline=(45, 95, 155, 255), width=2)
         ed.text((52, y_pos), plan["duration"], fill=(255, 255, 255, 255), font=f_dur, anchor="lm")
         ed.text((345, y_pos), plan["offer"], fill=(255, 225, 70, 255), font=f_new, anchor="lm")
@@ -167,8 +167,8 @@ if end_card_data and target_duration > end_card_start:
         orig_txt = plan["original"]
         orig_x = 490
         ed.text((orig_x, y_pos), orig_txt, fill=(185, 195, 210, 255), font=f_old, anchor="lm")
-        bbox = ed.textbbox((orig_x, y_pos), orig_txt, font=f_old, anchor="lm")
-        ed.line([(bbox[0] - 4, y_pos), (bbox[2] + 4, y_pos)], fill=(255, 85, 85, 255), width=3)
+        x0, y0, x1, y1 = ed.textbbox((orig_x, y_pos), orig_txt, font=f_old, anchor="lm")
+        ed.line(((x0 - 4, y_pos), (x1 + 4, y_pos)), fill=(255, 85, 85, 255), width=3)
         y_pos += 82
 
     ed.text((ec_w // 2, y_pos + 22), end_card_data["note"], fill=(150, 245, 200, 255),
