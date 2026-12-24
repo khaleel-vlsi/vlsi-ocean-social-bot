@@ -81,7 +81,7 @@ if run_promo:
                 {"duration": "12 Months", "offer": "₹1,169", "original": "₹1,799"}
             ],
             "cta": "Don’t miss this offer",
-            "url": "vlsiphysicaldesignocean.com/dashboard"
+            "url": "https://vlsiphysicaldesignocean.com"
         }
     }
     with open("vlsi_history.txt", "a", encoding="utf-8") as hf:
@@ -188,6 +188,6 @@ write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
 
 total_vid_time, clip_count = 0.0, 0
 vid_api = make_url("pixabay.com", "/api/videos/")
-keywords = pkg.get("video_keywords", list()) + ["microchip circuit", "server room", "motherboard", "technology data"]
+keywords = list(pkg.get("video_keywords") or []) + ["microchip circuit", "server room", "motherboard", "technology data"]
 
 for kw in keywords:
