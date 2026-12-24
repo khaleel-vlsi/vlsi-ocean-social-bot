@@ -47,7 +47,7 @@ if "youtube" in TARGETS:
     except Exception as e:
         print("5A. YouTube note:", e, flush=True)
 
-# 2. PUBLISH TO INSTAGRAM REELS (Via Temporary GitHub Release Asset URL + Meta Graph API)
+# 2. PUBLISH TO INSTAGRAM REELS
 if "instagram" in TARGETS:
     try:
         ig_user_id = os.environ["IG_USER_ID"].strip()
@@ -105,7 +105,7 @@ if "instagram" in TARGETS:
     except Exception as e:
         print("5B. Instagram note:", e, flush=True)
 
-# 3. PUBLISH TO LINKEDIN (Auto-Updating Active YYYYMM Version Header)
+# 3. PUBLISH TO LINKEDIN
 if "linkedin" in TARGETS:
     try:
         li_token = os.environ["LINKEDIN_ACCESS_TOKEN"].strip()
@@ -137,7 +137,7 @@ if "linkedin" in TARGETS:
         video_urn = init_val["video"]
         upload_instructions = init_val["uploadInstructions"]
 
-        etags = []
+        etags = list()
         with open(video_path, "rb") as vf:
             for part in upload_instructions:
                 vf.seek(part["firstByte"])
