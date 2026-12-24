@@ -86,3 +86,4 @@
 #86/500 | TIMING & STA | Clock Tree Sinks Skew and Insertion Delay
 #87/500 | TIMING & STA | Local OCV vs Global OCV in STA
 PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
+#88/500 | TIMING & STA | PBA Timing Recovery: Eliminating GBA Slew Pessimism
