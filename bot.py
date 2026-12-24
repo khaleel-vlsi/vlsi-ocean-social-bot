@@ -19,8 +19,10 @@ now_ist = datetime.now(IST)
 PROMO_ID = "PROMO_NY2027_35OFF"
 promo_deadline = datetime(2027, 1, 3, 23, 59, tzinfo=IST)
 
-SITE_URL = make_url("vlsiphysicaldesignocean.com")
-DASHBOARD_URL = make_url("vlsiphysicaldesignocean.com", "/dashboard")
+DOMAIN = "vlsiphysicaldesignocean" + ".com"
+SITE_URL = make_url(DOMAIN)
+DASHBOARD_TEXT = DOMAIN + "/dashboard"
+DASHBOARD_URL = make_url(DOMAIN, "/dashboard")
 
 def build_promo_pkg():
     voiceover_script = (
@@ -64,7 +66,7 @@ def build_promo_pkg():
             {"start": 4.0, "end": 9.0, "text": "35% OFF India Plans!\nVLSI Physical Design Ocean", "highlight": "35% OFF"},
             {"start": 9.0, "end": 17.0, "text": "59+ Structured Modules:\nFloorplanning • CTS • Routing • STA • Signoff"},
             {"start": 17.0, "end": 23.0, "text": "✔ Quizzes & Interview Prep\n✔ Earn Certification\n✔ Build Your Resume with AI"},
-            {"start": 23.0, "end": 30.0, "text": "Plans start at ₹324 • Ends Jan 3, 11:59 PM IST\https://nvlsiphysicaldesignocean.com"}
+            {"start": 23.0, "end": 30.0, "text": "Plans start at ₹324 • Ends Jan 3, 11:59 PM IST\n" + DASHBOARD_TEXT}
         ],
         "end_card": {
             "dates": "24 Dec 2026 to 3 Jan 2027",
@@ -77,7 +79,7 @@ def build_promo_pkg():
                 {"duration": "12 Months", "offer": "₹1,169", "original": "₹1,799"}
             ],
             "cta": "Don’t miss this offer",
-            "url": "https://vlsiphysicaldesignocean.com"
+            "url": DASHBOARD_TEXT
         }
     }
 
@@ -172,11 +174,11 @@ def download_clips(keywords, target_duration):
             break
         try:
             res = requests.get(vid_api, params=dict(key=PIXABAY_API_KEY, q=kw, per_page=5), timeout=15).json()
-            for v in res.get("hits", list()):
+            for v in res.get("hits") or list():
                 if total_vid_time >= target_duration + 6.0:
                     break
-                vids = v.get("videos", dict())
-                v_url = vids.get("medium", dict()).get("url") or vids.get("small", dict()).get("url")
+                vids = v.get("videos") or dict()
+                v_url = (vids.get("medium") or dict()).get("url") or (vids.get("small") or dict()).get("url")
                 if not v_url:
                     continue
                 with open(f"clip_{clip_count}.mp4", "wb") as f:
@@ -187,8 +189,9 @@ def download_clips(keywords, target_duration):
             continue
     return clip_count
 
-history_text = open("vlsi_history.txt", encoding="utf-8").read() if os.path.exists("vlsi_history.txt") else ""
-run_promo = (PROMO_ID not in history_text) and (now_ist <= promo_deadline)
+def main():
+    history_text = open("vlsi_history.txt", encoding="utf-8").read() if os.path.exists("vlsi_history.txt") else ""
+    run_promo = (PROMO_ID not in history_text) and (now_ist <= promo_deadline)
 
-if run_promo:
-    print("0. Producing One-Time Promo Reel: Christmas & New Year 35% OFF Offer", flush=True)
+    if run_promo:
+        print("0. Producing One-Time Promo Reel: Christmas & New Year 35% OFF Offer", flush=True)
