@@ -27,7 +27,6 @@ target_duration = min(voice_audio.duration, max_dur)
 voice_audio = voice_audio.subclip(0, target_duration)
 final_audio = CompositeAudioClip([voice_audio.volumex(1.2), AudioFileClip("bgm_ready.wav").subclip(0, target_duration)])
 
-# Fast 2.2s cuts for energetic pacing
 cut_len = 2.2 if is_promo else 3.2
 clip_files = sorted(glob.glob("clip_*.mp4"), key=lambda x: int(re.search(r'(\d+)', x).group(1)))
 clips = []
@@ -50,7 +49,6 @@ else:
     Image.new("RGB", (W, H), (10, 22, 46)).save("fallback_bg.jpg")
     base_video = ImageClip("fallback_bg.jpg").set_duration(target_duration)
 
-# Top festive banner inside Reel safe margin (y=110)
 top_banner = Image.new("RGBA", (W - 80, 76), (12, 55, 88, 240))
 bd = ImageDraw.Draw(top_banner)
 bd.rectangle([0, 0, W - 81, 75], outline=(255, 215, 70, 255), width=3)
@@ -58,7 +56,6 @@ bd.text(((W - 80) // 2, 38), meta.get("top_badge", "VLSI INTERVIEW Q&A").upper()
         fill=(255, 230, 80, 255), font=get_font(FONT_BOLD, 30), anchor="mm")
 top_banner.save("top_banner.png")
 
-# Bottom URL watermark inside Reel safe margin (y=1050)
 wm_text = "vlsiphysicaldesignocean.com/dashboard" if is_promo else "vlsiphysicaldesignocean.com"
 wm_banner = Image.new("RGBA", (W - 80, 52), (5, 15, 30, 215))
 wd = ImageDraw.Draw(wm_banner)
@@ -103,7 +100,6 @@ if timed_caps:
             d.rectangle([0, 0, card_w - 1, card_h - 1], outline=(0, 230, 215, 255), width=3)
 
             if item.get("highlight") == "35% OFF":
-                # 96pt fits cleanly inside 640px card while remaining largest text on screen
                 d.text((card_w // 2, 100), "35% OFF", fill=(255, 220, 60, 255),
                        font=get_font(FONT_BOLD, 96), anchor="mm", stroke_width=4, stroke_fill=(0, 0, 0, 255))
                 d.text((card_w // 2, 205), "INDIA PLANS AT", fill=(255, 255, 255, 255),
@@ -144,7 +140,6 @@ else:
             sub_clips.append(ImageClip(cap_path).set_start(cur_s).set_duration(end_s - cur_s).set_position(("center", 880)))
             cur_s = end_s
 
-# Build final pricing & offer end-card (23s to end) inside Reel safe zone
 if end_card_data and target_duration > end_card_start:
     ec_w, ec_h = W - 72, 830
     ec_img = Image.new("RGBA", (ec_w, ec_h), (9, 19, 42, 248))
