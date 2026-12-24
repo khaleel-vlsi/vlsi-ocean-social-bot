@@ -594,7 +594,8 @@
       "id": 85,
       "badge": "TIMING & STA",
       "topic": "Half-Cycle Paths Demystified",
-      "done": false
+      "done": true,
+      "title": "Half-Cycle Paths Demystified"
     },
     {
       "id": 86,
