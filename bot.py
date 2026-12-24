@@ -36,8 +36,9 @@ if run_promo:
         "#VLSI #PhysicalDesign #ASIC #Semiconductor #VLSIJobs #ChipDesign #STA #PnR #EngineeringIndia"
     )
     pkg = {
+        "is_promo": True,
         "title": "35% OFF VLSI Physical Design Ocean | New Year 2027 Offer",
-        "top_badge": "🎄 35% OFF • 24 DEC – 3 JAN",
+        "top_badge": "35% OFF • 24 DEC – 3 JAN",
         "script": voiceover_script,
         "caption": promo_caption,
         "ig_caption": promo_caption,
@@ -63,7 +64,7 @@ if run_promo:
             {"start": 23.0, "end": 30.0, "text": "Plans start at ₹324 • Ends Jan 3, 11:59 PM IST\https://nvlsiphysicaldesignocean.com"}
         ],
         "end_card": {
-            "dates": "24 Dec 2026 to 3 Jan 2027 (Ends 11:59 PM IST)",
+            "dates": "24 Dec 2026 to 3 Jan 2027",
             "note": "New subscriptions & extensions or upgrades qualify",
             "plans": [
                 {"duration": "1 Month", "offer": "₹324", "original": "₹499"},
@@ -73,7 +74,7 @@ if run_promo:
                 {"duration": "12 Months", "offer": "₹1,169", "original": "₹1,799"}
             ],
             "cta": "Don’t miss this offer",
-            "url": "vlsiphysicaldesignocean.com/dashboard"
+            "url": "https://vlsiphysicaldesignocean.com"
         }
     }
     with open("vlsi_history.txt", "a", encoding="utf-8") as hf:
@@ -133,6 +134,7 @@ Return ONLY valid JSON with keys:
     if teaching_body.endswith((".", "!", "?")):
         teaching_body += "."
     pkg["script"] = f"{teaching_body} {closing_cta}"
+    pkg["is_promo"] = False
 
     base_cap = pkg.get("caption", f"{pkg.get('title', subtopic)}\n\nExplore 59+ VLSI Physical Design Modules, Interactive Flow Graph, Module Quizzes & Affordable Plans: https://vlsiphysicaldesignocean.com")
     pkg["ig_caption"] = base_cap
