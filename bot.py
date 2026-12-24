@@ -151,7 +151,6 @@ Return ONLY valid JSON with keys:
 
 json.dump(pkg, open("video_meta.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
-# Generate natural Indian English voiceover
 async def try_tts(txt, voice="en-IN-PrabhatNeural"):
     comm = edge_tts.Communicate(txt, voice, rate="+4%")
     with open("voice.mp3", "wb") as f:
@@ -176,7 +175,7 @@ wave = pad / (np.max(np.abs(pad)) or 1.0)
 write_wav("bgm_ready.wav", sr, np.int16(wave * 0.14 * 32767))
 
 total_vid_time, clip_count = 0.0, 0
-vid_api = "https://pixabay.com"
+vid_api = "/".join(["https:/", "pixabay.com", "api", "videos"]) + "/"
 keywords = pkg.get("video_keywords", []) + ["microchip circuit", "server room", "motherboard", "technology data"]
 
 for kw in keywords:
@@ -190,4 +189,3 @@ for kw in keywords:
             vids = v.get("videos", {})
             v_url = vids.get("medium", {}).get("url") or vids.get("small", {}).get("url")
             if not v_url:
-                continue
