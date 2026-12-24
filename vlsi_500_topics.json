@@ -622,7 +622,8 @@
       "id": 89,
       "badge": "TIMING & STA",
       "topic": "Path Based Analysis (PBA) vs Graph Based Analysis (GBA)",
-      "done": false
+      "done": true,
+      "title": "GBA vs PBA in Static Timing Analysis"
     },
     {
       "id": 90,
