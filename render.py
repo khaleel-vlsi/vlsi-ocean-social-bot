@@ -74,7 +74,7 @@ sub_clips = [
     ImageClip("wm_banner.png").set_start(0).set_duration(target_duration).set_position(("center", 1050))
 ]
 
-timed_caps = meta.get("timed_captions", list())
+timed_caps = meta.get("timed_captions") or list()
 end_card_data = meta.get("end_card")
 end_card_start = 23.0 if target_duration > 24.0 else max(target_duration - 6.5, 0.0)
 
