@@ -97,3 +97,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #96/500 | TIMING & STA | Understanding SPEF Backannotation and Its Role in STA
 #97/500 | TIMING & STA | Why Power-Aware STA (UPF) Adds Complexity
 #98/500 | TIMING & STA | Debugging Unconstrained Paths in SDC
+#99/500 | TIMING & STA | Simultaneous Power and Timing Signoff Optimization

@@ -692,7 +692,8 @@
       "id": 99,
       "badge": "TIMING & STA",
       "topic": "Optimizing Power and Timing Simultaneously during Signoff",
-      "done": false
+      "done": true,
+      "title": "Simultaneous Power and Timing Signoff Optimization"
     },
     {
       "id": 100,
