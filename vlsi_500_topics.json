@@ -664,7 +664,8 @@
       "id": 95,
       "badge": "TIMING & STA",
       "topic": "ECO Generation in PrimeTime: Stitching Spares Effectively",
-      "done": false
+      "done": true,
+      "title": "Stitching Spares in PrimeTime ECO"
     },
     {
       "id": 96,

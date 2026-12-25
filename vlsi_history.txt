@@ -93,3 +93,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #92/500 | TIMING & STA | Analyzing Data-to-Data Checks in Complex Control Logic
 #93/500 | TIMING & STA | FinFET Crosstalk & Fin Pitch
 #94/500 | TIMING & STA | Mitigating Crosstalk with Shielding
+#95/500 | TIMING & STA | Stitching Spares in PrimeTime ECO
