@@ -650,7 +650,8 @@
       "id": 93,
       "badge": "TIMING & STA",
       "topic": "Why FinFET Physics Makes Crosstalk Worse",
-      "done": false
+      "done": true,
+      "title": "FinFET Crosstalk & Fin Pitch"
     },
     {
       "id": 94,
