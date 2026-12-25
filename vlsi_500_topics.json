@@ -657,7 +657,8 @@
       "id": 94,
       "badge": "TIMING & STA",
       "topic": "Using Shielding to Mitigate Crosstalk in Critical Nets",
-      "done": false
+      "done": true,
+      "title": "Mitigating Crosstalk with Shielding"
     },
     {
       "id": 95,
