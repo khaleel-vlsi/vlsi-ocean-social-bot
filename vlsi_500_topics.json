@@ -643,7 +643,8 @@
       "id": 92,
       "badge": "TIMING & STA",
       "topic": "Analyzing Data-to-Data Checks in Complex Control Logic",
-      "done": false
+      "done": true,
+      "title": "Analyzing Data-to-Data Checks in Complex Control Logic"
     },
     {
       "id": 93,
