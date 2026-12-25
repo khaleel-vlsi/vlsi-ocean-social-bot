@@ -678,7 +678,8 @@
       "id": 97,
       "badge": "TIMING & STA",
       "topic": "Why Power-Aware STA (UPF) Adds Complexity to Timing",
-      "done": false
+      "done": true,
+      "title": "Why Power-Aware STA (UPF) Adds Complexity"
     },
     {
       "id": 98,
