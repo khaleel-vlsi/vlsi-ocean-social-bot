@@ -720,7 +720,8 @@
       "id": 103,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to verify I/O pin placement against the package footprint in minute 1.",
-      "done": false
+      "done": true,
+      "title": "Verifying I/O Pin Placement Against the Package Footprint"
     },
     {
       "id": 104,

@@ -101,3 +101,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #100/500 | TIMING & STA | Top 3 Common STA Mistakes Junior Layout Engineers Make
 #101/500 | FLOORPLAN & POWER | Netlist-to-Layout Consistency Check in Physical Design
 #102/500 | FLOORPLAN & POWER | Top 3 Pre-Floorplan Sanity Checks
+#103/500 | FLOORPLAN & POWER | Verifying I/O Pin Placement Against the Package Footprint
