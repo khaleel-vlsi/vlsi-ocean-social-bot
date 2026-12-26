@@ -727,7 +727,8 @@
       "id": 104,
       "badge": "FLOORPLAN & POWER",
       "topic": "Sanity checking floorplan aspect ratios and utilization limits.",
-      "done": false
+      "done": true,
+      "title": "Sanity Checking Floorplan Aspect Ratios and Utilization Limits"
     },
     {
       "id": 105,
