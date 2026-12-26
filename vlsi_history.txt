@@ -104,3 +104,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #103/500 | FLOORPLAN & POWER | Verifying I/O Pin Placement Against the Package Footprint
 #104/500 | FLOORPLAN & POWER | Sanity Checking Floorplan Aspect Ratios and Utilization Limits
 #105/500 | FLOORPLAN & POWER | Floating Inputs and Unrouted Power Pins Pre-Placement
+#106/500 | FLOORPLAN & POWER | Macro Placement 101: Aligning Blocks to the Manufacturing Grid

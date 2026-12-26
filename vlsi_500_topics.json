@@ -741,7 +741,8 @@
       "id": 106,
       "badge": "FLOORPLAN & POWER",
       "topic": "Macro placement 101: Aligning blocks to the manufacturing grid.",
-      "done": false
+      "done": true,
+      "title": "Macro Placement 101: Aligning Blocks to the Manufacturing Grid"
     },
     {
       "id": 107,
