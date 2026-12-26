@@ -706,7 +706,8 @@
       "id": 101,
       "badge": "FLOORPLAN & POWER",
       "topic": "Sanity check: What is a Netlist-to-Layout consistency check in physical design?",
-      "done": false
+      "done": true,
+      "title": "Netlist-to-Layout Consistency Check in Physical Design"
     },
     {
       "id": 102,
