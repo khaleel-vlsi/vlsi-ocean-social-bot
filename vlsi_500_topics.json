@@ -713,7 +713,8 @@
       "id": 102,
       "badge": "FLOORPLAN & POWER",
       "topic": "Top 3 sanity checks every physical designer must run before floorplanning.",
-      "done": false
+      "done": true,
+      "title": "Top 3 Pre-Floorplan Sanity Checks"
     },
     {
       "id": 103,
