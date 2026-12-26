@@ -748,7 +748,8 @@
       "id": 107,
       "badge": "FLOORPLAN & POWER",
       "topic": "Why channel-based macro placement beats abutment for high-congestion designs.",
-      "done": false
+      "done": true,
+      "title": "Macro Placement: Channels vs Abutment in Congested Designs"
     },
     {
       "id": 108,
