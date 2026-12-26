@@ -734,7 +734,8 @@
       "id": 105,
       "badge": "FLOORPLAN & POWER",
       "topic": "Quick check: Identifying floating inputs and unrouted power pins pre-placement.",
-      "done": false
+      "done": true,
+      "title": "Floating Inputs and Unrouted Power Pins Pre-Placement"
     },
     {
       "id": 106,

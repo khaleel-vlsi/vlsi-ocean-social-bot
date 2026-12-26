@@ -103,3 +103,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #102/500 | FLOORPLAN & POWER | Top 3 Pre-Floorplan Sanity Checks
 #103/500 | FLOORPLAN & POWER | Verifying I/O Pin Placement Against the Package Footprint
 #104/500 | FLOORPLAN & POWER | Sanity Checking Floorplan Aspect Ratios and Utilization Limits
+#105/500 | FLOORPLAN & POWER | Floating Inputs and Unrouted Power Pins Pre-Placement
