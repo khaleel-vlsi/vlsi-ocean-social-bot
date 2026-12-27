@@ -797,7 +797,8 @@
       "id": 114,
       "badge": "FLOORPLAN & POWER",
       "topic": "Macro channels vs. Halos: When to use which for congestion relief.",
-      "done": false
+      "done": true,
+      "title": "Macro Channels vs. Halos for Congestion Relief"
     },
     {
       "id": 115,

@@ -112,3 +112,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #111/500 | FLOORPLAN & POWER | Macro Halos: Preventing Routing Disasters in Physical Design
 #112/500 | FLOORPLAN & POWER | Dynamic Halos and Metal Routing Blockages
 #113/500 | FLOORPLAN & POWER | Asymmetrical Macro Halos for Dense Interfaces
+#114/500 | FLOORPLAN & POWER | Macro Channels vs. Halos for Congestion Relief
