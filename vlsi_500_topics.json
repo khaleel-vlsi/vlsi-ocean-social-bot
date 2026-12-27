@@ -783,7 +783,8 @@
       "id": 112,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to define dynamic halo sizes based on metal layer routing blockages.",
-      "done": false
+      "done": true,
+      "title": "Dynamic Halos and Metal Routing Blockages"
     },
     {
       "id": 113,
