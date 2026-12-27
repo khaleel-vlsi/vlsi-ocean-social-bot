@@ -769,7 +769,8 @@
       "id": 110,
       "badge": "FLOORPLAN & POWER",
       "topic": "Macro placement sanity check: Avoiding the center of the chip for huge memories.",
-      "done": false
+      "done": true,
+      "title": "Macro Placement Sanity Check: Avoid Chip Center for Huge Memories"
     },
     {
       "id": 111,

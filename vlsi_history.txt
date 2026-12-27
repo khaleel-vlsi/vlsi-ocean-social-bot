@@ -108,3 +108,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #107/500 | FLOORPLAN & POWER | Macro Placement: Channels vs Abutment in Congested Designs
 #108/500 | FLOORPLAN & POWER | Macro Orientation Sanity Check
 #109/500 | FLOORPLAN & POWER | Optimizing Memory Macro Placement for Data Path Flow
+#110/500 | FLOORPLAN & POWER | Macro Placement Sanity Check: Avoid Chip Center for Huge Memories
