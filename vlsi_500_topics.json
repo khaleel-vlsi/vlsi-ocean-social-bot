@@ -762,7 +762,8 @@
       "id": 109,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to place memory macros for optimal data path flow.",
-      "done": false
+      "done": true,
+      "title": "Optimizing Memory Macro Placement for Data Path Flow"
     },
     {
       "id": 110,

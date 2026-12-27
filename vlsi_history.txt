@@ -107,3 +107,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #106/500 | FLOORPLAN & POWER | Macro Placement 101: Aligning Blocks to the Manufacturing Grid
 #107/500 | FLOORPLAN & POWER | Macro Placement: Channels vs Abutment in Congested Designs
 #108/500 | FLOORPLAN & POWER | Macro Orientation Sanity Check
+#109/500 | FLOORPLAN & POWER | Optimizing Memory Macro Placement for Data Path Flow
