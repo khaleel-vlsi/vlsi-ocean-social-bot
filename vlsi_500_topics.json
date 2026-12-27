@@ -755,7 +755,8 @@
       "id": 108,
       "badge": "FLOORPLAN & POWER",
       "topic": "Sanity checking macro orientation to minimize routing blockages.",
-      "done": false
+      "done": true,
+      "title": "Macro Orientation Sanity Check"
     },
     {
       "id": 109,
