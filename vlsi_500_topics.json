@@ -790,7 +790,8 @@
       "id": 113,
       "badge": "FLOORPLAN & POWER",
       "topic": "The golden rule of asymmetrical halo sizing for dense macro interfaces.",
-      "done": false
+      "done": true,
+      "title": "Asymmetrical Macro Halos for Dense Interfaces"
     },
     {
       "id": 114,

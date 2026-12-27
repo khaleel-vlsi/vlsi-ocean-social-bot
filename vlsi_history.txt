@@ -111,3 +111,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #110/500 | FLOORPLAN & POWER | Macro Placement Sanity Check: Avoid Chip Center for Huge Memories
 #111/500 | FLOORPLAN & POWER | Macro Halos: Preventing Routing Disasters in Physical Design
 #112/500 | FLOORPLAN & POWER | Dynamic Halos and Metal Routing Blockages
+#113/500 | FLOORPLAN & POWER | Asymmetrical Macro Halos for Dense Interfaces
