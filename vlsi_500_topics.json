@@ -804,7 +804,8 @@
       "id": 115,
       "badge": "FLOORPLAN & POWER",
       "topic": "Debugging DRC violations caused by overlapping macro halos.",
-      "done": false
+      "done": true,
+      "title": "Debugging DRC Violations Caused by Overlapping Macro Halos"
     },
     {
       "id": 116,
