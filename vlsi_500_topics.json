@@ -776,7 +776,8 @@
       "id": 111,
       "badge": "FLOORPLAN & POWER",
       "topic": "What is a macro halo and why does it prevent routing disasters?",
-      "done": false
+      "done": true,
+      "title": "Macro Halos: Preventing Routing Disasters in Physical Design"
     },
     {
       "id": 112,
