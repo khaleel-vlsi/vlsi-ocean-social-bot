@@ -832,7 +832,8 @@
       "id": 119,
       "badge": "FLOORPLAN & POWER",
       "topic": "Debugging dynamic IR drop hotspots during the placement stage.",
-      "done": false
+      "done": true,
+      "title": "Debugging Dynamic IR Drop Hotspots During Placement"
     },
     {
       "id": 120,
