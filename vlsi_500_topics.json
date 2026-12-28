@@ -818,7 +818,8 @@
       "id": 117,
       "badge": "FLOORPLAN & POWER",
       "topic": "Why IR drop is the silent killer of high-performance FinFET designs.",
-      "done": false
+      "done": true,
+      "title": "Why IR Drop is the Silent Killer of FinFET Designs"
     },
     {
       "id": 118,
