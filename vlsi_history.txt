@@ -120,3 +120,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #119/500 | FLOORPLAN & POWER | Debugging Dynamic IR Drop Hotspots During Placement
 #120/500 | FLOORPLAN & POWER | Clock Tree Switching Activity in Vectorless IR Drop
 #121/500 | FLOORPLAN & POWER | Mastering Voltus PGV Setup for Standard Cells
+#122/500 | FLOORPLAN & POWER | Vectorless Static IR Drop Analysis in Cadence Voltus

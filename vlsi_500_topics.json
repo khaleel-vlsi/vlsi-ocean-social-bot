@@ -853,7 +853,8 @@
       "id": 122,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to run a vectorless static IR drop analysis in Cadence Voltus.",
-      "done": false
+      "done": true,
+      "title": "Vectorless Static IR Drop Analysis in Cadence Voltus"
     },
     {
       "id": 123,
