@@ -811,7 +811,8 @@
       "id": 116,
       "badge": "FLOORPLAN & POWER",
       "topic": "Static vs. Dynamic IR Drop: What every junior designer gets wrong.",
-      "done": false
+      "done": true,
+      "title": "Static vs. Dynamic IR Drop: The Trap"
     },
     {
       "id": 117,
