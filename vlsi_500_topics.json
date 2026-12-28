@@ -825,7 +825,8 @@
       "id": 118,
       "badge": "FLOORPLAN & POWER",
       "topic": "How power grid density directly correlates to IR drop reduction.",
-      "done": false
+      "done": true,
+      "title": "Power Grid Density vs IR Drop Reduction"
     },
     {
       "id": 119,

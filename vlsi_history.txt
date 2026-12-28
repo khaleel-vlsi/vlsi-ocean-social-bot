@@ -116,3 +116,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #115/500 | FLOORPLAN & POWER | Debugging DRC Violations Caused by Overlapping Macro Halos
 #116/500 | FLOORPLAN & POWER | Static vs. Dynamic IR Drop: The Trap
 #117/500 | FLOORPLAN & POWER | Why IR Drop is the Silent Killer of FinFET Designs
+#118/500 | FLOORPLAN & POWER | Power Grid Density vs IR Drop Reduction
