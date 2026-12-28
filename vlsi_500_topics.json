@@ -839,7 +839,8 @@
       "id": 120,
       "badge": "FLOORPLAN & POWER",
       "topic": "The impact of clock tree switching activity on vectorless IR drop analysis.",
-      "done": false
+      "done": true,
+      "title": "Clock Tree Switching Activity in Vectorless IR Drop"
     },
     {
       "id": 121,
