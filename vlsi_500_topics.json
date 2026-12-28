@@ -846,7 +846,8 @@
       "id": 121,
       "badge": "FLOORPLAN & POWER",
       "topic": "Voltus workflow 1: Setting up power grid views (PGV) for standard cells.",
-      "done": false
+      "done": true,
+      "title": "Mastering Voltus PGV Setup for Standard Cells"
     },
     {
       "id": 122,
