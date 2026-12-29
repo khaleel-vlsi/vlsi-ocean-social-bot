@@ -916,7 +916,8 @@
       "id": 131,
       "badge": "FLOORPLAN & POWER",
       "topic": "Floorplanning power grid: Designing a robust mesh with M1 to Top Metal.",
-      "done": false
+      "done": true,
+      "title": "Floorplanning Power Grid: Designing a Robust Mesh from M1 to Top Metal"
     },
     {
       "id": 132,
