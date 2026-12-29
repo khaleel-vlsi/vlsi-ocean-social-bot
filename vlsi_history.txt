@@ -123,3 +123,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #122/500 | FLOORPLAN & POWER | Vectorless Static IR Drop Analysis in Cadence Voltus
 #123/500 | FLOORPLAN & POWER | Interpreting Voltus IR Drop Maps Like a Pro
 #124/500 | FLOORPLAN & POWER | Fixing Weak Power Strap Connections Using Voltus
+#125/500 | FLOORPLAN & POWER | Fixing IR Drop Violations with Decap Cells & Power Straps

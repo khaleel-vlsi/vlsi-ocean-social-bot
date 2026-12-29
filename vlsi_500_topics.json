@@ -874,7 +874,8 @@
       "id": 125,
       "badge": "FLOORPLAN & POWER",
       "topic": "Fixing IR drop violations by adding decap cells and widening power straps.",
-      "done": false
+      "done": true,
+      "title": "Fixing IR Drop Violations with Decap Cells & Power Straps"
     },
     {
       "id": 126,
