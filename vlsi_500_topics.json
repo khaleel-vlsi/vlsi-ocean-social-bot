@@ -860,7 +860,8 @@
       "id": 123,
       "badge": "FLOORPLAN & POWER",
       "topic": "Interpreting Voltus IR drop color maps like a senior layout engineer.",
-      "done": false
+      "done": true,
+      "title": "Interpreting Voltus IR Drop Maps Like a Pro"
     },
     {
       "id": 124,
