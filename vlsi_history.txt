@@ -124,3 +124,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #123/500 | FLOORPLAN & POWER | Interpreting Voltus IR Drop Maps Like a Pro
 #124/500 | FLOORPLAN & POWER | Fixing Weak Power Strap Connections Using Voltus
 #125/500 | FLOORPLAN & POWER | Fixing IR Drop Violations with Decap Cells & Power Straps
+#126/500 | FLOORPLAN & POWER | StarRC Extraction 101: Why Accurate RC Matters for Timing

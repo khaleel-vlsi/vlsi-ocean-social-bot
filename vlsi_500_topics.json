@@ -881,7 +881,8 @@
       "id": 126,
       "badge": "FLOORPLAN & POWER",
       "topic": "StarRC extraction 101: Why accurate RC extraction matters for timing closure.",
-      "done": false
+      "done": true,
+      "title": "StarRC Extraction 101: Why Accurate RC Matters for Timing"
     },
     {
       "id": 127,
