@@ -895,7 +895,8 @@
       "id": 128,
       "badge": "FLOORPLAN & POWER",
       "topic": "Understanding coupled vs. decoupled capacitance in StarRC extraction.",
-      "done": false
+      "done": true,
+      "title": "Decoupled vs Coupled Capacitance in StarRC"
     },
     {
       "id": 129,
