@@ -888,7 +888,8 @@
       "id": 127,
       "badge": "FLOORPLAN & POWER",
       "topic": "StarRC command file essentials: Temperature, process corners, and ITFs.",
-      "done": false
+      "done": true,
+      "title": "StarRC Command File Essentials"
     },
     {
       "id": 128,
