@@ -127,3 +127,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #126/500 | FLOORPLAN & POWER | StarRC Extraction 101: Why Accurate RC Matters for Timing
 #127/500 | FLOORPLAN & POWER | StarRC Command File Essentials
 #128/500 | FLOORPLAN & POWER | Decoupled vs Coupled Capacitance in StarRC
+#129/500 | FLOORPLAN & POWER | Handling Floating Metal Fills in StarRC Extraction
