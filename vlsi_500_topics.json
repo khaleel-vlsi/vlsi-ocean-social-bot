@@ -867,7 +867,8 @@
       "id": 124,
       "badge": "FLOORPLAN & POWER",
       "topic": "Using Voltus to identify weak power strap connections in your floorplan.",
-      "done": false
+      "done": true,
+      "title": "Fixing Weak Power Strap Connections Using Voltus"
     },
     {
       "id": 125,
