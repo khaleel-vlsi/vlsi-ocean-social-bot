@@ -965,7 +965,8 @@
       "id": 138,
       "badge": "FLOORPLAN & POWER",
       "topic": "Sanity checking tap cell placement and well-tie spacing in the floorplan.",
-      "done": false
+      "done": true,
+      "title": "Mastering Tap Cell Placement and Well-Tie Spacing"
     },
     {
       "id": 139,
