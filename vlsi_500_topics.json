@@ -951,7 +951,8 @@
       "id": 136,
       "badge": "FLOORPLAN & POWER",
       "topic": "Macro power planning: Stitching macro PG pins to the top-level mesh.",
-      "done": false
+      "done": true,
+      "title": "Macro Power Planning: Stitching Macro PG Pins"
     },
     {
       "id": 137,

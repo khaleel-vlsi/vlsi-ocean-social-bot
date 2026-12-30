@@ -134,3 +134,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #133/500 | FLOORPLAN & POWER | Closing the Loop: StarRC & Voltus IR-Drop Correlation
 #134/500 | FLOORPLAN & POWER | Via Pillars for IR Drop Mitigation
 #135/500 | FLOORPLAN & POWER | Fixing EM Violations in Power Straps Using Voltus
+#136/500 | FLOORPLAN & POWER | Macro Power Planning: Stitching Macro PG Pins
