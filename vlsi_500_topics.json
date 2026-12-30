@@ -958,7 +958,8 @@
       "id": 137,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to prevent routing congestion around macro corners during floorplanning.",
-      "done": false
+      "done": true,
+      "title": "Preventing Macro Corner Congestion"
     },
     {
       "id": 138,
