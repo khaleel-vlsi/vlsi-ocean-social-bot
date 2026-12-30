@@ -930,7 +930,8 @@
       "id": 133,
       "badge": "FLOORPLAN & POWER",
       "topic": "Sanity check your power grid resistance using Voltus and StarRC loops.",
-      "done": false
+      "done": true,
+      "title": "Closing the Loop: StarRC & Voltus IR-Drop Correlation"
     },
     {
       "id": 134,
