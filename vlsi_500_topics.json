@@ -944,7 +944,8 @@
       "id": 135,
       "badge": "FLOORPLAN & POWER",
       "topic": "Fixing electromigration (EM) violations in power straps using Voltus.",
-      "done": false
+      "done": true,
+      "title": "Fixing EM Violations in Power Straps Using Voltus"
     },
     {
       "id": 136,
