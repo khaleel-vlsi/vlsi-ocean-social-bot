@@ -937,7 +937,8 @@
       "id": 134,
       "badge": "FLOORPLAN & POWER",
       "topic": "The impact of via pillars on power grid IR drop mitigation.",
-      "done": false
+      "done": true,
+      "title": "Via Pillars for IR Drop Mitigation"
     },
     {
       "id": 135,
