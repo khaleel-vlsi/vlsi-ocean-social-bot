@@ -972,7 +972,8 @@
       "id": 139,
       "badge": "FLOORPLAN & POWER",
       "topic": "Using Voltus to analyze voltage drop across power switch cells in UPF designs.",
-      "done": false
+      "done": true,
+      "title": "Analyzing Power Switch Voltage Drop in UPF Designs with Voltus"
     },
     {
       "id": 140,

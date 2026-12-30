@@ -137,3 +137,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #136/500 | FLOORPLAN & POWER | Macro Power Planning: Stitching Macro PG Pins
 #137/500 | FLOORPLAN & POWER | Preventing Macro Corner Congestion
 #138/500 | FLOORPLAN & POWER | Mastering Tap Cell Placement and Well-Tie Spacing
+#139/500 | FLOORPLAN & POWER | Analyzing Power Switch Voltage Drop in UPF Designs with Voltus
