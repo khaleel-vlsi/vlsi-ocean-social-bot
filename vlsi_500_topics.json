@@ -923,7 +923,8 @@
       "id": 132,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to size power ring widths based on total chip current consumption.",
-      "done": false
+      "done": true,
+      "title": "Sizing Chip Power Rings"
     },
     {
       "id": 133,

@@ -130,3 +130,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #129/500 | FLOORPLAN & POWER | Handling Floating Metal Fills in StarRC Extraction
 #130/500 | FLOORPLAN & POWER | StarRC Process Variation Corners in MMMC
 #131/500 | FLOORPLAN & POWER | Floorplanning Power Grid: Designing a Robust Mesh from M1 to Top Metal
+#132/500 | FLOORPLAN & POWER | Sizing Chip Power Rings
