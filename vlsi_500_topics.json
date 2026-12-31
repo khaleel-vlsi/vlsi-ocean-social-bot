@@ -1007,7 +1007,8 @@
       "id": 144,
       "badge": "FLOORPLAN & POWER",
       "topic": "Analyzing StarRC reports to find high-resistance nets killing your setup time.",
-      "done": false
+      "done": true,
+      "title": "Fixing Setup Failures Caused by High-Resistance Nets in StarRC"
     },
     {
       "id": 145,

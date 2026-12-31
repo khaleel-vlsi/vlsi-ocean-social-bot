@@ -142,3 +142,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #141/500 | FLOORPLAN & POWER | Incremental StarRC After ECO Routing
 #142/500 | FLOORPLAN & POWER | Floorplan Sanity Check: Power Domain Guard Rings
 #143/500 | FLOORPLAN & POWER | Mastering MCMM Extraction in StarRC
+#144/500 | FLOORPLAN & POWER | Fixing Setup Failures Caused by High-Resistance Nets in StarRC
