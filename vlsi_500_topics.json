@@ -979,7 +979,8 @@
       "id": 140,
       "badge": "FLOORPLAN & POWER",
       "topic": "StarRC extraction for advanced nodes: Managing 3D-RC and sidewall capacitance.",
-      "done": false
+      "done": true,
+      "title": "StarRC Extraction: 3D-RC & Sidewall Capacitance in Advanced Nodes"
     },
     {
       "id": 141,
