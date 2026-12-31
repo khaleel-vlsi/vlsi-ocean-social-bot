@@ -1000,7 +1000,8 @@
       "id": 143,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to set up multi-corner multi-mode (MCMM) extraction in StarRC.",
-      "done": false
+      "done": true,
+      "title": "Mastering MCMM Extraction in StarRC"
     },
     {
       "id": 144,

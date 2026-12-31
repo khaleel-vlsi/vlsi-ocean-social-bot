@@ -141,3 +141,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #140/500 | FLOORPLAN & POWER | StarRC Extraction: 3D-RC & Sidewall Capacitance in Advanced Nodes
 #141/500 | FLOORPLAN & POWER | Incremental StarRC After ECO Routing
 #142/500 | FLOORPLAN & POWER | Floorplan Sanity Check: Power Domain Guard Rings
+#143/500 | FLOORPLAN & POWER | Mastering MCMM Extraction in StarRC
