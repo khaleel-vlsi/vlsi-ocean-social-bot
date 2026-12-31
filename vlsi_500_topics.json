@@ -1028,7 +1028,8 @@
       "id": 147,
       "badge": "FLOORPLAN & POWER",
       "topic": "How to optimize macro placement using congestion maps and pin accessibility.",
-      "done": false
+      "done": true,
+      "title": "Mastering Macro Placement for Congestion and Pin Access"
     },
     {
       "id": 148,
