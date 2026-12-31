@@ -144,3 +144,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #143/500 | FLOORPLAN & POWER | Mastering MCMM Extraction in StarRC
 #144/500 | FLOORPLAN & POWER | Fixing Setup Failures Caused by High-Resistance Nets in StarRC
 #145/500 | FLOORPLAN & POWER | Voltus IR Drop Mitigation via Multi-Vt Standard Cell Swapping
+#146/500 | FLOORPLAN & POWER | Sanity Checking Power Switch Placement for IR Drop in Sleep Mode

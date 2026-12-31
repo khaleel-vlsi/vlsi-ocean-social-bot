@@ -1021,7 +1021,8 @@
       "id": 146,
       "badge": "FLOORPLAN & POWER",
       "topic": "Sanity checking power switch placement for effective IR drop reduction in sleep mode.",
-      "done": false
+      "done": true,
+      "title": "Sanity Checking Power Switch Placement for IR Drop in Sleep Mode"
     },
     {
       "id": 147,
