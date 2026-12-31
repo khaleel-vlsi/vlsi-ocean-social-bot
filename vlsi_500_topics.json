@@ -986,7 +986,8 @@
       "id": 141,
       "badge": "FLOORPLAN & POWER",
       "topic": "Quick tip: How to run incremental StarRC extraction after ECO routing.",
-      "done": false
+      "done": true,
+      "title": "Incremental StarRC After ECO Routing"
     },
     {
       "id": 142,

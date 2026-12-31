@@ -139,3 +139,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #138/500 | FLOORPLAN & POWER | Mastering Tap Cell Placement and Well-Tie Spacing
 #139/500 | FLOORPLAN & POWER | Analyzing Power Switch Voltage Drop in UPF Designs with Voltus
 #140/500 | FLOORPLAN & POWER | StarRC Extraction: 3D-RC & Sidewall Capacitance in Advanced Nodes
+#141/500 | FLOORPLAN & POWER | Incremental StarRC After ECO Routing
