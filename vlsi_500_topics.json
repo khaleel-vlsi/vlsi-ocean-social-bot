@@ -1014,7 +1014,8 @@
       "id": 145,
       "badge": "FLOORPLAN & POWER",
       "topic": "Voltus IR drop mitigation: Swapping standard cells for multi-Vt variants.",
-      "done": false
+      "done": true,
+      "title": "Voltus IR Drop Mitigation via Multi-Vt Standard Cell Swapping"
     },
     {
       "id": 146,
