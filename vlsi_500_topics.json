@@ -993,7 +993,8 @@
       "id": 142,
       "badge": "FLOORPLAN & POWER",
       "topic": "Floorplan sanity check: Ensuring all power domains are properly enclosed by guard rings.",
-      "done": false
+      "done": true,
+      "title": "Floorplan Sanity Check: Power Domain Guard Rings"
     },
     {
       "id": 143,
