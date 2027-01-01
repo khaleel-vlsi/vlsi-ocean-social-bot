@@ -1035,7 +1035,8 @@
       "id": 148,
       "badge": "FLOORPLAN & POWER",
       "topic": "The role of decoupling capacitors inside macro halos for noise reduction.",
-      "done": false
+      "done": true,
+      "title": "Decoupling Capacitors inside Macro Halos for Noise Reduction"
     },
     {
       "id": 149,
