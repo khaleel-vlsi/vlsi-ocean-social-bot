@@ -153,3 +153,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #152/500 | PLACEMENT & CTS | Fixing Congestion with Placement Blockages
 #153/500 | PLACEMENT & CTS | Identifying Congestion Hotspots Pre-CTS
 #154/500 | PLACEMENT & CTS | Cell Density Impact on Post-Route Timing
+#155/500 | PLACEMENT & CTS | Global vs. Detailed Placement in Physical Design

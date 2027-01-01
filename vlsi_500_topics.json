@@ -1084,7 +1084,8 @@
       "id": 155,
       "badge": "PLACEMENT & CTS",
       "topic": "What is global vs. detailed placement in the physical design flow?",
-      "done": false
+      "done": true,
+      "title": "Global vs. Detailed Placement in Physical Design"
     },
     {
       "id": 156,
