@@ -147,3 +147,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #146/500 | FLOORPLAN & POWER | Sanity Checking Power Switch Placement for IR Drop in Sleep Mode
 #147/500 | FLOORPLAN & POWER | Mastering Macro Placement for Congestion and Pin Access
 #148/500 | FLOORPLAN & POWER | Decoupling Capacitors inside Macro Halos for Noise Reduction
+#149/500 | FLOORPLAN & POWER | Debugging StarRC Extraction Errors
