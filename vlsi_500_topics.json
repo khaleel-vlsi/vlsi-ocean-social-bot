@@ -1049,7 +1049,8 @@
       "id": 150,
       "badge": "FLOORPLAN & POWER",
       "topic": "The ultimate floorplan sign-off checklist: From sanity check to StarRC extraction.",
-      "done": false
+      "done": true,
+      "title": "The Ultimate Floorplan Sign-Off Checklist"
     },
     {
       "id": 151,
