@@ -1070,7 +1070,8 @@
       "id": 153,
       "badge": "PLACEMENT & CTS",
       "topic": "How to identify congestion hotspots before running Clock Tree Synthesis (CTS).",
-      "done": false
+      "done": true,
+      "title": "Identifying Congestion Hotspots Pre-CTS"
     },
     {
       "id": 154,
