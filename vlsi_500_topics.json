@@ -1063,7 +1063,8 @@
       "id": 152,
       "badge": "PLACEMENT & CTS",
       "topic": "Fixing routing congestion in high-utilization blocks using placement blockages.",
-      "done": false
+      "done": true,
+      "title": "Fixing Congestion with Placement Blockages"
     },
     {
       "id": 153,
