@@ -1056,7 +1056,8 @@
       "id": 151,
       "badge": "PLACEMENT & CTS",
       "topic": "What is standard cell padding and why do we need it during placement?",
-      "done": false
+      "done": true,
+      "title": "Mastering Standard Cell Padding in Physical Design"
     },
     {
       "id": 152,
