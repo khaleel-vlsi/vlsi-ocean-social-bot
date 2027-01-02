@@ -1098,7 +1098,8 @@
       "id": 157,
       "badge": "PLACEMENT & CTS",
       "topic": "How to handle high-fanout nets (HFNs) during pre-CTS optimization.",
-      "done": false
+      "done": true,
+      "title": "Handling High-Fanout Nets Pre-CTS"
     },
     {
       "id": 158,

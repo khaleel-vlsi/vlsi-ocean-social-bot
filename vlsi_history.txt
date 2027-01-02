@@ -155,3 +155,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #154/500 | PLACEMENT & CTS | Cell Density Impact on Post-Route Timing
 #155/500 | PLACEMENT & CTS | Global vs. Detailed Placement in Physical Design
 #156/500 | PLACEMENT & CTS | Preventing DRC Violations During Placement with Proper Spacing Rules
+#157/500 | PLACEMENT & CTS | Handling High-Fanout Nets Pre-CTS
