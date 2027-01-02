@@ -1091,7 +1091,8 @@
       "id": 156,
       "badge": "PLACEMENT & CTS",
       "topic": "Preventing DRC violations during placement with proper spacing rules.",
-      "done": false
+      "done": true,
+      "title": "Preventing DRC Violations During Placement with Proper Spacing Rules"
     },
     {
       "id": 157,
