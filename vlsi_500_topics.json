@@ -1105,7 +1105,8 @@
       "id": 158,
       "badge": "PLACEMENT & CTS",
       "topic": "Why routing congestion happens in narrow channels between macro blocks.",
-      "done": false
+      "done": true,
+      "title": "Routing Congestion in Narrow Macro Channels"
     },
     {
       "id": 159,
