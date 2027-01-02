@@ -157,3 +157,4 @@ PROMO_NY2027_35OFF | 35% OFF VLSI Physical Design Ocean | New Year 2027 Offer
 #156/500 | PLACEMENT & CTS | Preventing DRC Violations During Placement with Proper Spacing Rules
 #157/500 | PLACEMENT & CTS | Handling High-Fanout Nets Pre-CTS
 #158/500 | PLACEMENT & CTS | Routing Congestion in Narrow Macro Channels
+#159/500 | PLACEMENT & CTS | Preventing DRC Issues with Boundary Cells and Endcaps
